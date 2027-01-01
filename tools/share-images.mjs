@@ -7,7 +7,7 @@ import { pathToFileURL } from 'node:url';
 
 const FIGURE = 280; // width of a figure in a small card of a topic page. At two dots per pixel it is 560 px here, with large letters
 const port = Number(process.env.PORT) || 4411, site = `http://127.0.0.1:${port}`;
-const pages = globSync('dist/**/*.html').map((file) => file.replaceAll('\\', '/').slice('dist/'.length, -'.html'.length)).filter((page) => page !== '404');
+const pages = globSync('dist/**/*.html').map((file) => file.replaceAll('\\', '/').slice('dist/'.length, -'.html'.length)).filter((page) => !/(^|\/)404$/.test(page));
 const homes = ['index', 'pt-br'].filter((page) => pages.includes(page)); // one for each language
 const picture = (page) => `dist/share/${page === 'index' ? 'home' : page}.png`;
 

@@ -1,12 +1,8 @@
-import { globSync, readFileSync } from 'node:fs';
-import { basename } from 'node:path';
+import { readFileSync, globSync } from 'node:fs';
 import { expect, test } from 'vitest';
-import { parse } from 'yaml';
-import { pressText } from '../../src/demos/coyote-time';
-import { keyOf, sentences, speak, spoken, translated, type Words } from '../../src/demos/lib/language';
-import type { DemoModule } from '../../src/demos/lib/types';
-import { pageValues } from '../../src/lib/prompt';
-import { terms } from './content';
+import { keyOf, speak, spoken, translated } from '../../src/demos/lib/language';
+import { terms, translations } from './content';
+import { figures, load, read, shared, termOf } from './figure-check';
 import { textsOf } from './figure-texts';
 
 test('a text is looked up whole, then sentence by sentence, and a text that is not there stays in English', () => {
@@ -44,44 +40,18 @@ test('only a canvas that got words speaks another language', () => {
   expect(spoken(other, 'wall')).toBe('wall');
 });
 
-const folder = 'src/content/pt-br/figures/';
-const read = (name: string): Words => parse(readFileSync(`${folder}${name}.yaml`, 'utf8'));
-const shared = read('shared');
-const figures = globSync(`${folder}*.yaml`).map((path) => basename(path, '.yaml')).filter((name) => name !== 'shared').sort();
-const termOf = (demo: string) => terms.find((t) => t.data.demo === demo);
-const load = (demo: string): Promise<DemoModule> => import(`../../src/demos/${demo}.ts`);
-
-/** What the coyote time figure says after a jump of the reader. */
-function playTexts() {
-  const late = [0, 0.4, 1, 25, 89.5, 250, 1200], windows = pageValues(termOf('coyote-time')!.data.control!).map((value) => parseFloat(value));
-  return (['jump', 'miss'] as const).flatMap((type) => late.flatMap((ms) => windows.flatMap((win) => [true, false].map((on) => pressText({ type, late: ms }, win, on)))));
-}
-
-/** The keys a figure needs: of the whole text when it is there, otherwise of each sentence. */
-const keysOf = (texts: Iterable<string>, words: Words) =>
-  new Set([...texts].flatMap((text) => (Object.hasOwn(words, keyOf(text)) ? [keyOf(text)] : sentences(text).map(keyOf))));
-
-test('every word of Game dev has the texts of its figure in Portuguese', () => {
-  expect(figures).toEqual(terms.filter((t) => t.id.startsWith('game-dev/')).map((t) => t.data.demo).sort());
+// tests/unit/figures-pt has a file for each topic, so that they run at the same time: whether every text is there.
+test('every word in Portuguese has the texts of its figure, and every topic has its test', () => {
+  const demos = terms.filter(({ id, data }) => data.demo && translations.some((t) => t.id === id)).map(({ data }) => data.demo);
+  expect(figures).toEqual(demos.sort());
+  const topics = new Set(translations.map(({ id }) => id.split('/')[0]));
+  expect(globSync('tests/unit/figures-pt/*.test.ts').map((path) => path.replace(/^.*[\\/]|\.test\.ts$/g, '')).sort()).toEqual(expect.arrayContaining([...topics].sort()));
 });
-
-test('every text of a figure has a translation, and every translation is used', async () => {
-  const missing: string[] = [], unused: string[] = [], sharedUsed = new Set<string>();
-  for (const demo of figures) {
-    const own = read(demo), words = { ...shared, ...own }, module = await load(demo), { alt, replay, toggle, hint } = module.meta;
-    const { said, drawn, measured } = textsOf(module, termOf(demo)!.data.control);
-    const texts = [alt, replay, toggle, hint].filter((text) => text !== undefined);
-    const keys = keysOf([...texts, ...said, ...drawn, ...measured, ...(demo === 'coyote-time' ? playTexts() : [])], words);
-    for (const key of keys) {
-      if (!Object.hasOwn(words, key)) missing.push(`${demo}: add ${JSON.stringify(key)}`);
-      if (!Object.hasOwn(own, key)) sharedUsed.add(key);
-    }
-    for (const key of Object.keys(own)) if (!keys.has(key)) unused.push(`${demo}: no text is ${JSON.stringify(key)}`);
-  }
-  for (const key of Object.keys(shared)) if (!sharedUsed.has(key)) unused.push(`shared: no figure uses ${JSON.stringify(key)}`);
-  expect(missing).toEqual([]);
-  expect(unused).toEqual([]);
-}, 20_000);
+test('the shared texts are texts of a figure', () => {
+  const code = globSync('src/demos/**/*.ts').map((path) => readFileSync(path, 'utf8')).join('\n');
+  const pattern = (key: string) => new RegExp(key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replaceAll('#', '(?:[\\d.,]+|\\$\\{[^}]+\\})'));
+  expect(Object.keys(shared).filter((key) => !pattern(key).test(code) && !/^# \S+$/.test(key))).toEqual([]); // "# ms" comes from pageValue
+});
 
 test('each translation has the numbers of its key: all as #, or all as #1, #2...', () => {
   const wrong = (key: string, text: string) => {

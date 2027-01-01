@@ -34,6 +34,8 @@ const pageEn = {
   searchHintHome: 'Or describe it: jump feels unfair',
   topics: 'Topics',
   allTopics: 'All topics',
+  lost: 'There is no page here',
+  lostHelp: 'The address may have changed. Describe what you want in the search, or pick a topic.',
   missing: 'Something missing?',
   edit: 'Edit this entry on GitHub',
 
@@ -79,6 +81,8 @@ const pagePt: typeof pageEn = {
   searchHintHome: 'Ou descreva: o pulo parece injusto',
   topics: 'Temas',
   allTopics: 'Todos os temas',
+  lost: 'Não há página aqui',
+  lostHelp: 'O endereço pode ter mudado. Descreva o que você quer na busca ou escolha um tema.',
   missing: 'Falta alguma coisa?',
   edit: 'Editar esta página no GitHub',
 

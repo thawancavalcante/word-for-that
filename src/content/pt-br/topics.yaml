@@ -11,21 +11,64 @@ game-dev:
 game-design:
   name: Game design
   line: O que faz a pessoa continuar jogando
+  sections:
+    Rules: Regras
+    Progress: Progresso
+    Rewards: Recompensas
+    Challenge: Desafio
+    Choices: Escolhas
 ui:
   name: UI
   line: O que a pessoa vê e toca
+  sections:
+    Messages: Avisos
+    Panels: Painéis
+    Navigation: Navegação
+    Waiting: Espera
+    Input: Preencher e escolher
+    Layout and style: Layout e estilo
 animation:
   name: Animação
   line: Como as coisas se movem
+  sections:
+    Weight: Peso
+    Speed: Velocidade
+    Timing: Tempo
+    Transitions: Transições
+    On its own: Por conta própria
 visual-effects:
   name: Efeitos visuais
   line: Fogo, luz e fumaça
+  sections:
+    Light: Luz
+    Hits and magic: Golpes e magia
+    Lens: Lente
+    Depth: Profundidade
+    Surface: Superfície
 video-editing:
   name: Edição de vídeo
   line: Como as cenas se juntam
+  sections:
+    Cuts: Cortes
+    Shots: Planos
+    Camera moves: Movimentos de câmera
+    Time: Tempo
+    Color and text: Cor e texto
 programming:
   name: Programação
   line: Como o código se comporta
+  sections:
+    Timing: Tempo
+    Requests: Requisições
+    Data: Dados
+    Safety: Segurança
+    Changing code: Mudar o código
 sound:
   name: Som
   line: O que a pessoa ouve
+  sections:
+    Space: Espaço
+    Volume: Volume
+    Tone: Graves e agudos
+    Voice: Voz
+    Building effects: Criar efeitos

@@ -9,7 +9,7 @@ import { terms, topics, translations } from './content';
 let root = '';
 /** The HTML of every page, by its file: `/ui/modal.html`. */
 const pages = new Map<string, string>();
-const LOST = '/404.html'; // the page for a wrong address has no address of its own
+const LOST = ['/404.html', '/pt-br/404.html']; // the pages for a wrong address have no address of their own
 
 // One build of the whole site for all the tests of this file, in a copy inside the project, so it finds the packages.
 beforeAll(() => {
@@ -28,19 +28,19 @@ const all = (text: string, pattern: RegExp) => [...text.matchAll(pattern)].map((
 const fileOf = (path: string) => (path === '/' ? '/index.html' : /\.\w+$/.test(path) ? path : `${path}.html`);
 
 test('each page is one file with the name of its address', () => {
-  const expected = ['/index.html', LOST, ...topics.map(({ id }) => `/${id}.html`), ...terms.map(({ id }) => `/${id}.html`)];
+  const expected = ['/index.html', ...LOST, ...topics.map(({ id }) => `/${id}.html`), ...terms.map(({ id }) => `/${id}.html`)];
   const portuguese = ['', ...new Set(translations.map(({ id }) => `/${id.split('/')[0]}`)), ...translations.map(({ id }) => `/${id}`)].map((path) => `/pt-br${path}.html`);
   expect([...pages.keys()].sort()).toEqual([...expected, ...portuguese].sort());
 });
 
 test('each page says its one address, except the page for a wrong address', () => {
-  for (const [file, html] of pages) expect(all(html, /<link rel="canonical" href="([^"]*)"/g), file).toEqual(file === LOST ? [] : [pageAddress(file)]);
+  for (const [file, html] of pages) expect(all(html, /<link rel="canonical" href="([^"]*)"/g), file).toEqual(LOST.includes(file) ? [] : [pageAddress(file)]);
 });
 
 test('each page says how it looks when its link is shared, except the page for a wrong address', () => {
   for (const [file, html] of pages) {
     const tag = (name: string) => all(html, new RegExp(`<meta (?:property|name)="${name}" content="([^"]*)"`, 'g'));
-    if (file === LOST) {
+    if (LOST.includes(file)) {
       expect(html).not.toMatch(/"(?:og|twitter):/);
       continue;
     }
@@ -54,7 +54,7 @@ test('each page says how it looks when its link is shared, except the page for a
 test('each page tells search engines what it is, with addresses that exist', () => {
   const kinds = (file: string) => {
     const parts = file.replace(/^\/pt-br(?=[/.])/, '').split('/').length;
-    return file === LOST ? [] : file === '/index.html' || file === '/pt-br.html' ? ['WebSite', 'DefinedTermSet'] : parts === 2 ? ['BreadcrumbList'] : ['DefinedTerm', 'BreadcrumbList'];
+    return LOST.includes(file) ? [] : file === '/index.html' || file === '/pt-br.html' ? ['WebSite', 'DefinedTermSet'] : parts === 2 ? ['BreadcrumbList'] : ['DefinedTerm', 'BreadcrumbList'];
   };
   for (const [file, html] of pages) {
     const data = all(html, /<script type="application\/ld\+json">(.*?)<\/script>/gs).map((text) => JSON.parse(text));
@@ -67,7 +67,7 @@ test('each page tells search engines what it is, with addresses that exist', () 
 
 test('the sitemap has every page with an address once, and nothing else', () => {
   const addresses = all(readFileSync(`${root}/dist/sitemap.xml`, 'utf8'), /<loc>([^<]*)<\/loc>/g);
-  expect(addresses.sort()).toEqual([...pages.keys()].filter((file) => file !== LOST).map(pageAddress).sort());
+  expect(addresses.sort()).toEqual([...pages.keys()].filter((file) => !LOST.includes(file)).map(pageAddress).sort());
   for (const address of addresses) expect(pages.has(fileOf(address.slice(SITE_URL.length))), address).toBe(true);
 });
 
@@ -88,7 +88,7 @@ test('a page says its language, and the pages that exist in both lead to each ot
   for (const [file, html] of pages) {
     const portuguese = /^\/pt-br[/.]/.test(file), path = pageAddress(file).slice(SITE_URL.length).replace(/^\/pt-br(?=\/|$)/, '').replace(/\/$/, '');
     expect(all(html, /<html lang="([^"]*)"/g), file).toEqual([portuguese ? 'pt-BR' : 'en']);
-    const has = file !== LOST && both.includes(path);
+    const has = !LOST.includes(file) && both.includes(path);
     const [en, pt] = [pageAddress(path || '/'), pageAddress(`/pt-br${path}`)];
     expect([...html.matchAll(/<link rel="alternate" hreflang="([^"]*)" href="([^"]*)"/g)].map((m) => [m[1], m[2]]), file).toEqual(has ? [['en', en], ['pt-BR', pt], ['x-default', en]] : []);
     expect(all(html.match(/<header[^]*<\/header>/)![0], /href="([^"]*)" lang=/g), file).toEqual(!has ? [] : [portuguese ? path || '/' : `/pt-br${path}`]);

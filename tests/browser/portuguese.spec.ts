@@ -30,3 +30,13 @@ test('the link in the header goes to the same page in the other language, and ba
   await page.getByRole('link', { name: 'English' }).click();
   await expect(page).toHaveURL(/127[^/]*\/game-dev\/coyote-time$/);
 });
+
+test('a wrong address in Portuguese has its page in Portuguese', async ({ page }) => {
+  await page.goto('/pt-br/404');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR');
+  await expect(page.locator('h1')).toHaveText('Não há página aqui');
+  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+  await expect(page.locator('.index a').last()).toBeInViewport();
+  await expect(page.locator('.index a').first()).toHaveAttribute('href', '/pt-br/game-dev');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+});

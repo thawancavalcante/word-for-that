@@ -18,7 +18,10 @@ function fakeCanvas(draw: (text: string) => void, measure: (text: string) => voi
     measureText: (text: string) => (measure(text), { width: text.length * 0.5 * parseFloat(/([\d.]+)px/.exec(known.font as string)?.[1] ?? '15') }),
     getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }),
   };
-  for (const name of ['createLinearGradient', 'createRadialGradient', 'createPattern']) known[name] = () => ({ addColorStop: nothing });
+  const dots = (width: number, height: number) => ({ width, height, data: new Uint8ClampedArray(width * height * 4) });
+  known.createImageData = dots;
+  known.getImageData = (_x: number, _y: number, width: number, height: number) => dots(width, height);
+  for (const name of ['createLinearGradient', 'createRadialGradient', 'createConicGradient', 'createPattern']) known[name] = () => ({ addColorStop: nothing });
   const context = new Proxy(known, { get: (all, name) => (name in all ? all[name] : nothing) });
   return canvas;
 }
@@ -33,6 +36,7 @@ export function textsOf({ create }: DemoModule, control?: Pick<Control, 'min' | 
   vi.stubGlobal('performance', { now: () => now });
   vi.stubGlobal('devicePixelRatio', 1);
   vi.stubGlobal('Path2D', class {});
+  vi.stubGlobal('ImageData', class { constructor(public data: Uint8ClampedArray, public width: number, public height: number) {} });
   vi.stubGlobal('ResizeObserver', class { observe() {} });
   vi.stubGlobal('requestAnimationFrame', (frame: FrameRequestCallback) => ((next = frame), 1));
   vi.stubGlobal('cancelAnimationFrame', () => { next = undefined; });

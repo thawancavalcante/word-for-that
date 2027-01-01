@@ -14,6 +14,7 @@ export const translationSchema = z.strictObject({
   says: z.array(plainLine).min(2).max(5),
   search: z.array(plainLine).default([]),
   prompt: line,
+  code: z.strictObject({ without: line, with: line }).optional(), // only the comments are in Portuguese
   control: plainLine.optional(), // the label of the slider
   adjust: z.array(plainLine).min(1).max(2).optional(),
   watch: z.array(z.strictObject({ title: plainLine, text: plainLine })).min(1),
@@ -38,6 +39,8 @@ export const translatedTopic = (english: TopicData, { name, line, sections }: To
 });
 
 const FILE = 'src/content/pt-br';
+/** An example of code without what its comments say. */
+const bare = (code: string) => code.split('\n').map((l) => l.replace(/\/\/.*/, '//').trimEnd()).join('\n').trim();
 const topicOf = (id: string) => id.split('/')[0]!;
 
 /** What does not fit between the English files and the Portuguese ones. Each message names the file and the field. */
@@ -72,9 +75,12 @@ export function checkTranslations(topics: TopicData[], terms: TermFile[], topicT
     if (needs && !has) error('prompt', 'must contain {value}, as the English one does');
     if (has && !needs) error('prompt', 'uses {value}, and the English one does not');
 
-    for (const field of ['control', 'adjust', 'origin'] as const) {
+    for (const field of ['code', 'control', 'adjust', 'origin'] as const) {
       if (english[field] && !t[field]) error(field, `missing, and ${source} has it`);
       if (!english[field] && t[field]) error(field, `is not in ${source}`);
+    }
+    for (const side of ['without', 'with'] as const) {
+      if (english.code && t.code && bare(t.code[side]) !== bare(english.code[side])) error(`code.${side}`, `only the comments can differ from ${source}`);
     }
     if (t.watch.length !== english.watch.length) error('watch', `has ${t.watch.length}, and ${source} has ${english.watch.length}`);
 
