@@ -9,10 +9,10 @@ import { topicWords } from '../lib/topic';
 
 const { topics, terms } = await loadSite();
 ---
-<Base title={SITE_NAME} description="A visual dictionary. Each word comes with a picture, a plain explanation and a way to ask for it." picture={`${SITE_NAME}: the drawing of each topic.`} entry>
+<Base title={SITE_NAME} description="A visual dictionary for vibe coding. Learn what things are called in games, UI, animation, video, code and sound before you ask an AI to build them." picture={`${SITE_NAME}: the drawing of each topic.`} entry>
   <main class="home">
     <h1>What do you want to understand?</h1>
-    <p class="lead">Each word comes with a picture, a plain explanation and a way to ask for it.</p>
+    <p class="lead">Each word has a plain explanation and a way to ask for it, most with a picture.</p>
     <ul class="grid">
       {topics.map((topic) => {
         const { count, sections } = topicWords(terms, topic);

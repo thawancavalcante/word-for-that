@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import config from '../../astro.config.mjs';
 import { SITE_URL } from '../../src/config';
@@ -22,4 +22,14 @@ test('every page has the security headers, and the files with a hash in their na
   ]));
   // Without the line that starts with !, Cloudflare joins its own value to ours.
   expect(headers['/_astro/*']).toEqual(['! Cache-Control', 'Cache-Control: public, max-age=31536000, immutable']);
+});
+
+test('every link in the README goes to a page or a file that is there, and the words have the name of their page', () => {
+  const links = [...read('README.md').matchAll(/\[([^\[\]]+)\]\(([^)\s]+)\)/g)].map(([, name, to]) => ({ name: name!, to: to! }));
+  const words = links.filter(({ to }) => to.startsWith(`${SITE_URL}/`) && to.split('/').length === 5);
+  expect(words.length).toBeGreaterThan(20);
+  for (const { name, to } of words) expect(read(`src/content/terms${to.slice(SITE_URL.length)}.yaml`), to).toMatch(new RegExp(`^name: "?${name}"?\\r?$`, 'm'));
+  const topics = links.filter(({ to }) => to.startsWith(`${SITE_URL}/`) && to.split('/').length === 4).map(({ to }) => to.split('/')[3]);
+  expect(topics).toEqual([...read('src/content/topics.yaml').matchAll(/^- id: (\S+)/gm)].map(([, id]) => id));
+  for (const { to } of links.filter(({ to }) => !/^https?:/.test(to))) expect(existsSync(to), to).toBe(true);
 });
