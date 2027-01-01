@@ -2,16 +2,19 @@
 import '../styles/site.css';
 import { SITE_NAME } from '../config';
 import { pageAddress, shareImage } from '../lib/address';
+import { asJson } from '../lib/snippet';
 
 interface Props {
   title: string;
   description: string;
+  snippet?: string; // for search engines, when it says more than the description, which a chat shows
+  data?: object[]; // what the page is, for search engines
   picture?: string; // what the share image says, for people who do not see it
   entry?: boolean; // the entry page has no link to itself
   editUrl?: string;
   noindex?: boolean; // a page that search engines must not list, so it has no canonical address and no share image
 }
-const { title, description, picture, entry = false, editUrl, noindex = false } = Astro.props;
+const { title, description, snippet = description, data = [], picture, entry = false, editUrl, noindex = false } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
@@ -19,7 +22,7 @@ const { title, description, picture, entry = false, editUrl, noindex = false } =
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={snippet} />
     {noindex ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={pageAddress(Astro.url.pathname)} />
       <meta property="og:title" content={title} />
@@ -28,6 +31,7 @@ const { title, description, picture, entry = false, editUrl, noindex = false } =
       <meta property="og:image" content={shareImage(Astro.url.pathname)} />
       <meta property="og:image:alt" content={picture} />
       <meta name="twitter:card" content="summary_large_image" />
+      {data.map((x) => <script is:inline type="application/ld+json" set:html={asJson(x)} />)}
     </>}
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

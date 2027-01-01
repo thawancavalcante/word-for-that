@@ -5,6 +5,7 @@ import { REPO_URL, SITE_NAME } from '../../config';
 import Base from '../../layouts/Base.astro';
 import { longestValue, pageValue, pageValues, promptHtml } from '../../lib/prompt';
 import { demoMeta, loadSite } from '../../lib/site';
+import { termData, termSnippet } from '../../lib/snippet';
 import { joinName, joinUnits, lowerWords, wordWidth } from '../../lib/text';
 import { seeAlso, topicWords } from '../../lib/topic';
 import { unitNotes } from '../../lib/units';
@@ -23,7 +24,7 @@ const toggle = meta?.toggle ?? t.control?.label;
 const editUrl = REPO_URL && `${REPO_URL}/edit/main/src/content/terms/${term.id}.yaml`;
 const join = (text: string) => joinName(joinUnits(text), t.name);
 ---
-<Base title={`${t.name} · ${SITE_NAME}`} description={t.definition} picture={`${t.name}: ${t.definition}`} {editUrl}>
+<Base title={`${t.name} · ${SITE_NAME}`} description={t.definition} snippet={termSnippet(t)} data={termData(term)} picture={`${t.name}: ${t.definition}`} {editUrl}>
   <div class="sheet">
     <main class="entry">
       <div class="name">

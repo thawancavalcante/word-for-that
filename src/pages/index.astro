@@ -4,12 +4,13 @@ import { SITE_NAME } from '../config';
 import Base from '../layouts/Base.astro';
 import { drawing } from '../lib/drawings';
 import { loadSite } from '../lib/site';
+import { homeData } from '../lib/snippet';
 import { plain } from '../lib/text';
 import { topicWords } from '../lib/topic';
 
 const { topics, terms } = await loadSite();
 ---
-<Base title={SITE_NAME} description="A visual dictionary for vibe coding. Learn what things are called in games, UI, animation, video, code and sound before you ask an AI to build them." picture={`${SITE_NAME}: the drawing of each topic.`} entry>
+<Base title={SITE_NAME} description="A visual dictionary for vibe coding. Learn what things are called in games, UI, animation, video, code and sound before you ask an AI to build them." picture={`${SITE_NAME}: the drawing of each topic.`} data={homeData()} entry>
   <main class="home">
     <h1>What do you want to understand?</h1>
     <p class="lead">Each word has a plain explanation and a way to ask for it, most with a picture.</p>

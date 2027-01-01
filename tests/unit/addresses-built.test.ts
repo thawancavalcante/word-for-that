@@ -50,6 +50,17 @@ test('each page says how it looks when its link is shared, except the page for a
   }
 });
 
+test('each page tells search engines what it is, with addresses that exist', () => {
+  const kinds = (file: string) => (file === LOST ? [] : file === '/index.html' ? ['WebSite', 'DefinedTermSet'] : file.split('/').length === 2 ? ['BreadcrumbList'] : ['DefinedTerm', 'BreadcrumbList']);
+  for (const [file, html] of pages) {
+    const data = all(html, /<script type="application\/ld\+json">(.*?)<\/script>/gs).map((text) => JSON.parse(text));
+    expect(data.map((x) => x['@type']), file).toEqual(kinds(file));
+    const steps = data.flatMap((x) => x.itemListElement ?? []);
+    for (const { item } of steps) expect(pages.has(fileOf(item.slice(SITE_URL.length) || '/')), `${file}: ${item}`).toBe(true);
+    if (steps.length) expect(steps.at(-1).item, file).toBe(pageAddress(file));
+  }
+});
+
 test('the sitemap has every page with an address once, and nothing else', () => {
   const addresses = all(readFileSync(`${root}/dist/sitemap.xml`, 'utf8'), /<loc>([^<]*)<\/loc>/g);
   expect(addresses.sort()).toEqual([...pages.keys()].filter((file) => file !== LOST).map(pageAddress).sort());

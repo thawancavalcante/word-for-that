@@ -4,6 +4,7 @@ import '../../styles/topic.css';
 import { SITE_NAME } from '../../config';
 import Base from '../../layouts/Base.astro';
 import { loadSite } from '../../lib/site';
+import { topicData, topicSnippet } from '../../lib/snippet';
 import { joinUnits, plain } from '../../lib/text';
 import { topicWords } from '../../lib/topic';
 
@@ -15,7 +16,7 @@ const { topic, topics, terms } = Astro.props;
 const { sections, missing } = topicWords(terms, topic);
 const anchor = (name: string) => plain(name).replaceAll(' ', '-');
 ---
-<Base title={`${topic.name} · ${SITE_NAME}`} description={`${topic.name}. ${topic.line}.`} picture={`${topic.name}: ${topic.first.join(', ')}.`}>
+<Base title={`${topic.name} · ${SITE_NAME}`} description={`${topic.name}. ${topic.line}.`} snippet={topicSnippet(topic, sections.flatMap((s) => s.terms.map((t) => t.data.name)))} data={topicData(topic)} picture={`${topic.name}: ${topic.first.join(', ')}.`}>
   <div class="sheet">
     <main class="topic">
       <h1>{topic.name}</h1>

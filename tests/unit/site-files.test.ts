@@ -34,6 +34,11 @@ test('every link in the README goes to a page or a file that is there, and the w
   for (const { to } of links.filter(({ to }) => !/^https?:/.test(to))) expect(existsSync(to), to).toBe(true);
 });
 
+test('the site is built with the whole history, or the sitemap has no dates', () => {
+  const build = read('.github/workflows/deploy.yml').match(/^  build:[\s\S]*?(?=^  \w+:)/m)?.[0];
+  expect(build).toContain('fetch-depth: 0');
+});
+
 test('the guides send people to the same repo as the site', () => {
   for (const file of ['CONTRIBUTING.md', '.github/ISSUE_TEMPLATE/config.yml']) {
     const repos = [...read(file).matchAll(/https:\/\/github\.com\/[\w-]+\/word-for-that/g)].map(([repo]) => repo);
