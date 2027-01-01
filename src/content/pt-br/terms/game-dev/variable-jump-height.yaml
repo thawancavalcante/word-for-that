@@ -1,0 +1,18 @@
+from: "b66657fa"
+definition: Um toque rápido dá um pulinho, e segurar o botão dá o pulo inteiro.
+says:
+  - Todo pulo sai do mesmo tamanho.
+  - O teto é baixo, e não consigo dar um pulinho.
+  - Segurar o botão não me leva mais alto.
+search: [pulo baixo e pulo alto, segurar para pular mais alto, soltar o botão antes para pular pouco, controlar a altura do pulo, pulo mais curto, pulo do mario]
+prompt: >-
+  Adicione **variable jump height**: um toque rápido dá um pulinho. Enquanto o
+  botão está apertado, o personagem continua subindo, por **{value}** no máximo.
+  Quando o jogador solta o botão, a subida acaba mais cedo.
+control: Tempo máximo segurando
+adjust:
+  - Tocar e segurar parecem iguais? Peça um tempo máximo maior, como 240 ms.
+  - O pulo inteiro vai alto demais? Peça um tempo máximo menor, como 160 ms.
+watch:
+  - { title: Começar tarde, text: "O pulo tem que começar assim que o botão é apertado. Se o jogo espera para ver quanto tempo o jogador segura, o personagem responde com atraso." }
+  - { title: Nem sempre precisa, text: "Se nenhum lugar do jogo pede um pulinho, uma altura fixa resolve." }

@@ -1,3 +1,4 @@
+import { speak } from '../demos/lib/language';
 import type { DemoModule } from '../demos/lib/types';
 
 const demos = import.meta.glob<DemoModule>('../demos/*.ts');
@@ -16,7 +17,9 @@ function draw(stage: HTMLElement) {
   const module = modules.get(stage.dataset.demo!);
   if (!module || !waiting.delete(stage)) return;
   near.unobserve(stage);
-  module.create(stage.querySelector('canvas')!, { value: Number(stage.dataset.value ?? 0), calm: true, stage, pads: [], say() {} });
+  const canvas = stage.querySelector('canvas')!;
+  if (stage.dataset.words) speak(canvas, JSON.parse(stage.dataset.words));
+  module.create(canvas, { value: Number(stage.dataset.value ?? 0), calm: true, stage, pads: [], say() {} });
 }
 
 // One screen ahead, so a picture is ready before it is seen.

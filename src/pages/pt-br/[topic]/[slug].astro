@@ -1,0 +1,11 @@
+---
+import '../../../styles/portuguese.css';
+import Term from '../../../components/Term.astro';
+import { loadSite } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  const { terms } = await loadSite('pt-BR');
+  return terms.filter((term) => !term.foreign).map((term) => ({ params: { topic: term.topic.id, slug: term.slug }, props: { term, terms } }));
+}
+---
+<Term language="pt-BR" {...Astro.props} />

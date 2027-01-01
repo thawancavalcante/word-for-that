@@ -1,0 +1,19 @@
+from: "e31aef3e"
+aliases: [delta, dt, frame time]
+definition: O tempo entre duas imagens do jogo, para a velocidade ser igual em todo PC.
+says:
+  - Meu jogo ficou rápido demais no PC novo.
+  - No meu notebook velho, ele anda devagar.
+  - Troquei de monitor e o jogo ficou mais rápido.
+search: [velocidade muda de um computador para outro, mesma velocidade em todo pc, jogo acelerado no pc novo, jogo lento no pc fraco, multiplicar movimento pelo tempo, fps muda a velocidade do jogo, segundos desde o último quadro]
+prompt: >-
+  Use **delta time** em todo movimento: multiplique a velocidade, uma vez só,
+  pelos segundos desde o último quadro. O personagem tem que ter a mesma
+  velocidade em qualquer computador.
+adjust:
+  - O pulo ainda sai mais alto em alguns computadores? Peça pulos e quedas calculados em um ritmo fixo, como 60 vezes por segundo.
+watch:
+  - { title: Multiplicar duas vezes, text: "Algumas ferramentas já usam delta time quando movem o personagem. Se você multiplicar de novo, ele quase não sai do lugar." }
+  - { title: Um quadro muito longo, text: "Quadro é cada imagem do jogo. Se o jogo trava por um instante, o passo seguinte fica enorme, e o personagem pode ir parar atrás de uma parede. Peça um limite para o delta time." }
+related:
+  Frame rate: Quantas imagens aparecem por segundo.

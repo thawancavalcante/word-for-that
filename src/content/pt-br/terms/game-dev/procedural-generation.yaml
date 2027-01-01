@@ -1,0 +1,19 @@
+from: "63569460"
+aliases: [procedural content generation, PCG, geração procedural]
+definition: Regras montam a fase, em vez de uma pessoa colocar cada peça.
+says:
+  - As pessoas zeram minhas dez fases e enjoam.
+  - Cada partida devia ter uma caverna diferente.
+  - Não tenho tempo de fazer cem mapas na mão.
+search: [fases aleatórias, mapa infinito, jogo que cria as próprias fases, masmorra diferente a cada partida, mundo gerado por código, mapa aleatório, gerador de fases]
+prompt: >-
+  Crie fases com **procedural generation**: por regras, não à mão. Cada partida
+  ganha uma nova, que dá para terminar. Mostre a seed, o número que a repete.
+adjust:
+  - O jogador fica preso em algumas fases? Peça uma checagem de que toda fase pode ser terminada.
+  - Depois de um tempo, as fases parecem iguais? Peça mais tipos de peças e de salas.
+watch:
+  - { title: Deixar tudo na sorte, text: "Só na sorte, um buraco pode sair largo demais para pular. As regras dizem o que pode, e a sorte só escolhe entre essas opções." }
+  - { title: Nenhum lugar marcante, text: "Regras não sabem o que torna um lugar especial. Monte à mão os lugares mais importantes." }
+related:
+  Emergent gameplay: Regras simples que, juntas, criam momentos que ninguém planejou.

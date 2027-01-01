@@ -1,0 +1,6 @@
+"The coyote stands beside a bomb. When it explodes, the camera jolts and settles. A line below shows the shake fading.": "O coiote está ao lado de uma bomba. Quando ela explode, a câmera dá um tranco e depois se acalma. Uma linha embaixo mostra o tremor diminuindo."
+"Set off the bomb": "Explodir a bomba"
+"At # px the camera does not move.": "Com # px, a câmera não se mexe."
+"The camera moves # px at most and settles in # s.": "A câmera se mexe no máximo # px e para em # s."
+"Without it, the camera stays still when the bomb explodes.": "Sem isso, a câmera fica parada quando a bomba explode."
+"shake": "treme"

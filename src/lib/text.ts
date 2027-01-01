@@ -14,8 +14,8 @@ export const lowerWords = (text: string) => text.replace(/\S+/g, (word) => {
   return /^\p{Lu}-/u.test(word) ? word[0] + word.slice(1).toLowerCase() : word.toLowerCase();
 });
 
-/** Puts a non-breaking space between a number and its unit (the units of `control.unit`, and m) or "times", so a line never ends between them. */
-export const joinUnits = (text: string) => text.replace(/(\d) (?=(?:ms|s|px|dB|m|meters|times)\b)/g, '$1\u00a0');
+/** Puts a non-breaking space between a number and its unit (the units of `control.unit`, and m), "times", "vez", "vezes" or "metros", so a line never ends between them. */
+export const joinUnits = (text: string) => text.replace(/(\d) (?=(?:ms|s|px|dB|m|meters|times|metros|vez|vezes)\b)/g, '$1\u00a0');
 
 /** Keeps the words of a term's name that have a hyphen on one line: a word joiner after the hyphen takes no space and stops the break. */
 export const joinName = (text: string, name: string) =>

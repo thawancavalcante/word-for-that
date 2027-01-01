@@ -1,0 +1,19 @@
+from: "46f1264a"
+aliases: [finite state machine, FSM, máquina de estados]
+definition: O personagem fica em um modo por vez, e regras claras fazem a troca.
+says:
+  - Meu guarda ataca e vai embora ao mesmo tempo.
+  - Cada poder novo do inimigo estraga um antigo.
+  - Ele sobe a parede e continua nadando.
+search: [inimigo faz duas coisas ao mesmo tempo, trocar entre andar e atacar, modos do inimigo, código cheio de if, variáveis demais de verdadeiro ou falso, personagem ataca depois de morto]
+prompt: >-
+  Controle cada inimigo com uma **state machine**: ele está sempre em exatamente
+  um modo, como ronda ou caça ao jogador. Para cada modo, liste o que faz o inimigo
+  passar para outro. Enquanto eu testo, mostre o modo em cima da cabeça dele.
+adjust:
+  - O inimigo nunca para de perseguir? Peça uma regra que encerre a perseguição, como perder o jogador de vista.
+  - O inimigo troca de modo toda hora? Peça que ele fique em cada modo por pelo menos meio segundo.
+watch:
+  - { title: Um liga e desliga para cada modo, text: "Se “está pulando” e “está escalando” são dois valores separados, os dois podem ficar ligados. Guarde um valor só: o nome do modo atual." }
+  - { title: Um modo para cada mistura, text: "Andar com espada, correr com espada, pular com espada: a lista cresce rápido. Use uma state machine para o movimento e outra para a arma." }
+origin: A ideia vem da ciência da computação. O nome completo é finite state machine, ou máquina de estados finita, porque o número de modos é fixo.

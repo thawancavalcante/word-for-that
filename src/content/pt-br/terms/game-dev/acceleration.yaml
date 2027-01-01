@@ -1,0 +1,22 @@
+from: "12d0bc14"
+aliases: [aceleração]
+definition: Quanto tempo o personagem leva para chegar à velocidade máxima.
+says:
+  - Meu personagem corre como se não pesasse nada.
+  - Ele sai do zero e já está correndo, parece um robô.
+  - Encosto na seta e ele já sai disparado.
+search: [personagem começa a correr de repente, deixar a corrida mais pesada, ganhar velocidade aos poucos, arrancada muito brusca, personagem leve demais, demorar um pouco para pegar velocidade]
+prompt: >-
+  Adicione **acceleration**: quando o jogador aperta para a esquerda ou para a
+  direita, o personagem leva **{value}** para ir de parado até a velocidade
+  máxima. Quando o jogador solta, o personagem para em menos tempo que isso,
+  sem escorregar.
+control: Tempo até a velocidade máxima
+adjust:
+  - A arrancada ainda parece brusca? Peça mais tempo até a velocidade máxima, como 300 ms.
+  - O personagem demora a responder? Peça menos tempo até a velocidade máxima, como 100 ms.
+watch:
+  - { title: Escorregar como no gelo, text: "Se o personagem também demora para parar, ele passa do ponto onde o jogador queria ficar." }
+  - { title: Sem controle no ar, text: "Se o personagem ganha velocidade muito mais devagar no ar, o jogador não consegue corrigir o pulo." }
+related:
+  Ease in: Um movimento que começa devagar e vai ficando mais rápido.

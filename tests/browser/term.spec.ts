@@ -674,7 +674,7 @@ test('the term comes before the side list, for the keyboard and for screen reade
   }
   await page.goto('/programming/debounce');
   await expect(page.locator('#status')).not.toBeEmpty();
-  await page.locator('.top nav a').focus();
+  await page.locator('.top nav a').last().focus();
   await page.keyboard.press('Tab');
   expect(await page.evaluate(() => !!document.activeElement!.closest('main')), 'after the header').toBe(true);
 });
@@ -682,7 +682,7 @@ test('the term comes before the side list, for the keyboard and for screen reade
 test('Tab goes through the term in the order that the eye sees', async ({ page }, info) => {
   await page.goto('/game-dev/hit-stop');
   await expect(page.locator('#status')).not.toBeEmpty();
-  await page.locator('.top nav a').focus();
+  await page.locator('.top nav a').last().focus();
   const order: string[] = [];
   for (let i = 0; i < 4; i++) { await page.keyboard.press('Tab'); order.push(await page.evaluate(() => document.activeElement!.id)); }
   // The figure is beside the text on a computer, and above the prompt on a phone.

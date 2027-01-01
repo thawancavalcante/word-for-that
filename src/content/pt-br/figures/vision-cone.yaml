@@ -1,0 +1,8 @@
+"The coyote walks towards a guard. A yellow area in the shape of a cone starts at the eyes of the guard. As soon as the nose of the coyote is inside it, the guard notices the coyote. A longer reach makes the area longer. Without a vision cone, the coyote stands right in front of the guard, and nothing happens.": "O coiote anda na direção de um guarda. Uma área amarela em forma de cone sai dos olhos do guarda. Assim que o focinho do coiote entra nela, o guarda percebe o coiote. Um alcance maior deixa a área mais comprida. Sem um vision cone, o coiote fica bem na frente do guarda, e nada acontece."
+"Vision cone": "Vision cone"
+"The yellow area reaches # px.": "A área amarela alcança # px."
+"As soon as the coyote touches it, the guard notices the coyote.": "Assim que o coiote encosta nela, o guarda percebe."
+"Outside it, the coyote is safe.": "Fora dela, o coiote está a salvo."
+"Without it, the guard never notices the coyote, not even right in front of his eyes.": "Sem isso, o guarda nunca percebe o coiote, nem bem na frente dos olhos dele."
+"notices it": "percebe"
+"notices nothing": "não percebe"

@@ -1,0 +1,21 @@
+from: "36a427f1"
+aliases: [hit pause]
+definition: Uma pausa muito curta no momento em que o golpe acerta.
+says:
+  - O golpe parece fraco.
+  - A espada passa por ele como se fosse ar.
+  - Eu acerto e não sinto nada.
+search: [soco sem impacto, ataque parece mole, congelar quando acerta, pausa no golpe, jogo para um instante quando bate, golpe sem peso]
+prompt: >-
+  Adicione **hit stop** ao ataque: quando o golpe acertar, congele quem atacou e
+  quem foi atingido por **{value}**, e depois continue. A música e a interface
+  não param.
+control: Hit stop
+adjust:
+  - A luta parece travada? Peça um hit stop mais curto, como 50 ms.
+  - O golpe ainda não tem peso? Peça um hit stop mais longo, como 120 ms.
+watch:
+  - { title: Congelar tudo, text: "Se os menus e a música também param, parece que o jogo travou." }
+  - { title: Ataques rápidos, text: "Uma pausa longa em cada golpe pequeno deixa o combo lento." }
+related:
+  Hit flash: O alvo fica de uma cor forte por um instante quando é atingido.

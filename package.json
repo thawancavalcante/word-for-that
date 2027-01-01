@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "check": "astro check",
     "build": "astro build",
+    "translations": "node tools/translations.mjs",
     "share": "node tools/share-images.mjs",
     "preview": "astro preview",
     "test": "vitest run",

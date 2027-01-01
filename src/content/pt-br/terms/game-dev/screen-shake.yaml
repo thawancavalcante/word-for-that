@@ -1,0 +1,19 @@
+from: "82427acc"
+aliases: [camera shake]
+definition: Um tranco rápido da câmera que faz o impacto parecer mais forte.
+says:
+  - A explosão parece fraca.
+  - Ele cai no chão e não tem peso nenhum.
+  - Um golpe forte parece igual a um fraco.
+search: [fazer a tela tremer, tela balançando, tremor na explosão, câmera tremendo, explosão sem impacto, sacudir a tela]
+prompt: >-
+  Adicione **screen shake** quando a bomba explodir: mova a câmera em direções
+  aleatórias, **{value}** no máximo, e faça o tremor sumir em 0,3 s. Os menus e
+  o placar não tremem. Crie uma opção para desligar o tremor.
+control: Screen shake
+adjust:
+  - Dá tontura? Peça menos screen shake, como 4 px.
+  - Quase não dá para notar? Peça mais, como 14 px.
+watch:
+  - { title: Tremer por tudo, text: "Se a tela também treme com coisas pequenas, a grande deixa de parecer grande." }
+  - { title: Enjoo, text: "Algumas pessoas passam mal, então deixe o jogador diminuir ou desligar o tremor." }

@@ -1,0 +1,19 @@
+from: "944c5b1d"
+aliases: [FOV, viewing angle, campo de visão]
+definition: O quanto do mundo a câmera enxerga de um lado ao outro.
+says:
+  - Parece que estou olhando por um cano.
+  - O inimigo ao meu lado nunca aparece na tela.
+  - Está tudo perto demais, quero ver mais dos lados.
+search: [visão muito estreita, ver mais para os lados, ângulo da câmera em graus, bordas da imagem esticadas, câmera muito perto, abrir o ângulo da câmera]
+prompt: >-
+  Ajuste o **field of view** da câmera para **{value}**, medido do lado esquerdo
+  ao lado direito da imagem. Deixe o jogador mudar esse valor nas
+  configurações.
+control: Field of view
+adjust:
+  - O jogador não vê o que está ao lado dele? Peça um field of view maior, como 100°.
+  - As coisas perto das bordas parecem esticadas? Peça um field of view menor, como 60°.
+watch:
+  - { title: "Mesmo número, imagem diferente", text: "Algumas ferramentas medem o ângulo da esquerda para a direita, outras de cima para baixo. Diga qual dos dois você quer." }
+  - { title: Sem opção para o jogador, text: "Se o ângulo não combina com a distância entre a pessoa e a tela, ela pode passar mal. Deixe o jogador mudar." }

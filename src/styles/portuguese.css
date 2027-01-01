@@ -1,0 +1,6 @@
+/* Only the Portuguese pages load this file. */
+/* Beside a link to a page in English. */
+.foreign { font: 400 14px/1.2 var(--sans); letter-spacing: 0; white-space: nowrap; color: var(--soft); }
+/* "Esquerda" is longer than "Left", so each button is at least as wide as its word. */
+:lang(pt-BR) .pads button { flex: 1 0 auto; padding: 0 8px; }
+:lang(pt-BR) .pads button:last-child { flex: 2 0 auto; }

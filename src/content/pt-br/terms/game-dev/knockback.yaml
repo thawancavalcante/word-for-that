@@ -1,0 +1,18 @@
+from: "28e36417"
+definition: O golpe empurra o alvo para longe.
+says:
+  - Eu bato no inimigo e ele nem se mexe.
+  - Eu acerto, e o inimigo continua colado em mim.
+  - Um soco forte tinha que jogar o inimigo longe.
+search: [empurrar inimigo, inimigo não recua, jogar o inimigo para trás, recuo quando leva golpe, arremessar inimigo, inimigo desliza depois do golpe]
+prompt: >-
+  Adicione **knockback**: quando o golpe acertar, empurre o alvo **{value}** para
+  longe de quem atacou. O empurrão começa rápido e vai perdendo força. O alvo
+  tem que deslizar, e não aparecer de repente no novo lugar.
+control: Knockback
+adjust:
+  - Parece que o golpe não move o inimigo? Peça mais knockback, como 80 px.
+  - O inimigo fica longe demais para o próximo golpe? Peça menos knockback, como 30 px.
+watch:
+  - { title: Para o lado errado, text: "Com a direção errada, o golpe puxa o alvo para perto. O empurrão tem que ir para longe de quem atacou." }
+  - { title: Segundo golpe perdido, text: "Em uma sequência rápida, um empurrão longo tira o alvo do alcance, e o golpe seguinte erra." }

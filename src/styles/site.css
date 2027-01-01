@@ -40,9 +40,9 @@ html:not(.js) .needs-js { display: none; }
 [hidden] { display: none !important; }
 
 .top { display: grid; grid-template-columns: 200px minmax(0, 520px) auto; gap: 32px; align-items: center; justify-content: space-between; padding: 14px 32px; border-bottom: 1px solid; font-family: var(--sans); }
-.top.entry-top { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); }
+.top.entry-top { grid-template-columns: minmax(0, 1fr) minmax(0, 520px) auto; }
 .mark { font-weight: 800; text-decoration: none; }
-.top nav { font-size: 16px; }
+.top nav { display: flex; gap: 20px; font-size: 16px; }
 .top nav a { display: block; padding: 10px 0; margin: -10px 0; text-decoration: none; }
 .search { position: relative; }
 .search input { width: 100%; height: 46px; padding: 0 16px; font-size: 16px; border: 1px solid var(--ink); border-radius: 0; background: #fff; }
@@ -59,7 +59,8 @@ html:not(.js) .needs-js { display: none; }
 }
 @media (max-width: 900px) {
   .top { grid-template-columns: 1fr auto; gap: 12px; padding: 12px 20px; }
-  .top.entry-top { grid-template-columns: 1fr; }
+  .top.entry-top { grid-template-columns: 1fr auto; }
+  .top nav { gap: 14px; }
   .search { grid-column: 1/-1; grid-row: 2; }
   .end { padding: 22px 20px; }
 }

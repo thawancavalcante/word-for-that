@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 const FIGURE = 280; // width of a figure in a small card of a topic page. At two dots per pixel it is 560 px here, with large letters
 const port = Number(process.env.PORT) || 4411, site = `http://127.0.0.1:${port}`;
 const pages = globSync('dist/**/*.html').map((file) => file.replaceAll('\\', '/').slice('dist/'.length, -'.html'.length)).filter((page) => page !== '404');
-const terms = pages.filter((page) => page.includes('/'));
+const homes = ['index', 'pt-br'].filter((page) => pages.includes(page)); // one for each language
 const picture = (page) => `dist/share/${page === 'index' ? 'home' : page}.png`;
 
 const up = () => fetch(site).then((r) => r.ok, () => false);
@@ -37,20 +37,27 @@ try {
   rmSync('dist/share', { recursive: true, force: true }); // so that an old picture never hides a missing one
   // The entry page has everything about the topics.
   const home = await browser.newPage(), paper = await openPaper();
-  await home.goto(site);
-  const { entry, topics } = await home.evaluate(() => {
-    const topics = [...document.querySelectorAll('.grid > li')].map((li) => ({
-      page: li.querySelector('h2 a').getAttribute('href').slice(1),
-      card: {
-        kind: 'topic',
-        name: li.querySelector('h2').textContent,
-        text: `<i>${li.querySelector('.line').innerHTML}</i>${[...li.querySelectorAll('.terms li')].map((name) => `<b>${name.textContent}</b>`).join('')}`,
-        picture: li.querySelector('.drawing').innerHTML,
-      },
-    }));
-    return { topics, entry: { kind: 'home', name: document.querySelector('.mark').textContent, text: document.querySelector('.lead').innerHTML, picture: topics.map(({ card }) => card.picture).join('') } };
-  });
-  for (const { page, card } of [{ page: 'index', card: entry }, ...topics]) await named(page, () => shoot(paper, page, card));
+  const terms = new Set(pages);
+  for (const start of homes) {
+    await home.goto(start === 'index' ? site : `${site}/${start}`);
+    const { entry, topics } = await home.evaluate(() => {
+      const all = [...document.querySelectorAll('.grid > li')].map((li) => ({
+        foreign: !!li.querySelector('h2 a').hreflang, // its page is the English one, which has its own picture
+        page: li.querySelector('h2 a').getAttribute('href').slice(1),
+        card: {
+          kind: 'topic',
+          name: li.querySelector('h2').textContent,
+          text: `<i>${li.querySelector('.line').innerHTML}</i>${[...li.querySelectorAll('.terms li')].map((name) => `<b>${name.textContent}</b>`).join('')}`,
+          picture: li.querySelector('.drawing').innerHTML,
+        },
+      }));
+      return { topics: all.filter((topic) => !topic.foreign), entry: { kind: 'home', name: document.querySelector('.mark').textContent, text: document.querySelector('.lead').innerHTML, picture: all.map(({ card }) => card.picture).join('') } };
+    });
+    for (const { page, card } of [{ page: start, card: entry }, ...topics]) {
+      terms.delete(page);
+      await named(page, () => shoot(paper, page, card));
+    }
+  }
 
   // The term pages, three at a time. On a page as narrow as a phone, the figure is as wide as the page without its margins and its border.
   const waiting = [...terms];
@@ -64,11 +71,12 @@ try {
           await document.fonts.ready;
           const $ = (part) => document.querySelector(part), canvas = $('canvas');
           const [without, added] = [...document.querySelectorAll('.code span')].map((code) => code.innerHTML);
+          const [withoutName, addedName] = [...document.querySelectorAll('.code b')].map((name) => name.innerHTML);
           return {
             kind: canvas ? 'term' : added ? 'code' : 'words',
             name: $('h1').textContent,
             text: $('.def').innerHTML,
-            picture: canvas ? `<img src="${canvas.toDataURL()}">` : !added ? `<b>You might say</b>${$('.says').innerHTML}` : `<div><b>Without</b>${without}</div><div><b>With</b>${added}</div>`,
+            picture: canvas ? `<img src="${canvas.toDataURL()}">` : !added ? `<b>${$('.rest h2').innerHTML}</b>${$('.says').innerHTML}` : `<div><b>${withoutName}</b>${without}</div><div><b>${addedName}</b>${added}</div>`,
             width: canvas?.width,
           };
         });

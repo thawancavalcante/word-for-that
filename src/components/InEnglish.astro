@@ -1,0 +1,8 @@
+---
+import type { Language } from '../lib/language';
+import { pageTexts } from '../lib/texts';
+
+/** The mark beside a link to a page in English, on a page that is not. The space lets it go to the next line. */
+interface Props { language: Language }
+---
+{' '}<small class="foreign">{pageTexts[Astro.props.language].inEnglish}</small>

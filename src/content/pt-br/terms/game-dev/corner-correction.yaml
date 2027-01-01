@@ -1,0 +1,19 @@
+from: "87b13542"
+aliases: [jump corner correction]
+definition: Desvia o personagem quando o pulo só raspa em uma quina.
+says:
+  - Ele bate a cabeça na pontinha do bloco.
+  - Eu já estava quase passando e o pulo parou.
+  - Uma beirada de nada acaba com o meu pulo.
+search: [cabeça bate na quina do bloco, pulo para no canto do bloco, personagem trava na quina, desviar do bloco durante o pulo, pulo interrompido por poucos pixels]
+prompt: >-
+  Adicione **corner correction**: se o pulo bater em uma quina com até **{value}**
+  do personagem, mova-o para o lado e o pulo continua. Uma batida maior ainda
+  interrompe o pulo.
+control: Corner correction
+adjust:
+  - Uma raspada de leve ainda interrompe o pulo? Peça mais corner correction, como 24 px.
+  - O personagem escapa de blocos que deveriam parar o pulo? Peça menos corner correction, como 12 px.
+watch:
+  - { title: Escapar de tudo, text: "Se a cabeça bate no meio do bloco, o pulo tem que parar. Mover o personagem tanto assim parece defeito." }
+  - { title: Empurrado para dentro da parede, text: "Só mova o personagem se houver espaço livre ao lado do bloco." }

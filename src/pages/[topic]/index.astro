@@ -1,61 +1,10 @@
 ---
-import '../../styles/sheet.css';
-import '../../styles/topic.css';
-import { SITE_NAME } from '../../config';
-import Base from '../../layouts/Base.astro';
+import Topic from '../../components/Topic.astro';
 import { loadSite } from '../../lib/site';
-import { topicData, topicSnippet } from '../../lib/snippet';
-import { joinUnits, plain } from '../../lib/text';
-import { topicWords } from '../../lib/topic';
 
 export async function getStaticPaths() {
   const { topics, terms } = await loadSite();
   return topics.map((topic) => ({ params: { topic: topic.id }, props: { topic, topics, terms } }));
 }
-const { topic, topics, terms } = Astro.props;
-const { sections, missing } = topicWords(terms, topic);
-const anchor = (name: string) => plain(name).replaceAll(' ', '-');
 ---
-<Base title={`${topic.name} · ${SITE_NAME}`} description={`${topic.name}. ${topic.line}.`} snippet={topicSnippet(topic, sections.flatMap((s) => s.terms.map((t) => t.data.name)))} data={topicData(topic)} picture={`${topic.name}: ${topic.first.join(', ')}.`}>
-  <div class="sheet">
-    <main class="topic">
-      <h1>{topic.name}</h1>
-      <p class="line">{topic.line}</p>
-      {sections.length > 1 && (
-        <nav class="jump" aria-label="Sections">
-          <ul>{sections.map((s) => <li><a href={`#${anchor(s.name)}`}>{s.name}</a></li>)}</ul>
-        </nav>
-      )}
-      {sections.map((s) => <>
-        <h2 id={anchor(s.name)}>{s.name}</h2>
-        <ul class="cards">
-          {s.terms.map(({ href, data: t }) => (
-            <li>
-              <div class="about">
-                <h3><a class="cover" href={href}>{t.name}</a></h3>
-                <p>{joinUnits(t.definition)}</p>
-              </div>
-              {t.demo ? (
-                <div class="picture needs-js" aria-hidden="true"><div class="shape" data-demo={t.demo} data-value={t.control?.default}><canvas></canvas></div></div>
-              ) : (
-                <div class="picture">
-                  {t.code
-                    ? <div class="shape code"><b>Without</b><span>{t.code.without}</span><b>With</b><span>{t.code.with}</span></div>
-                    : <ul class="shape says">{t.says.map((s) => <li>“{joinUnits(s)}”</li>)}</ul>}
-                </div>
-              )}
-            </li>
-          ))}
-        </ul>
-      </>)}
-      {missing.length > 0 && <>
-        <h2>Not written yet</h2>
-        <ul class="missing">{missing.map((name) => <li>{name}</li>)}</ul>
-      </>}
-    </main>
-    <nav class="index" aria-label="All topics">
-      <ul>{topics.map((x) => <li><a href={`/${x.id}`} aria-current={x.id === topic.id ? 'page' : undefined}>{x.name}</a></li>)}</ul>
-    </nav>
-  </div>
-</Base>
-<script>import '../../scripts/topic-page';</script>
+<Topic language="en" {...Astro.props} />

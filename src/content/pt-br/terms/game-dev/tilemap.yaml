@@ -1,0 +1,20 @@
+from: "9a3dfa00"
+aliases: [tile map]
+definition: Uma fase montada com peças quadradas que se repetem.
+says:
+  - Cada fase é uma imagem só, e mudar leva horas.
+  - Quero montar a fase como blocos de brinquedo.
+  - Desenho o mesmo pedaço de chão toda hora.
+search: [fase em uma grade de quadrados, repetir os mesmos pedaços de chão, pintar a fase quadrado por quadrado, mundo 2d feito de blocos, mapa de quadradinhos, montar cenário com peças, tileset]
+prompt: >-
+  Monte a fase como um **tilemap**: uma grade em que cada quadrado mostra uma
+  peça de um conjunto pequeno de imagens quadradas. Todas têm o mesmo tamanho e
+  se encaixam sem falhas. O personagem consegue pisar no chão e em cima das
+  paredes.
+adjust:
+  - A fase parece repetida demais? Peça duas ou três versões da mesma peça.
+watch:
+  - { title: Confundir as duas palavras, text: "O tileset é o conjunto de peças. O tilemap é a fase: ele diz qual peça vai em cada quadrado." }
+  - { title: Apagar uma camada inteira, text: "Uma fase pode ter camadas, como o céu atrás e o chão na frente. Em algumas ferramentas, apagar uma camada também apaga todas as peças dela." }
+related:
+  Sprite sheet: Uma imagem só com todos os quadros de uma animação.

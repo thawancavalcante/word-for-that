@@ -1,0 +1,5 @@
+"A grid with two walls, seen from above. An enemy is on the left and the coyote on the right. With pathfinding, a yellow route goes around both walls to the coyote. Without it, the enemy walks straight on and gets stuck at the first wall.": "Uma grade com duas paredes, vista de cima. O inimigo está à esquerda, e o coiote, à direita. Com pathfinding, uma rota amarela contorna as duas paredes até o coiote. Sem isso, o inimigo anda em linha reta e fica preso na primeira parede."
+"Pathfinding": "Pathfinding"
+"The enemy goes around the walls.": "O inimigo contorna as paredes."
+"The route has # steps from square to square, and no route is shorter.": "A rota tem # passos de um quadrado a outro, e não existe rota mais curta."
+"Without it, the enemy walks straight towards the coyote and gets stuck at the first wall.": "Sem isso, o inimigo anda reto na direção do coiote e fica preso na primeira parede."

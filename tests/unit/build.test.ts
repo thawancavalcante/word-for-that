@@ -11,7 +11,7 @@ function build(files: Record<string, string>) {
   const root = mkdtempSync('test-results/build-');
   try {
     for (const file of ['astro.config.mjs', 'package.json', 'tsconfig.json']) copyFileSync(file, `${root}/${file}`);
-    cpSync('src', `${root}/src`, { recursive: true, filter: (path) => !path.replaceAll('\\', '/').endsWith('src/content/terms') });
+    cpSync('src', `${root}/src`, { recursive: true, filter: (path) => !/src\/content\/(pt-br\/)?terms$/.test(path.replaceAll('\\', '/')) });
     for (const [file, text] of Object.entries({ 'terms/programming/idempotent.yaml': GOOD, ...files })) {
       mkdirSync(dirname(`${root}/src/content/${file}`), { recursive: true });
       writeFileSync(`${root}/src/content/${file}`, text);
@@ -30,6 +30,8 @@ test('a site of one term with only text builds', () => {
 
 const topics = readFileSync('src/content/topics.yaml', 'utf8');
 test.each([
+  ['a word in Portuguese without its English file', { 'pt-br/terms/ui/toast.yaml': 'definition: Um aviso.\nsays: [Um, Dois]\nprompt: Crie um **toast**.\nwatch: [{ title: Um, text: Dois }]\n' }, ['pt-br/terms/ui/toast.yaml: there is no English file']],
+  ['a word in Portuguese with an unknown field', { 'pt-br/terms/programming/idempotent.yaml': 'definitoin: Um aviso.\n' }, ['programming/idempotent', 'definitoin']],
   ['a term without a definition', { 'terms/ui/toast.yaml': GOOD.replace(/^definition: .*\n/m, '') }, ['ui/toast', 'definition']],
   ['a topic without its line', { 'topics.yaml': topics.replace(/^  line: .*\n/m, '') }, ['topics', 'line']],
   ['two topics with the same id', { 'topics.yaml': topics.replace(/^- id: .*$/gm, '- id: ui') }, ['duplicate', 'ui']],

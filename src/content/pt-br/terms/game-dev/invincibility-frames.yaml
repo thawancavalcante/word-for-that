@@ -1,0 +1,20 @@
+from: "7696c661"
+aliases: [i-frames, invulnerability frames, immunity frames, frames de invencibilidade]
+definition: Um momento em que nada fere você, após um golpe ou na esquiva.
+says:
+  - Os espinhos tiram toda a minha vida de uma vez.
+  - Levo outro golpe antes de conseguir sair.
+  - Um erro só me custou quatro corações.
+search: [piscar depois de levar dano, vida acaba rápido demais, tempo sem levar dano, invencível depois do golpe, rolar sem levar dano, esquiva que atravessa o ataque, levar dano várias vezes seguidas]
+prompt: >-
+  Adicione **invincibility frames**: após um golpe, o personagem fica **{value}**
+  sem levar dano e piscando, para o jogador ver. Depois, os golpes voltam a
+  valer.
+control: Invencibilidade
+adjust:
+  - O mesmo perigo ainda machuca várias vezes? Peça uma invencibilidade mais longa, como 1.200 ms.
+  - O jogador atravessa o perigo de propósito? Peça uma invencibilidade mais curta, como 700 ms.
+watch:
+  - { title: Nenhum sinal, text: "Se o personagem continua com a mesma aparência, o jogador não sabe quando está protegido nem quando isso acaba." }
+  - { title: Exceções, text: "Em alguns jogos, certos tipos de dano ainda valem nesse tempo. Se você quiser isso, diga quais." }
+origin: Frames, ou quadros, são as imagens paradas que o jogo mostra a cada segundo. É em quadros que se conta a duração desse momento.

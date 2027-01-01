@@ -1,0 +1,19 @@
+from: "17eb798a"
+aliases: [viewcone, view cone, cone de visão]
+definition: A área em que o inimigo consegue notar você.
+says:
+  - Passo bem na frente do guarda e ele não faz nada.
+  - Chego de fininho por trás e o inimigo me vê.
+  - Quero passar pelo guarda sem ele perceber.
+search: [jogo de furtividade, jogo stealth, até onde o inimigo enxerga, inimigo me vê pelas costas, guarda não me vê, onde o guarda não me pega, inimigo percebe o jogador]
+prompt: >-
+  Dê a cada inimigo um **vision cone** que alcança **{value}** à frente dos
+  olhos. Ele só nota o jogador dentro dessa área, e só se não houver parede entre
+  os dois. Mostre a área na tela, para o jogador planejar o caminho.
+control: Alcance
+adjust:
+  - O inimigo nota o jogador de longe demais? Peça um vision cone com alcance menor, como 80 px.
+  - Está fácil demais chegar perto do inimigo? Peça um vision cone com alcance maior, como 160 px.
+watch:
+  - { title: Enxergar através da parede, text: "A área sozinha não para na parede. Peça uma checagem de que não há nada entre o inimigo e o jogador." }
+  - { title: Fazer segredo da área, text: "Se o jogador não sabe até onde o inimigo enxerga, ser pego parece injusto. Desenhe a área, ou faça com que seja fácil aprender o tamanho dela." }

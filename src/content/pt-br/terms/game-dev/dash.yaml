@@ -1,0 +1,18 @@
+from: "d005fbfe"
+definition: Um impulso curto e muito rápido em uma direção.
+says:
+  - Correndo, ele não consegue atravessar o buraco.
+  - Quero um empurrão rápido para a frente.
+  - Ele precisa de um jeito rápido de escapar.
+search: [arrancada rápida, avanço rápido no ar, investida, impulso para a frente, botão para atravessar o buraco, teleporte curto]
+prompt: >-
+  Adicione um **dash**: um toque no botão leva o personagem **{value}** para a
+  frente, em linha reta e muito mais rápido que a corrida. Depois, o movimento
+  volta ao normal. No ar, só vale um dash até o personagem tocar o chão.
+control: Dash
+adjust:
+  - O dash parece fraco? Peça um dash mais longo, como 120 px.
+  - O jogador passa direto por partes da fase? Peça um dash mais curto, como 80 px.
+watch:
+  - { title: Voar, text: "Se o personagem puder repetir o dash no ar quantas vezes quiser, nenhum buraco vai ser um problema para ele." }
+  - { title: O tamanho do personagem, text: "100 px é longe para um personagem pequeno e perto para um grande. Teste a distância no seu jogo." }

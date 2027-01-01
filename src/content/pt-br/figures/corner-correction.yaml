@@ -1,0 +1,8 @@
+"The coyote jumps up beside a block, and the front of its head hits the corner. With corner correction it moves a little to the side, goes on and lands on the block. Without that, it falls back to the ground.": "O coiote pula ao lado de um bloco, e a frente da cabeça bate na quina. Com corner correction, ele vai um pouco para o lado, continua subindo e pousa em cima do bloco. Sem isso, ele cai de volta no chão."
+"Only # px of the head hit the block, but # px is the limit: the coyote falls.": "Só # px da cabeça batem no bloco, mas o limite é de # px: o coiote cai."
+"Only # px of the head hit the block.": "Só # px da cabeça batem no bloco."
+"The limit is # px, so the game moves the coyote aside and the jump goes on.": "O limite é de # px, então o jogo move o coiote para o lado e o pulo continua."
+"The limit is # px: that is a lot.": "O limite é de # px: isso é muito."
+"Even a clear hit would not stop the coyote.": "Nem uma batida em cheio pararia o coiote."
+"Without it, # px of the head under the block are enough to stop the jump, and the coyote falls.": "Sem isso, bastam # px da cabeça embaixo do bloco para parar o pulo, e o coiote cai."
+"limit # px": "limite # px"

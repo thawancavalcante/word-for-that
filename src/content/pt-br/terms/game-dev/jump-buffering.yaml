@@ -1,0 +1,19 @@
+from: "dca12bb5"
+aliases: [input buffering]
+definition: O pulo apertado pouco antes de tocar o chão ainda vale.
+says:
+  - Aperto pular quase no chão e ele não pula.
+  - Preciso esperar o pé tocar o chão para subir.
+  - Se aperto rápido, um pulo sai e outro não.
+search: [apertei cedo demais e não pulou, pular assim que toca o chão, guardar o último botão apertado, jogo ignora o botão no ar, pulo seguido não funciona, pulo não sai quando cai no chão]
+prompt: >-
+  Adicione **jump buffering**: quando o jogador apertar pular no ar, lembre
+  disso por **{value}**. Se o personagem tocar o chão nesse tempo, ele pula na
+  hora. Cada toque vale uma vez, e botão segurado não conta.
+control: Jump buffering
+adjust:
+  - Um toque adiantado ainda se perde? Peça um jump buffering mais longo, como 150 ms.
+  - O personagem pula quando você já não quer? Peça um jump buffering mais curto, como 80 ms.
+watch:
+  - { title: Quicar sem parar, text: "Se o jogo olha para o botão segurado em vez de um novo toque, o personagem pula de novo toda vez que chega ao chão." }
+  - { title: "Um toque, dois pulos", text: "Se o jogo não esquece o toque depois do pulo, o mesmo toque pode fazer o personagem pular duas vezes." }

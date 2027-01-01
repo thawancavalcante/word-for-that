@@ -1,3 +1,4 @@
+import { spoken } from './language';
 import type { Box } from './shapes';
 import type { Demo, DemoOptions } from './types';
 
@@ -100,7 +101,7 @@ function makePen(c: CanvasRenderingContext2D): Pen {
       c.textAlign = align;
       c.textBaseline = 'alphabetic';
       c.fillStyle = INK;
-      c.fillText(text, x, y);
+      c.fillText(spoken(c, text), x, y);
       c.textAlign = 'left';
     },
     ground: (y) => pen.line([[0, y], [pen.W, y]], INK),

@@ -1,0 +1,20 @@
+from: "9e2959eb"
+aliases: [grace period]
+definition: Um instante depois de sair da beirada em que o pulo ainda vale.
+says:
+  - Eu aperto pular na beirada e ele cai.
+  - O pulo parece injusto.
+  - Perto da beirada, o jogo ignora o meu botão.
+search: [pulo na beirada não funciona, aperto pular e o boneco cai, pulo não sai na ponta da plataforma, apertei um pouco tarde e caí, pular logo depois de sair da plataforma, pulo falha no fim do bloco]
+prompt: >-
+  Adicione **coyote time** ao pulo: o jogador ainda pode pular até **{value}**
+  depois que o personagem passa da beirada. Vale uma vez por queda, e nunca
+  depois de um pulo.
+control: Coyote time
+adjust:
+  - O personagem pula do nada, já no ar? Peça um coyote time mais curto, como 100 ms.
+  - O pulo na beirada ainda falha? Peça um coyote time mais longo, como 150 ms.
+watch:
+  - { title: Pulo duplo de graça, text: "Se esse tempo também contar depois de um pulo, o jogador ganha um segundo pulo no ar." }
+  - { title: Andar no ar, text: "Com um tempo longo demais, dá para ver o personagem pulando do nada. O comum é entre 100 e 200 ms." }
+origin: O nome vem do coiote do desenho animado, que passa correndo do penhasco e fica um instante parado no ar antes de cair.

@@ -1,5 +1,6 @@
 import { pageValue } from '../lib/prompt';
 import { DT, LATE, LEVELS, RUN, scripted, Sim, type Level, type Point, type Run, type SimEvent } from './lib/coyote-sim';
+import { spoken } from './lib/language';
 import { clamp, drawHero, GREY, INK, NARROW, sizeCanvas, SUN, ZONE } from './lib/shared';
 import type { DemoMeta, DemoModule } from './lib/types';
 
@@ -77,7 +78,7 @@ function drawZone(c: CanvasRenderingContext2D, { ground: [first] }: Level, ms: n
   c.fillStyle = INK;
   c.font = `600 ${15 * px}px Franklin`;
   c.textAlign = 'center';
-  const text = millis(ms);
+  const text = spoken(c, millis(ms));
   c.fillText(text, Math.min((from + to) / 2, from + LABEL_END - c.measureText(text).width / 2), y - 68);
   c.textAlign = 'left';
 }
@@ -102,10 +103,10 @@ function tags(c: CanvasRenderingContext2D, a: Point, b: Point, px: number) {
   c.fillStyle = INK;
   c.font = `600 ${TAG * px}px Franklin`;
   c.textAlign = 'center';
-  c.fillText('with', b.x + 4, b.y - 54);
+  c.fillText(spoken(c, 'with'), b.x + 4, b.y - 54);
   c.textAlign = 'right';
   const { right, base } = underFeet(a, px);
-  c.fillText('without', right, base);
+  c.fillText(spoken(c, 'without'), right, base);
   c.textAlign = 'left';
 }
 

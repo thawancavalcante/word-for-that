@@ -1,0 +1,6 @@
+"The coyote runs past a flag and falls into a pit. With a checkpoint it starts again at the flag. Without one, it goes all the way back to the start.": "O coiote passa por uma bandeira e cai em um buraco. Com um checkpoint, ele recomeça na bandeira. Sem checkpoint, ele volta lá para o início."
+"Checkpoint": "Checkpoint"
+"The coyote falls, and starts again at the checkpoint that it passed, not at the start.": "O coiote cai e recomeça no checkpoint por onde passou, não no início."
+"Without it, the coyote falls and has to run the whole way again from the start.": "Sem isso, o coiote cai e precisa correr tudo de novo desde o início."
+"start": "início"
+"checkpoint": "checkpoint"

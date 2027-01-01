@@ -1,0 +1,18 @@
+from: "37b5f68b"
+aliases: [greyboxing, blockout, blockmesh]
+definition: Testar a fase com blocos simples antes de fazer a arte.
+says:
+  - A arte ficou pronta, mas o buraco é largo demais.
+  - A cada mudança, tenho que desenhar a fase de novo.
+  - Quero jogar a fase antes de desenhar tudo.
+search: [testar a fase antes de desenhar, fase feita de caixas, rascunho da fase, protótipo de fase, fase sem arte, blocos cinza para testar]
+prompt: >-
+  Comece pelo **grayboxing**: monte a fase com blocos cinza simples, já no
+  tamanho final, e me deixe jogar com o movimento real do personagem. Nada de
+  arte ainda. Todo bloco precisa ser fácil de mover.
+adjust:
+  - As portas parecem estreitas? Peça portas com a largura de pelo menos dois personagens.
+  - As paredes parecem baixas? Peça paredes com o dobro da altura do personagem.
+watch:
+  - { title: Blocos do tamanho errado, text: "Se os blocos não têm o tamanho final, um pulo que funciona no teste pode falhar na fase pronta." }
+  - { title: Medo de apagar, text: "Blocos simples são rápidos de fazer. Se um pedaço da fase não funciona, jogue fora e tente outro." }

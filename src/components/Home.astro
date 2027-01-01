@@ -1,0 +1,42 @@
+---
+import '../styles/home.css';
+import Base from '../layouts/Base.astro';
+import InEnglish from './InEnglish.astro';
+import { drawing } from '../lib/drawings';
+import { homePath, type Language } from '../lib/language';
+import { loadSite } from '../lib/site';
+import { homeData } from '../lib/snippet';
+import { plain } from '../lib/text';
+import { pageTexts } from '../lib/texts';
+import { topicWords } from '../lib/topic';
+
+interface Props { language: Language }
+const { language } = Astro.props;
+const texts = pageTexts[language];
+const { topics, terms } = await loadSite(language);
+---
+<Base {language} other={homePath(language === 'en' ? 'pt-BR' : 'en')} title={texts.homeTitle} description={texts.homeAbout} picture={texts.homePicture} data={homeData(language)} entry>
+  <main class="home">
+    <h1>{texts.question}</h1>
+    <p class="lead">{texts.lead}</p>
+    <ul class="grid">
+      {topics.map((topic) => {
+        const { count, sections } = topicWords(terms, topic);
+        const own = sections.flatMap((s) => s.terms);
+        const hreflang = topic.foreign && 'en'; // the mark of a topic is also the one of its words
+        return <li>
+          <div class="drawing" aria-hidden="true" set:html={drawing(topic.drawing, language)} />
+          <h2><a class="cover" href={topic.href} {hreflang}>{topic.name}</a>{topic.foreign && <InEnglish {language} />}</h2>
+          <p class="line">{topic.line}</p>
+          <ul class="terms">
+            {topic.first.map((name) => {
+              const term = own.find((t) => plain(t.data.name) === plain(name));
+              return <li>{term ? <a href={term.href} hreflang={term.foreign && 'en'}>{name}{term.foreign && !topic.foreign && <InEnglish {language} />}</a> : <span>{name}</span>}</li>;
+            })}
+          </ul>
+          {count > 0 && <a class="all" href={topic.href} {hreflang}>{texts.allWords(count)}<span class="sr">{texts.ofTopic(topic.name)}</span></a>}
+        </li>;
+      })}
+    </ul>
+  </main>
+</Base>

@@ -142,7 +142,7 @@ test.describe('entry page', () => {
 
   test('Tab reaches each topic, then its terms and the link to all of them', async ({ page }) => {
     await page.goto('/');
-    await page.locator('#q').focus();
+    await page.locator('.top nav a').focus();
     for (const topic of topics) {
       for (const id of [topic.id, ...firstOf(topic).map((t) => t.id), topic.id]) {
         await page.keyboard.press('Tab');

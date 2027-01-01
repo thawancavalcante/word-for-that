@@ -1,0 +1,31 @@
+# The topics in Brazilian Portuguese, by the id of src/content/topics.yaml. A topic with a word in Portuguese also needs the names of its sections.
+game-dev:
+  name: Game dev
+  line: Como é a sensação de jogar
+  sections:
+    Movement: Movimento
+    Hits: Golpes
+    Camera: Câmera
+    World: Mundo
+    Behind the scenes: Nos bastidores
+game-design:
+  name: Game design
+  line: O que faz a pessoa continuar jogando
+ui:
+  name: UI
+  line: O que a pessoa vê e toca
+animation:
+  name: Animação
+  line: Como as coisas se movem
+visual-effects:
+  name: Efeitos visuais
+  line: Fogo, luz e fumaça
+video-editing:
+  name: Edição de vídeo
+  line: Como as cenas se juntam
+programming:
+  name: Programação
+  line: Como o código se comporta
+sound:
+  name: Som
+  line: O que a pessoa ouve

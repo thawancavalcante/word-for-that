@@ -1,0 +1,18 @@
+from: "b1fb3a14"
+definition: Área invisível que causa dano no que toca; a que recebe o dano é a hurtbox.
+says:
+  - Minha espada encosta no inimigo e não acerta.
+  - O inimigo me machuca de longe demais.
+  - Levei dano de uma coisa que nem encostou em mim.
+search: [hurtbox, golpe passa e não acerta, área de dano da arma, caixa de colisão, dano sem encostar, colisão do ataque]
+prompt: >-
+  Dê a cada ataque uma **hitbox**: uma área invisível com **{value}** do tamanho
+  da arma, ligada só durante o ataque. Coloque uma hurtbox em volta de cada
+  corpo. Quando as duas se tocarem, conte um golpe só por ataque.
+control: Hitbox
+adjust:
+  - Um golpe que claramente acertou não conta? Peça uma hitbox maior, como 120%.
+  - O inimigo se machuca antes de a arma chegar? Peça uma hitbox menor, como 90%.
+watch:
+  - { title: Sempre ligada, text: "Se a hitbox continua ligada depois do ataque, a espada machuca os inimigos mesmo quando o jogador só passa por eles." }
+  - { title: Falhas no corpo, text: "Se o corpo tem várias hurtboxes com espaço entre elas, um ataque pode passar no meio sem acertar." }

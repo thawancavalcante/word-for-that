@@ -1,0 +1,20 @@
+from: "b8a59faa"
+aliases: [ray casting]
+definition: Uma linha invisível que avisa qual é a primeira coisa em que ela bate.
+says:
+  - O laser atravessa a parede.
+  - O jogo precisa saber o que há na frente dele.
+  - O inimigo atira em mim de trás da parede.
+search: [tiro atravessa a parede, saber para onde a arma aponta, ver se tem algo no caminho, linha de visão, distância até a parede, mira a laser, detectar o que está na frente]
+prompt: >-
+  Use um **raycast**: lance, a partir do personagem, uma linha reta invisível
+  para a frente, inclinada **{value}** para cima. Informe a primeira coisa em que
+  ela bate e a distância. Ignore o próprio personagem e defina o alcance da
+  linha.
+control: Ângulo
+adjust:
+  - A linha para em um muro baixo? Peça um ângulo maior, como 30°.
+  - A linha passa por cima do que você quer acertar? Peça um ângulo menor, como 10°.
+watch:
+  - { title: Bater em si mesmo, text: "Se a linha começa dentro do personagem, a primeira coisa que ela encontra pode ser ele mesmo." }
+  - { title: Lista fora de ordem, text: "Algumas ferramentas informam tudo o que está na linha, mas não do mais perto ao mais longe. Se você precisa da primeira coisa, peça a mais próxima." }

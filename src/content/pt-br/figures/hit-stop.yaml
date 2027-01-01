@@ -1,0 +1,6 @@
+"The coyote runs into a block. Both freeze for a moment when the hit lands, then the block flies off.": "O coiote corre e bate em um bloco. Os dois congelam por um instante na hora da batida, e depois o bloco sai voando."
+"At # ms nothing freezes: the block flies off at once.": "Com # ms, nada congela: o bloco sai voando na hora."
+"Both freeze for # ms when the hit lands.": "Os dois congelam por # ms na hora da batida."
+"Without it, the hit lands and the block flies off at once.": "Sem isso, o coiote bate e o bloco sai voando na hora."
+"hit": "batida"
+"frozen # ms": "pausa # ms"

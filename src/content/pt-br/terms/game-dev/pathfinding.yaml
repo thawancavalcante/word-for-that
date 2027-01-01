@@ -1,0 +1,19 @@
+from: "a5351cdd"
+aliases: [path finding]
+definition: Achar um caminho que desvia do que está na frente.
+says:
+  - O inimigo anda contra a parede e fica preso.
+  - Ele não consegue dar a volta no muro sozinho.
+  - Eu clico em um lugar e eles não sabem chegar lá.
+search: [inimigo preso na parede, desviar de obstáculos, caminho mais curto até o alvo, busca de caminho, achar a saída do labirinto, inimigo não consegue me alcançar, fazer o inimigo contornar o muro]
+prompt: >-
+  Adicione **pathfinding** aos inimigos: cada um acha um caminho curto até o
+  jogador, contornando as paredes, e segue por ele. Quando o jogador ou uma
+  parede mudar de lugar, ache outro caminho. Se não houver nenhum, o inimigo
+  espera.
+adjust:
+  - O caminho é mais longo do que precisa? Peça o caminho mais curto.
+  - O jogo fica lento enquanto procura um caminho? Peça uma grade com quadrados maiores.
+watch:
+  - { title: Uma grade fina demais, text: "Com quadrados muito pequenos, há muito mais lugares para conferir, e a busca fica lenta." }
+  - { title: Caminho não é movimento, text: "O caminho só diz para onde ir. Peça à parte como o inimigo anda e vira." }

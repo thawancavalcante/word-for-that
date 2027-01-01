@@ -2,9 +2,13 @@
 import '../styles/site.css';
 import { SITE_NAME } from '../config';
 import { pageAddress, shareImage } from '../lib/address';
+import { homePath, type Language } from '../lib/language';
 import { asJson } from '../lib/snippet';
+import { pageTexts } from '../lib/texts';
 
 interface Props {
+  language?: Language;
+  other?: string; // the address of the same page in the other language, when it has one
   title: string;
   description: string;
   snippet?: string; // for search engines, when it says more than the description, which a chat shows
@@ -14,20 +18,26 @@ interface Props {
   editUrl?: string;
   noindex?: boolean; // a page that search engines must not list, so it has no canonical address and no share image
 }
-const { title, description, snippet = description, data = [], picture, entry = false, editUrl, noindex = false } = Astro.props;
+const { language = 'en', other, title, description, snippet = description, data = [], picture, entry = false, editUrl, noindex = false } = Astro.props;
+const texts = pageTexts[language], home = homePath(language);
+const otherLanguage: Language = language === 'en' ? 'pt-BR' : 'en';
+const address = pageAddress(Astro.url.pathname);
+const versions = other ? { [language]: address, [otherLanguage]: pageAddress(other) } : {};
 ---
 <!doctype html>
-<html lang="en">
+<html lang={language}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={snippet} />
     {noindex ? <meta name="robots" content="noindex" /> : <>
-      <link rel="canonical" href={pageAddress(Astro.url.pathname)} />
+      <link rel="canonical" href={address} />
+      {other && [['en', versions.en], ['pt-BR', versions['pt-BR']], ['x-default', versions.en]].map(([hreflang, href]) => <link rel="alternate" {hreflang} {href} />)}
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      <meta property="og:url" content={pageAddress(Astro.url.pathname)} />
+      <meta property="og:url" content={address} />
+      {language !== 'en' && <meta property="og:locale" content={language.replace('-', '_')} />}
       <meta property="og:image" content={shareImage(Astro.url.pathname)} />
       <meta property="og:image:alt" content={picture} />
       <meta name="twitter:card" content="summary_large_image" />
@@ -40,17 +50,17 @@ const { title, description, snippet = description, data = [], picture, entry = f
   </head>
   <body>
     <header class:list={['top', { 'entry-top': entry }]}>
-      <a class="mark" href="/">{SITE_NAME}</a>
+      <a class="mark" href={home}>{SITE_NAME}</a>
       <div class="search needs-js" role="search">
-        <label class="sr" for="q">Describe what you want</label>
-        <input id="q" autocomplete="off" placeholder={entry ? 'Or describe it: jump feels unfair' : 'Describe it: jump feels unfair'} />
+        <label class="sr" for="q">{texts.searchLabel}</label>
+        <input id="q" autocomplete="off" placeholder={entry ? texts.searchHintHome : texts.searchHint} />
         <div class="results" id="results" hidden></div>
         <p class="sr" id="results-live" role="status"></p>
       </div>
-      {!entry && <nav><a href="/">Topics</a></nav>}
+      {(!entry || other) && <nav>{!entry && <a href={home}>{texts.topics}</a>}{other && <a href={other} lang={otherLanguage} hreflang={otherLanguage}>{pageTexts[otherLanguage].ownName}</a>}</nav>}
     </header>
     <slot />
-    {editUrl && <footer class="end">Something missing? <a href={editUrl}>Edit this entry on GitHub</a></footer>}
+    {editUrl && <footer class="end">{texts.missing} <a href={editUrl}>{texts.edit}</a></footer>}
     <script>import '../scripts/search-box';</script>
   </body>
 </html>

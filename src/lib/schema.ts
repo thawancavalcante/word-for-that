@@ -1,9 +1,9 @@
 import { z } from 'astro/zod';
 import { plain } from './text';
 
-const line = z.string().trim().min(1);
+export const line = z.string().trim().min(1);
 /** Text the page shows exactly as written. Messages say the marks in words, because Astro prints ** as bold. */
-const plainLine = line.refine((text) => !/\*\*|\{value\}/.test(text), 'cannot use bold marks (two asterisks) or {value}, because only the prompt can have bold text and the value');
+export const plainLine = line.refine((text) => !/\*\*|\{value\}/.test(text), 'cannot use bold marks (two asterisks) or {value}, because only the prompt can have bold text and the value');
 
 const control = z
   .strictObject({

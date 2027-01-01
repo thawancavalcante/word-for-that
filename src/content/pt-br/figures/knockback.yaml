@@ -1,0 +1,7 @@
+"The coyote hits an enemy with a sword. The enemy slides away from the coyote, fast at first and then slower. Gray copies show where it was. Without knockback it stays in front of the coyote.": "O coiote acerta um inimigo com uma espada. O inimigo desliza para longe, rápido no começo e depois mais devagar. Cópias em cinza mostram por onde ele passou. Sem knockback, ele fica parado na frente do coiote."
+"At # px, the hit lands, but the enemy does not move.": "Com # px, o golpe acerta, mas o inimigo não sai do lugar."
+"The hit pushes the enemy # px away.": "O golpe empurra o inimigo # px para longe."
+"The push starts fast and stops softly.": "O empurrão começa rápido e para com suavidade."
+"That is far: the coyote has to run before the next hit.": "É longe: o coiote precisa correr antes do próximo golpe."
+"Without it, the hit lands, but the enemy stays right in front of the coyote.": "Sem isso, o golpe acerta, mas o inimigo continua bem na frente do coiote."
+"pushed # px": "empurra # px"

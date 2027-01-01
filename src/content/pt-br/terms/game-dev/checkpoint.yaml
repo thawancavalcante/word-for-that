@@ -1,0 +1,22 @@
+from: "bf3027fe"
+aliases: [respawn point, ponto de controle]
+definition: O lugar de onde você recomeça depois de perder.
+says:
+  - Errei uma vez e tenho que jogar a fase toda de novo.
+  - Repito a parte fácil dez vezes até chegar na difícil.
+  - Ele cai e volta lá para o começo.
+search: [voltar perto de onde morri, não voltar para o começo da fase, bandeira no meio da fase, salvar no meio da fase, guardar até onde o jogador chegou, lugar onde o personagem renasce]
+prompt: >-
+  Coloque um **checkpoint** antes de cada parte difícil da fase. Quando o
+  jogador passar por ele, mostre com clareza que está ativo. Quem perde
+  recomeça no último checkpoint ativo, e não no início.
+adjust:
+  - O jogador repete uma parte longa e fácil? Peça um checkpoint logo antes da parte difícil.
+  - Perder não faz diferença nenhuma? Peça menos checkpoints.
+watch:
+  - { title: Nenhum sinal, text: "Se nada muda quando o jogador passa por um checkpoint, ele não sabe de onde vai recomeçar." }
+  - { title: Confundir com salvar o jogo, text: "O checkpoint pode sumir quando você fecha o jogo. Se o jogador precisa continuar outro dia, peça também para salvar." }
+related:
+  Difficulty curve: Como o desafio cresce enquanto o jogador melhora.
+  Risk and reward: Um prêmio maior para uma escolha mais perigosa.
+  Permadeath: Quando o personagem morre, é para sempre.

@@ -1,5 +1,10 @@
+import { START, type Language } from '../lib/language';
 import { search, type SearchTerm } from '../lib/search';
 import { joinUnits } from '../lib/text';
+import { scriptTexts } from '../lib/texts';
+import { GRAMMARS } from '../lib/words';
+
+const language = document.documentElement.lang as Language, texts = scriptTexts[language];
 
 const input = document.getElementById('q') as HTMLInputElement;
 const box = document.getElementById('results')!;
@@ -11,7 +16,7 @@ let terms: SearchTerm[] | undefined, failed = false, loading: Promise<void> | un
 const load = () => (loading ??= get());
 const get = () => {
   failed = false;
-  return fetch('/search.json')
+  return fetch(`${START[language]}/search.json`)
     .then(async (response) => {
       if (!response.ok) throw new Error(`search.json: ${response.status}`);
       terms = await response.json();
@@ -24,23 +29,24 @@ function show() {
   box.textContent = '';
   box.hidden = !input.value.trim();
   if (box.hidden) return;
-  const found = terms ? search(terms, input.value) : [];
+  const found = terms ? search(terms, input.value, undefined, GRAMMARS[language]) : [];
   for (const term of found) {
     const link = document.createElement('a');
     const name = document.createElement('b');
     const about = document.createElement('span');
     link.href = term.href;
+    if (term.foreign) link.hreflang = 'en';
     name.textContent = term.name;
-    about.textContent = joinUnits(`${term.topic}. ${term.definition}`);
+    about.textContent = joinUnits(`${term.topic}. ${term.foreign ? texts.inEnglish : term.definition}`);
     link.append(name, about);
     box.append(link);
   }
   if (!found.length) {
     const none = document.createElement('p');
     none.textContent =
-      terms ? 'No match yet. Try another way to say it.'
-      : failed ? 'The search did not load. Check your connection, then type again.'
-      : 'Loading the words…';
+      terms ? texts.noMatch
+      : failed ? texts.searchFailed
+      : texts.searchLoading;
     box.append(none);
   }
 }
@@ -58,7 +64,7 @@ function announce() {
   timer = window.setTimeout(() => {
     if (box.hidden) return;
     const count = box.querySelectorAll('a').length;
-    live.textContent = count ? `${count} result${count === 1 ? '' : 's'}` : box.textContent;
+    live.textContent = count ? texts.results(count) : box.textContent;
   }, 600);
 }
 

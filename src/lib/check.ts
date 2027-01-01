@@ -1,4 +1,5 @@
 import { readdirSync } from 'node:fs';
+import type { Language } from './language';
 import type { TermData, TopicData } from './schema';
 import { plain } from './text';
 import { findTerm } from './topic';
@@ -6,6 +7,8 @@ import { findTerm } from './topic';
 export interface TermFile {
   id: string; // "game-dev/coyote-time"
   data: TermData;
+  foreign?: true; // on a site in Portuguese: its page is the English one
+  also?: string[]; // on a site in Portuguese: its names in English
 }
 
 /** Files that would be left out without a word, because only .yaml files are read. Names that start with a dot, such as .DS_Store, are ignored. */
@@ -20,24 +23,48 @@ export function checkFiles(folder: string) {
  * The unit keeps years out: "1960 film", "the 1990s". Sizes and fractions are fine too: "1920 x 1080 px", "1/1000 s".
  */
 const NO_COMMA = /(?<![\d.,/]|\d ?[x×] ?)\d{4,}(?:\.\d+)?(?=(?:(?: to | ?[-–] ?)[\d.,]+)?(?: ?(?:ms|px|dB)\b| ?%| s\b))/;
+/** The same in Portuguese, where the point and the comma change places: "de 1000 a 2.000 ms". */
+const NO_POINT = /(?<![\d.,/]|\d ?[x×] ?)\d{4,}(?:,\d+)?(?=(?:(?: a | ?[-–] ?)[\d.,]+)?(?: ?(?:ms|px|dB|metros|vezes)\b| ?%| s\b))/;
+/** A point that is not before three digits, "1.5", or that comes after a zero, "0.125". */
+const POINT = /(?<![\d.,])(?:0\.\d+|\d+\.(?!\d{3}(?!\d))\d+)/;
+/** A number of 1000 or more as English writes it: "1,200". */
+const ENGLISH = /(?<![\d.,])[1-9]\d{0,2}(?:,\d{3})+(?![\d,])/;
+
+const numberErrors: Record<Language, (text: string) => string[]> = {
+  en(text) {
+    const number = text.match(NO_COMMA)?.[0];
+    return number ? [`"${number}" needs a comma: ${Number(number).toLocaleString('en-US')}`] : [];
+  },
+  'pt-BR'(text) {
+    const number = text.match(NO_POINT)?.[0], decimal = text.match(POINT)?.[0], english = text.match(ENGLISH)?.[0];
+    return [
+      ...(number ? [`"${number}" needs a point: ${Number(number.replace(',', '.')).toLocaleString('pt-BR')}`] : []),
+      ...(decimal ? [`"${decimal}" needs a comma: ${decimal.replace('.', ',')}`] : []),
+      ...(english ? [`"${english}" needs a point: ${english.replaceAll(',', '.')}`] : []),
+    ];
+  },
+};
+
 /** Texts use American spelling. "Greyboxing" is a name that people use. */
 const GREY = /\bgrey\b/i;
 /** Left out: code and links are not ours to change, and `search` holds what people type. */
 const AS_WRITTEN = ['code', 'sources', 'search'];
 
 /** What is wrong inside the texts of the data, with the path of each field. */
-function textErrors(data: unknown, path: string[] = []): string[] {
+export function textErrors(data: unknown, language: Language = 'en', path: string[] = []): string[] {
   if (typeof data === 'string') {
     const errors = data.includes('\u00a0') ? ['has a non-breaking space (U+00A0). Type a normal space: the page keeps a number and its unit together'] : [];
-    const number = !AS_WRITTEN.includes(path[0]!) && data.replaceAll('**', '').match(NO_COMMA)?.[0];
-    if (number) errors.push(`"${number}" needs a comma: ${Number(number).toLocaleString('en-US')}`);
-    const grey = !AS_WRITTEN.includes(path[0]!) && data.match(GREY)?.[0];
+    if (!AS_WRITTEN.includes(path[0]!)) errors.push(...numberErrors[language](data.replaceAll('**', '')));
+    const grey = language === 'en' && !AS_WRITTEN.includes(path[0]!) && data.match(GREY)?.[0];
     if (grey) errors.push(`write "gray", not "${grey}"`);
     return errors.map((e) => `${path.join('.')}: ${e}`);
   }
   if (!data || typeof data !== 'object') return [];
-  return Object.entries(data).flatMap(([key, x]) => textErrors(x, [...path, key]));
+  return Object.entries(data).flatMap(([key, x]) => textErrors(x, language, [...path, key]));
 }
+
+/** Bold marks that are never closed. */
+export const boldErrors = (prompt: string) => ((prompt.match(/\*\*/g)?.length ?? 0) % 2 ? ['has bold marks (two asterisks) that are never closed'] : []);
 
 /** Rules that need more than one file. Each message names the file and the field. */
 export function checkContent(topics: TopicData[], terms: TermFile[], demos: string[]) {

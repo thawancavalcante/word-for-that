@@ -1,0 +1,64 @@
+---
+import '../styles/sheet.css';
+import '../styles/topic.css';
+import { SITE_NAME } from '../config';
+import Base from '../layouts/Base.astro';
+import InEnglish from './InEnglish.astro';
+import type { Language } from '../lib/language';
+import { figureWords, type Term, type Topic } from '../lib/site';
+import { topicData, topicSnippet } from '../lib/snippet';
+import { joinUnits, plain } from '../lib/text';
+import { pageTexts } from '../lib/texts';
+import { topicWords } from '../lib/topic';
+
+interface Props { language: Language; topic: Topic; topics: Topic[]; terms: Term[] }
+const { language, topic, topics, terms } = Astro.props;
+const texts = pageTexts[language];
+const { sections, missing } = topicWords(terms, topic, texts.more);
+const words = sections.flatMap((s) => s.terms.filter((t) => !t.foreign).map((t) => t.data.name));
+const wordsOf = await figureWords(language);
+const anchor = (name: string) => plain(name).replaceAll(' ', '-');
+---
+<Base {language} other={topic.other} title={`${topic.name} · ${SITE_NAME}`} description={`${topic.name}. ${topic.line}.`} snippet={topicSnippet(topic, words, language)} data={topicData(topic, language)} picture={`${topic.name}: ${topic.first.join(', ')}.`}>
+  <div class="sheet">
+    <main class="topic">
+      <h1>{topic.name}</h1>
+      <p class="line">{topic.line}</p>
+      {sections.length > 1 && (
+        <nav class="jump" aria-label={texts.sections}>
+          <ul>{sections.map((s) => <li><a href={`#${anchor(s.name)}`}>{s.name}</a></li>)}</ul>
+        </nav>
+      )}
+      {sections.map((s) => <>
+        <h2 id={anchor(s.name)}>{s.name}</h2>
+        <ul class="cards">
+          {s.terms.map(({ href, foreign, data: t }) => (
+            <li>
+              <div class="about">
+                <h3><a class="cover" href={href} hreflang={foreign && 'en'}>{t.name}</a>{foreign && <InEnglish {language} />}</h3>
+                <p lang={foreign && 'en'}>{joinUnits(t.definition)}</p>
+              </div>
+              {t.demo ? (
+                <div class="picture needs-js" aria-hidden="true"><div class="shape" data-demo={t.demo} data-words={JSON.stringify(wordsOf(t.demo))} data-value={t.control?.default}><canvas></canvas></div></div>
+              ) : (
+                <div class="picture">
+                  {t.code
+                    ? <div class="shape code"><b>{texts.without}</b><span>{t.code.without}</span><b>{texts.with}</b><span>{t.code.with}</span></div>
+                    : <ul class="shape says">{t.says.map((s) => <li>“{joinUnits(s)}”</li>)}</ul>}
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      </>)}
+      {missing.length > 0 && <>
+        <h2>{texts.notWritten}</h2>
+        <ul class="missing">{missing.map((name) => <li>{name}</li>)}</ul>
+      </>}
+    </main>
+    <nav class="index" aria-label={texts.allTopics}>
+      <ul>{topics.map((x) => <li><a href={x.href} hreflang={x.foreign && 'en'} aria-current={x.id === topic.id ? 'page' : undefined}>{x.name}{x.foreign && <InEnglish {language} />}</a></li>)}</ul>
+    </nav>
+  </div>
+</Base>
+<script>import '../scripts/topic-page';</script>
