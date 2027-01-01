@@ -1,0 +1,28 @@
+name: Popover
+kind: noun
+definition: A small panel that opens beside what you clicked.
+says:
+  - The options cover what I am changing.
+  - For one small choice, I have to go to another page.
+  - Open the options right next to the button.
+search: [a small box attached to a button, options that open next to the button]
+prompt: >-
+  When the button is clicked, open a **popover**: a small panel beside the
+  button, with a small tip that points at it. The page stays bright and keeps
+  working. A click outside or Escape closes it. Keep it to a few simple
+  choices.
+demo: popover
+adjust:
+  - Hard to see which button it came from? Ask for it to touch the button, with a small tip that points at it.
+  - Cut by the edge of the screen? Ask for it to open on the side that has room.
+watch:
+  - { title: Too much inside, text: "A long form in a small panel is hard to use, and one click outside closes it. Give long tasks a page or a modal." }
+  - { title: One inside another, text: "A second panel that opens from the first is easy to get lost in. Keep all the choices in one." }
+related:
+  - { name: Tooltip }
+  - { name: Modal }
+  - { name: Drawer }
+sources:
+  - https://carbondesignsystem.com/components/popover/usage/
+  - https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using
+  - https://www.nngroup.com/articles/popups/

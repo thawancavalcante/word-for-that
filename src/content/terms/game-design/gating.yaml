@@ -1,0 +1,26 @@
+name: Gating
+kind: noun
+definition: A place stays closed until you have what opens it.
+says:
+  - Players run straight to the last area.
+  - They skip half of the map.
+  - This area should open only later in the game.
+search: [locked door and key, lock and key, keep players out of an area until later, cannot enter yet without an item, come back to an area with a new ability]
+prompt: >-
+  Use **gating** on the map: the last area stays closed until the player finds
+  what opens it, like a key or a new ability. Let players see the closed way
+  first, put what opens it in another area, and make sure they can always reach
+  it.
+demo: gating
+adjust:
+  - Players get lost? Ask for the key closer to the door.
+  - Want good players to get in early? Ask for a very strong monster in place of the door.
+watch:
+  - { title: Nothing to use it on, text: "If players get a key or a new tool far from any place that needs it, they forget it." }
+  - { title: It opens too early, text: "If the area opens before players have learned enough, they only fail there." }
+related:
+  - { name: Progression }
+  - { name: Skill tree }
+sources:
+  - https://www.boristhebrave.com/2021/02/27/lock-and-key-dungeons
+  - https://www.gamedeveloper.com/design/examining-gating-in-game-design

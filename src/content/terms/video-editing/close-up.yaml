@@ -1,0 +1,26 @@
+name: Close-up
+kind: noun
+definition: The face or a detail fills the frame.
+says:
+  - She is crying, but the camera is too far away to show it.
+  - The ring matters in the story, and nobody notices it.
+  - I want to see only his face when he hears the news.
+search: [CU, shot of only the face, show a small detail big, get nearer to the person, tight shot of the eyes, face fills the picture]
+prompt: >-
+  When the feeling matters, cut to a **close-up**: the face takes up **{value}**
+  of the height of the picture, with little around it. After it, go back to the
+  wider shot.
+control: { label: Close-up, min: 30, max: 100, step: 10, default: 80, unit: "%" }
+demo: close-up
+adjust:
+  - The room still pulls the eye away from the face? Ask for a bigger face, like 90%.
+  - The face feels too near? Ask for a smaller face, like 60%.
+watch:
+  - { title: Close shots with no reason, text: "Keep them for a feeling or a clue. If every shot is close, none of them feels important." }
+  - { title: Only the eyes in the picture, text: "That is an extreme close-up. Go back until the whole face is in the picture." }
+related:
+  - { name: Establishing shot }
+  - { name: Rule of thirds }
+sources:
+  - https://www.studiobinder.com/blog/close-up-shots/
+  - https://www.studiobinder.com/camera-shots/shot-size/close-up-shot/

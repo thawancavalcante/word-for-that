@@ -1,0 +1,28 @@
+name: Drop rate
+kind: noun
+aliases: [drop chance]
+definition: The chance that an item appears.
+says:
+  - Everyone finds the best sword in the first chest.
+  - Rare items are not rare at all in my game.
+  - Every enemy leaves the same thing when it dies.
+search: [loot table, how often an item appears, make an item rare, random items from chests and enemies]
+prompt: >-
+  Give the rarest item a **drop rate** of **{value}**: each chest or enemy has
+  that chance of having it. Earlier tries never change the chance of the next
+  one. Keep the chances of all items in one list, and show them to the player.
+control: { label: Drop rate, min: 0, max: 50, step: 5, default: 10, unit: "%" }
+demo: drop-rate
+adjust:
+  - The item does not feel special? Ask for a lower drop rate, like 5%.
+  - Players give up before they find it? Ask for a higher drop rate, like 20%.
+watch:
+  - { title: Thinking that 1% means 100 tries, text: "Each try is a new chance, and 100 tries are not a sure win. At 1%, about 37 of 100 players still have nothing after 100 tries." }
+  - { title: Secret chances for real money, text: "If people pay for random items, show them the chances first. In some countries the law asks for it." }
+related:
+  - { name: Pity system }
+  - { name: Risk and reward }
+sources:
+  - https://minecraft.wiki/w/Loot_table
+  - https://en.wikipedia.org/wiki/Loot_box
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms

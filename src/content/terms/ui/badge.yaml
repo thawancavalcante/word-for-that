@@ -1,0 +1,25 @@
+name: Badge
+kind: noun
+definition: A small mark that shows a number or a state.
+says:
+  - I have to open my messages just to see if there are new ones.
+  - Show on the icon how many things are waiting.
+  - I want to see who is online without opening the chat.
+search: [a small number on a bell, red dot on an icon, count of unread messages, dot badge, new label on a menu item]
+prompt: >-
+  Put a **badge** on the icon: a small round mark on its top right corner
+  with the number of new things. Above 99, write 99+. At zero, show no mark.
+  When the number does not matter, use only a dot.
+demo: badge
+adjust:
+  - Covers the icon? Ask for a smaller mark that sits half outside the corner.
+  - Too many numbers on the screen? Ask for a plain dot where the count does not matter.
+watch:
+  - { title: The only sign of something important, text: "A small mark is easy to miss. If it is important, say it on the page too." }
+  - { title: A dot that nobody understands, text: "A badge without a number is called a dot badge. Use it only where its meaning is clear. If it is not, write a number or a word." }
+related:
+  - { name: Toast }
+  - { name: Chip }
+sources:
+  - https://unpkg.com/@mui/material@9.6.0/docs/material-ui/react-badge.md
+  - https://raw.githubusercontent.com/material-components/material-components-android/master/docs/components/BadgeDrawable.md

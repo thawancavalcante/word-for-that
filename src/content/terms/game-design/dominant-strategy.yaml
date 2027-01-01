@@ -1,0 +1,26 @@
+name: Dominant strategy
+kind: noun
+aliases: [dominant move]
+definition: One choice is so good that nobody uses the others.
+says:
+  - Everybody plays with the same weapon.
+  - Only one character is worth picking.
+  - If you do not use the fire staff, you lose.
+search: [overpowered weapon, one option is too strong, nobody uses the other weapons, make every choice useful, everyone plays with the best weapon]
+prompt: >-
+  Find the **dominant strategy** in my game: the choice that beats all the
+  others. Do not only make it weaker: give every choice something that it does
+  best and something that beats it. List what you changed.
+demo: dominant-strategy
+adjust:
+  - One choice still wins every time? Ask for something that beats it.
+  - Now they all feel the same? Ask for a different strength for each one, not equal numbers.
+watch:
+  - { title: Thinking that popular means unbeatable, text: "People also pick a weapon because they like it. Ask very good players to try to beat it before you change it." }
+  - { title: More choices that nobody needs, text: "Ten weak weapons beside a strong one do not add strategy. They only make it harder to choose." }
+related:
+  - { name: Cooldown }
+  - { name: Risk and reward }
+sources:
+  - https://sirlin.net/articles/balancing-multiplayer-games-part-2-viable-options
+  - https://en.wikipedia.org/wiki/Strategic_dominance

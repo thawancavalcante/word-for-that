@@ -1,0 +1,24 @@
+name: Ducking
+kind: noun
+definition: The music gets quieter while someone speaks, then comes back up.
+says:
+  - I can’t hear the voice.
+  - The music fights the dialogue.
+  - Lower the music when he talks.
+search: [music covers the voice, cannot hear the dialogue, lower the soundtrack under the narrator, music too loud under a voiceover]
+prompt: >-
+  Add **ducking** to the music: when a voice line starts, lower the music by
+  **{value}** over 0.1 s. When the line ends, bring it back over 0.5 s.
+control: { label: Ducking, min: 3, max: 24, step: 1, default: 12, unit: dB }
+demo: ducking
+adjust:
+  - Music almost disappears? Ask for less ducking, like 6 dB.
+  - Still can’t hear the voice? Ask for more, like 18 dB.
+watch:
+  - { title: Coming back too fast, text: The music jumps up in every short pause. Give it time to return. }
+  - { title: Ducking everything, text: "Lower the music, not the sounds the player needs to hear." }
+related:
+  - { name: Attack }
+  - { name: Layering }
+sources:
+  - https://www.soundonsound.com/techniques/duck-tales

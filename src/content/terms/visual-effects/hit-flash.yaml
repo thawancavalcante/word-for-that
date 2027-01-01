@@ -1,0 +1,29 @@
+name: Hit flash
+kind: noun
+aliases: [white flash]
+definition: The target turns one bright color for a moment when hit.
+says:
+  - I can’t tell if my shot reached the enemy.
+  - The monster looks the same before and after I hurt it.
+  - In a group of enemies, I don’t know which one I hurt.
+search: [enemy turns white when hurt, blink when it takes damage, show who got hurt, character flashes red when hit, sprite is one solid color for an instant]
+prompt: >-
+  Add a **hit flash**: when something is hit, turn all of it one bright color
+  at once, and let its own colors come back over **{value}**. Change only what
+  was hit, not the whole screen. Never flash more than three times in one
+  second.
+control: { label: Hit flash, min: 0, max: 600, step: 50, default: 250, unit: ms }
+demo: hit-flash
+adjust:
+  - The flash is easy to miss? Ask for a longer hit flash, like 300 ms.
+  - The target stays bright for too long? Ask for a shorter hit flash, like 150 ms.
+watch:
+  - { title: Black parts that stay black, text: "This happens when the bright color is only mixed with the colors of the target. Ask to replace all of its colors." }
+  - { title: A flash for every fast hit, text: "On a safe web page, nothing big flashes more than three times in one second. Only small parts may flash more often. Ask for that limit." }
+related:
+  - { name: Hit stop }
+  - { name: Particles }
+sources:
+  - https://uhiyama-lab.com/en/notes/godot/modulate-white-flash-damage-effect/
+  - https://godotshaders.com/shader/hit-flash-effect-shader/
+  - https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html

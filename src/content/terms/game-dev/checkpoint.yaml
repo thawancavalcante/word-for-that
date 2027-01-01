@@ -1,0 +1,27 @@
+name: Checkpoint
+kind: noun
+aliases: [respawn point]
+definition: The place where you start again after failing.
+says:
+  - One mistake, and I have to play the whole level again.
+  - I repeat the easy part ten times to reach the hard part.
+  - After a fall, he is back at the very beginning.
+search: [come back near the place where I failed, remember how far the player got, flag in the middle of the level]
+prompt: >-
+  Add a **checkpoint** before each hard part of the level. When the player
+  passes one, show clearly that it is active. After failing, the player starts
+  again at the last active one, not at the beginning.
+demo: checkpoint
+adjust:
+  - Players repeat a long, easy part? Ask for a checkpoint right before the hard part.
+  - Failing feels like nothing? Ask for fewer checkpoints.
+watch:
+  - { title: No sign of it, text: "If nothing changes when players pass a checkpoint, they do not know where they will start again." }
+  - { title: Mixing it up with a save, text: "After you close the game, a checkpoint may be gone. If players must be able to continue another day, ask for saving too." }
+related:
+  - { name: Difficulty curve }
+  - { name: Risk and reward }
+  - { name: Permadeath }
+sources:
+  - https://www.yachtclubgames.com/blog/check-point-design
+  - https://www.gamedeveloper.com/design/saving-the-day-save-systems-in-games

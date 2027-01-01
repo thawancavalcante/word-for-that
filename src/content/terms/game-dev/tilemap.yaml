@@ -1,0 +1,26 @@
+name: Tilemap
+kind: noun
+aliases: [tile map]
+definition: A level built from square pieces that repeat.
+says:
+  - Every level of my game is one huge picture, and changing it takes hours.
+  - I want to put a level together like toy blocks.
+  - I draw the same piece of ground again and again.
+search: [level on a grid of squares, reuse the same pieces of ground, paint a level square by square, 2D world made of blocks]
+prompt: >-
+  Build the level as a **tilemap**: a grid where each square shows one piece
+  from a small set of square pictures. All pieces have the same size and fit
+  together without gaps. Characters can stand on the ground and walls.
+demo: tilemap
+adjust:
+  - The level looks too regular? Ask for two or three versions of the same piece.
+watch:
+  - { title: Mixing up two words, text: "The tileset is the set of pieces. The tilemap is the level: it says which piece goes in which square." }
+  - { title: Deleting a whole layer, text: "A level can have layers, like the sky behind and the ground in front. In some tools, deleting a layer also deletes every piece on it." }
+related:
+  - { name: Procedural generation }
+  - { name: Grayboxing }
+  - { name: Sprite sheet }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Games/Techniques/Tilemaps
+  - https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html

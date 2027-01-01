@@ -1,0 +1,27 @@
+name: Core loop
+kind: noun
+aliases: [core gameplay loop]
+definition: The few actions the player repeats again and again.
+says:
+  - It is fun for five minutes, then there is nothing to do.
+  - Players collect coins but never use them.
+  - The game has many parts, and nothing connects them.
+search: [gameplay loop, what does the player do over and over, no reason to keep playing, "fight, collect, upgrade and repeat", main thing to do in a game]
+prompt: >-
+  Define the **core loop** of my game in three steps: what the player does, what
+  they get, and how that helps them do it again. Build only this first, so that
+  I can test if it is fun.
+demo: core-loop
+adjust:
+  - Gets boring? Ask for something new each time around, like a different enemy.
+  - Feels pointless? Ask what the prize is used for.
+watch:
+  - { title: A prize with no use, text: "If the coins buy nothing, there is no reason to go around again." }
+  - { title: Building everything else first, text: "Menus, maps and stories cannot save a loop that is not fun." }
+related:
+  - { name: Risk and reward }
+  - { name: Progression }
+sources:
+  - https://unity.com/glossary/core-game-loop
+  - https://unity.com/blog/find-your-core-game-loop
+  - https://create.roblox.com/docs/production/game-design/core-loops

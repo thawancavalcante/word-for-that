@@ -1,0 +1,27 @@
+name: Dash
+kind: noun
+definition: A short burst of speed in one direction.
+says:
+  - Running is too slow to get across the gap.
+  - I want one quick push forward.
+  - He needs a fast move to escape.
+search: [air dash, sudden burst of speed, quick move to cross a gap]
+prompt: >-
+  Add a **dash**: one press moves the character **{value}** forward, much faster
+  than running, in a straight line. Then normal movement returns. In the air,
+  allow one dash until the character lands.
+control: { label: Dash, min: 20, max: 200, step: 20, default: 100, unit: px }
+demo: dash
+adjust:
+  - The dash feels weak? Ask for a longer dash, like 120 px.
+  - Players skip parts of the level? Ask for a shorter dash, like 80 px.
+watch:
+  - { title: Flying, text: "If the character can dash again and again in the air, no gap can stop it." }
+  - { title: The size of the character, text: "100 px is far for a small character and short for a big one. Test the distance in your own game." }
+related:
+  - { name: Acceleration }
+  - { name: Invincibility frames }
+sources:
+  - https://raw.githubusercontent.com/NoelFB/Celeste/master/Source/Player/Player.cs
+  - https://docs.unity3d.com/Packages/com.unity.template.multiplayer-third-person-gameplay@1.0/manual/Extending/dash-ability-setup.html
+  - https://gamedeveloper.com/design/antegods-design-update-tweaking-dash-gameplay

@@ -1,0 +1,29 @@
+name: Camera smoothing
+kind: noun
+aliases: [camera lag, lerp smoothing]
+definition: The camera glides after the player instead of being glued to it.
+says:
+  - The whole view jumps when he jumps.
+  - The view feels stuck to my character.
+  - When he turns around, everything jerks.
+search: [soft follow camera, camera follows too stiffly, view catches up with the player]
+prompt: >-
+  Add **camera smoothing**: the camera follows about **{value}** behind the
+  player, fast when it is far away and slower as it gets close. The player must
+  never leave the screen.
+control: { label: Camera smoothing, min: 0, max: 800, step: 50, default: 300, unit: ms }
+demo: camera-smoothing
+adjust:
+  - The view still jerks with every jump? Ask for more camera smoothing, like 400 ms.
+  - The player gets too close to the edge of the screen? Ask for less camera smoothing, like 150 ms.
+watch:
+  - { title: Hiding what is ahead, text: "When a big character moves fast, the camera falls behind, and the player cannot see what comes next." }
+  - { title: Motion sickness, text: "A camera that moves on its own makes some players feel ill. Let them turn it off." }
+origin: “Lerp”, in “lerp smoothing”, is short for “linear interpolation”.
+related:
+  - { name: Screen shake }
+  - { name: Field of view }
+sources:
+  - https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub
+  - https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers
+  - https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/USpringArmComponent

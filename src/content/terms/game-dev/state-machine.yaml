@@ -1,0 +1,26 @@
+name: State machine
+kind: noun
+aliases: [finite state machine, FSM]
+definition: The character is in one mode at a time, and clear rules switch it.
+says:
+  - My guard attacks and walks away at the same time.
+  - Each new enemy skill breaks an old one.
+  - He is still swimming when he climbs a wall.
+search: [enemy does two things at once, switch between walking and attacking, modes of an enemy, too many true or false flags, tangled if statements, he can attack when he is dead]
+prompt: >-
+  Control each enemy with a **state machine**: it is always in exactly one
+  mode, like patrol or chase. For each mode, list what makes the enemy switch
+  to another one. While I test, show its mode above its head.
+demo: state-machine
+adjust:
+  - The enemy never stops chasing? Ask for a rule that ends the chase, like losing sight of the player.
+  - The enemy switches back and forth too fast? Ask it to stay in each mode for at least half a second.
+watch:
+  - { title: One on/off value for each mode, text: "If “is jumping” and “is climbing” are two separate values, both can be on. Keep one value: the name of the current mode." }
+  - { title: A mode for every mix, text: "Walking with a sword, running with a sword, jumping with a sword: the list grows fast. Use one state machine for moving and another one for the weapon." }
+origin: The idea comes from computer science. The full name is finite state machine, because the number of modes is fixed.
+related:
+  - { name: Pathfinding }
+  - { name: Vision cone }
+sources:
+  - https://gameprogrammingpatterns.com/state.html

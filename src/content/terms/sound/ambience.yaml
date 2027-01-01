@@ -1,0 +1,28 @@
+name: Ambience
+kind: noun
+aliases: [room tone, atmosphere, ambient sound]
+definition: The quiet background that tells you where you are.
+says:
+  - When nobody talks, the scene sounds dead.
+  - I see a forest, but I only hear his steps.
+  - The sound drops to nothing between the lines.
+search: [background sound of a place, wind and birds in a scene, silence between words sounds strange]
+prompt: >-
+  Add **ambience** to this scene: one long, quiet sound of the place, like wind
+  and birds in a forest. Keep it going under everything, also when nobody
+  talks, and much quieter than voices and steps. Change it when the place
+  changes.
+demo: ambience
+adjust:
+  - You notice it more than the voices? Ask for quieter ambience.
+  - You still hear holes between the words? Ask for ambience without any break.
+watch:
+  - { title: Recording too little, text: "Stay in the place and record 30 to 60 s while nobody talks. You need it to fill the holes." }
+  - { title: Taking it from another place, text: "Each place sounds different. With the background of another room, people hear the edit." }
+related:
+  - { name: Reverb }
+  - { name: Layering }
+sources:
+  - https://www.izotope.com/en/learn/basics-of-room-tone-audio-editing
+  - https://www.studiobinder.com/blog/what-is-room-tone/
+  - https://www.soundonsound.com/techniques/sound-design-visual-media

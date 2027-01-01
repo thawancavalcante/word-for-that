@@ -1,0 +1,30 @@
+name: Vision cone
+kind: noun
+aliases: [viewcone, view cone]
+definition: The area where an enemy can notice you.
+says:
+  - I walk right past the guard, and he does nothing.
+  - Enemies see me when I sneak up behind them.
+  - I want to sneak past a guard unseen.
+search: [stealth game, how far an enemy can see, where am I safe from the guard, enemy spots the player]
+prompt: >-
+  Give each enemy a **vision cone** that reaches **{value}** in front of its
+  eyes. The enemy notices the player only inside this area, and only when no
+  wall is between them. Show the area on the screen, so that players can plan
+  their way.
+control: { label: Reach, min: 60, max: 200, step: 10, default: 120, unit: px }
+demo: vision-cone
+adjust:
+  - Enemies notice the player from too far away? Ask for a vision cone with a shorter reach, like 80 px.
+  - The player can walk up to an enemy too easily? Ask for a vision cone with a longer reach, like 160 px.
+watch:
+  - { title: Looking through walls, text: "The area alone does not stop at a wall. Ask for a check that nothing stands between the enemy and the player." }
+  - { title: Keeping the area a secret, text: "If players cannot tell how far an enemy sees, getting caught feels unfair. Draw the area, or make it easy to learn." }
+related:
+  - { name: Field of view }
+  - { name: Raycast }
+  - { name: State machine }
+sources:
+  - https://gamedeveloper.com/design/game-design-deep-dive-dynamic-detection-in-i-shadow-tactics-i-
+  - https://discussions.unity.com/t/ai-line-of-site/674611
+  - https://gamedeveloper.com/design/-i-mark-of-the-ninja-i-s-five-stealth-design-rules

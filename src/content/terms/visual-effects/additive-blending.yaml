@@ -1,0 +1,27 @@
+name: Additive blending
+kind: noun
+aliases: [add blend mode]
+definition: Colors add up, so light over light gets brighter.
+says:
+  - Two lights cross, but it gets no brighter there.
+  - My flames look like paper cut-outs.
+  - There is a black square around every spark.
+search: [make lights add up, sparks with a brighter middle, remove the black box around a glow, sum the colors of two layers, glow on top of glow becomes white]
+prompt: >-
+  Use **additive blending** for things made of light, like fire and sparks: add
+  their color to what is behind them, instead of covering it. Where they
+  overlap, it gets brighter. Draw smoke and solid things the normal way.
+demo: additive-blending
+adjust:
+  - The place where the lights overlap is too bright? Ask for darker colors, or for fewer lights there.
+watch:
+  - { title: A black box around a spark, text: "Pictures of light often have a black background. Black adds nothing, so the box disappears when the whole picture is added." }
+  - { title: Dark things that disappear, text: "For the same reason, a black thing cannot be seen at all. Ask to draw dark things the normal way." }
+related:
+  - { name: Bloom }
+  - { name: Particles }
+sources:
+  - https://learnopengl.com/In-Practice/2D-Game/Particles
+  - https://www.w3.org/TR/compositing-1/
+  - https://docs.godotengine.org/en/stable/classes/class_canvasitemmaterial.html
+  - https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html

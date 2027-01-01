@@ -1,0 +1,27 @@
+name: Dynamic difficulty
+kind: noun
+aliases: [adaptive difficulty]
+definition: The game gets easier or harder depending on how you are doing.
+says:
+  - The game never notices that I keep losing.
+  - After five tries, the boss should give me a chance.
+  - Good players need stronger enemies.
+search: [dynamic difficulty adjustment, game that adapts to the player, easier when the player keeps losing, enemies that change with how well you play, weaker enemies after I die a lot]
+prompt: >-
+  Add **dynamic difficulty**: after each fight, make the next one a little easier
+  if the player lost a lot of health, and a little harder if they lost almost
+  none. Never change a fight that has already started.
+demo: dynamic-difficulty
+adjust:
+  - Players notice the help? Ask for smaller changes after each fight.
+  - Good players still find it easy? Ask for a bigger change after a perfect fight.
+watch:
+  - { title: Losing on purpose, text: "Some players play badly to get an easier game. Give a smaller prize for the easier fights." }
+  - { title: Changes that look strange, text: "If a strong enemy is suddenly weak for no reason, players stop believing in the game." }
+related:
+  - { name: Difficulty curve }
+  - { name: Rubber banding }
+  - { name: Flow }
+sources:
+  - https://en.wikipedia.org/wiki/Dynamic_game_difficulty_balancing
+  - https://users.cs.northwestern.edu/~hunicke/pubs/Hamlet.pdf

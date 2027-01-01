@@ -1,0 +1,26 @@
+name: Progression
+kind: noun
+definition: What gets better or opens up as the player goes on.
+says:
+  - Level ten feels exactly like level one.
+  - My hero can do the same things at the end as at the start.
+  - Nothing new happens after the first hour.
+search: [new abilities over time, unlock new things little by little, the player gets stronger during the game]
+prompt: >-
+  Plan the **progression** of the game: at each new level, give the player one
+  new power or make an old one better. Let them use it right away in a place
+  that needs it. Do not give many at once, and do not only make numbers bigger.
+demo: progression
+adjust:
+  - Still feels the same? Ask for a power that changes how the player moves or fights.
+  - Too much to learn? Ask for only one new power per level.
+watch:
+  - { title: Only the numbers grow, text: "If hits go from 10 to 100 but the game plays the same, it still gets boring." }
+  - { title: Too many at once, text: "Several new powers together, with nowhere to try each one, are hard to learn." }
+related:
+  - { name: Skill tree }
+  - { name: Gating }
+  - { name: Core loop }
+sources:
+  - https://gamedeveloper.com/design/the-fundamentals-of-game-progression
+  - https://www.gamedeveloper.com/design/examining-gating-in-game-design

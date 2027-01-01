@@ -1,0 +1,27 @@
+name: Ease in
+kind: noun
+definition: Movement that starts slow and speeds up.
+says:
+  - The car is at full speed the moment it starts.
+  - The rock should fall faster and faster.
+  - The rocket should gain speed as it goes up.
+search: [pick up speed little by little, start slowly and get faster, gather speed gradually, sluggish at first and then fast]
+prompt: >-
+  Move it with **ease in**: start slow, then go faster and faster until it is
+  off the screen or hits something. Do not start at full speed. Keep the slow
+  part short, so it does not feel like a delay.
+demo: ease-in
+adjust:
+  - Feels late to start? Ask for a shorter time in total.
+  - Still starts too suddenly? Ask for a slower start.
+watch:
+  - { title: Menus and buttons, text: "The slow start can feel like nothing happened. For things that open after a click, use ease out." }
+  - { title: A sudden stop, text: "It is fastest at the end, so stopping there gives a jolt. Use it when the thing leaves the screen or hits something." }
+related:
+  - { name: Ease out }
+  - { name: Linear }
+  - { name: Acceleration }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function
+  - https://www.nngroup.com/articles/animation-duration/
+  - https://web.dev/articles/choosing-the-right-easing

@@ -1,0 +1,28 @@
+name: Arc
+kind: noun
+aliases: [arcs]
+definition: Living things move along curves, not straight lines.
+says:
+  - His hand goes to the cup like a robot hand.
+  - The jump looks like he slides along a ruler.
+  - Her head turns as if it were on a rail.
+search: [curved path, move in a curve, path is too straight]
+prompt: >-
+  Move it along an **arc**, not in a straight line: halfway, its path is
+  **{value}** away from the straight line between start and end. Make one smooth
+  curve with no corners. Do the same for hands, heads and anything thrown.
+control: { label: Arc height, min: 20, max: 120, step: 20, default: 60, unit: px }
+demo: arc
+adjust:
+  - Seems to float? Ask for a flatter curve, like 40 px.
+  - Still looks stiff? Ask for a higher curve, like 80 px.
+watch:
+  - { title: Machines on a curve, text: "A lift or a drawer moves straight. On a curve, it looks alive." }
+  - { title: Speed is something else, text: "An arc is the shape of the path. How the speed changes on that path is easing. Going past the end and coming back is overshoot or spring." }
+related:
+  - { name: Ease out }
+  - { name: Overshoot }
+  - { name: Keyframe }
+sources:
+  - https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+  - https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html

@@ -1,0 +1,26 @@
+name: API
+kind: noun
+aliases: [application programming interface]
+definition: The agreed way for one program to ask another for something.
+says:
+  - My app needs the weather from another service.
+  - How do I get their prices into my site?
+  - I copy the data from the other program by hand.
+search: [connect my app to another service, make two programs talk to each other, endpoints, request data from another system]
+prompt: >-
+  Get the data from the other service through its **API**. Read its
+  documentation first, and use only the requests listed there. If an error
+  comes back, show a clear message.
+demo: api
+adjust:
+  - Nothing shows up? Ask to see the request that was sent and the exact answer.
+  - It worked before and stopped? Ask to compare the request with the current documentation.
+watch:
+  - { title: Guessing how to ask, text: "Each API has its own rules. Give the AI tool the page that explains them." }
+  - { title: Mixing it up with a library, text: "A library is code that you add to your own. An API is the way to ask a program for something." }
+related:
+  - { name: Webhook }
+  - { name: Rate limit }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Glossary/API
+  - https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction

@@ -1,0 +1,26 @@
+name: Timeout
+kind: noun
+definition: Stop waiting after a set time.
+says:
+  - It loads forever and never tells me what is wrong.
+  - The other service does not answer and my app hangs.
+  - It should give up at some point and say so.
+search: [give up when no answer comes, stop loading after some seconds]
+prompt: >-
+  Give every request to another service a **timeout** of **{value}**. If no
+  answer arrives by then, stop waiting, say so in a short message and offer a
+  button to try again. The page must never load forever.
+control: { label: Timeout, min: 1, max: 15, step: 1, default: 5, unit: s }
+demo: timeout
+adjust:
+  - Gives up on answers that were about to come? Ask for a longer timeout, like 8 s.
+  - The message comes too late? Ask for a shorter timeout, like 3 s.
+watch:
+  - { title: Thinking that nothing happened, text: "Getting no answer is not proof that the server did nothing. A payment may have gone through, so check before you send it again." }
+  - { title: Guessing the number, text: "If the timeout is shorter than a normal answer takes, good requests fail too. First ask how long the answers usually take." }
+related:
+  - { name: Retry }
+  - { name: Debounce }
+sources:
+  - https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter
+  - https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/timeout_static

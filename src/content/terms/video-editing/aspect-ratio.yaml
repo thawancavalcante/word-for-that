@@ -1,0 +1,25 @@
+name: Aspect ratio
+kind: noun
+definition: "The shape of the frame: its width against its height."
+says:
+  - My video has black bars above and below it on the phone.
+  - I need a tall version of this wide video.
+  - The sides are cut off when I post it as a square.
+search: [16:9 or 9:16, vertical video, wide or square video, black bars]
+prompt: >-
+  Make this video in the **aspect ratio** 9:16, for phones. Move the picture in
+  each shot so that the main person stays whole and in view, and fill the whole
+  screen. Do not stretch the picture, and do not add black bars.
+demo: aspect-ratio
+adjust:
+  - The video is for a TV or a computer? Ask for 16:9.
+  - Someone is cut off at the side? Ask to move the picture so that the person is in view.
+watch:
+  - { title: Choosing the shape after filming, text: "Decide where people will watch before you film, so that everything important fits." }
+  - { title: Mixing up shape and size, text: "A small and a big video can both be 16:9. The numbers say only the shape." }
+related:
+  - { name: Safe area }
+  - { name: Rule of thirds }
+sources:
+  - https://support.google.com/youtube/answer/6375112?hl=en
+  - https://vimeo.com/blog/post/aspect-ratio

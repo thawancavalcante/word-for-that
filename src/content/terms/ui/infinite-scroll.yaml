@@ -1,0 +1,28 @@
+name: Infinite scroll
+kind: noun
+aliases: [infinite scrolling]
+definition: More items load before you reach the end.
+says:
+  - I have to click Next again and again.
+  - The list should just keep going.
+  - Load more before I get to the last post.
+search: [a feed that never ends, load more when I get to the bottom, a list without page numbers]
+prompt: >-
+  Give the list **infinite scroll**: load **{value}** more items each time,
+  before the reader gets to the last one. If the new items are not ready,
+  show a small loading sign. When someone opens an item and comes back,
+  return to the same place.
+control: { label: Items per load, min: 2, max: 30, step: 4, default: 10, unit: none }
+demo: infinite-scroll
+adjust:
+  - The list stops and makes you wait? Ask for more items each time, like 18.
+  - Each load takes too long? Ask for fewer items each time, like 6.
+watch:
+  - { title: A page end that nobody can reach, text: "Links at the bottom of the page move away each time the list grows. Put them in another place." }
+  - { title: Using it to find one thing, text: "It is good for looking around. To find or compare items, numbered pages work better, because each item stays in a known place." }
+related:
+  - { name: Spinner }
+  - { name: Sticky header }
+  - { name: Pagination }
+sources:
+  - https://www.nngroup.com/articles/infinite-scrolling-tips/

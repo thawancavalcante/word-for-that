@@ -1,0 +1,29 @@
+name: Skill tree
+kind: noun
+aliases: [talent tree]
+definition: A map of upgrades where each one opens the next.
+says:
+  - Every player ends up with the same powers.
+  - I want to choose what my character gets better at.
+  - Players buy the best upgrade first.
+search: [spend points on upgrades, upgrades that unlock other upgrades, choose between strength and magic when you level up, branching abilities, unlock abilities with points]
+prompt: >-
+  Add a **skill tree** with 3 branches of 3 upgrades, where each one costs 1
+  point and opens the next. Points to spend in the whole game: **{value}**. Show
+  what is bought, open and closed, and make every upgrade useful, not only the
+  last ones.
+control: { label: Points to spend, min: 0, max: 9, step: 1, default: 4, unit: none }
+demo: skill-tree
+adjust:
+  - Players can buy almost everything? Ask for fewer points, like 3.
+  - Too few upgrades to try? Ask for more points, like 6.
+watch:
+  - { title: Only the last ones matter, text: "If the first upgrades do almost nothing, players feel that they waste points to get to the good ones." }
+  - { title: Upgrades that do not fit together, text: "If buying one does not make another more useful, there is little to plan." }
+related:
+  - { name: Progression }
+  - { name: Gating }
+sources:
+  - https://code.tutsplus.com/lets-spec-into-talent-trees-a-primer-for-game-designers--gamedev-6691a
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+  - https://en.wikipedia.org/wiki/Technology_tree

@@ -1,0 +1,28 @@
+name: B-roll
+kind: noun
+aliases: [B-reel]
+definition: Extra shots that cover a cut or show what someone talks about.
+says:
+  - It is only a face talking to the camera for five minutes.
+  - Show the thing he is talking about, not only him.
+  - You can see where I joined two parts of the interview.
+search: [pictures over the voice, cutaway shots, hide a cut in an interview, footage of the product while I talk, cover my edits with other video]
+prompt: >-
+  Add **B-roll** over the interview: when the person names something, show it,
+  and also cover every place where two parts were joined. Keep the voice going
+  with no change in the sound, and then go back to the person.
+demo: b-roll
+adjust:
+  - The cut still shows? Ask for the extra shot to start before the cut and end after it.
+  - The pictures do not fit the words? Ask for shots of what is said at that moment.
+watch:
+  - { title: Shots that end too soon, text: "Film each extra shot for longer than you need, or it may be too short to cover the cut." }
+  - { title: Nothing to show, text: "Plan the extra shots before you film. After the interview it is often too late." }
+origin: "Early Hollywood films had an A-roll with the main shots and a second roll, B, with the extra ones."
+related:
+  - { name: Jump cut }
+  - { name: L-cut }
+  - { name: Establishing shot }
+sources:
+  - https://www.studiobinder.com/blog/what-is-b-roll/
+  - https://www.adobe.com/creativecloud/video/discover/b-roll.html

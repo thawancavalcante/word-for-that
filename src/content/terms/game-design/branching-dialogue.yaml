@@ -1,0 +1,26 @@
+name: Branching dialogue
+kind: noun
+aliases: [dialogue tree]
+definition: Your answers take the talk down different paths.
+says:
+  - Whatever I answer, they say the same thing.
+  - I want players to choose what the hero says.
+  - Talking is only pressing next.
+search: [conversation tree, dialogue options, conversation with choices, choose what to say, characters reply to what I choose, what I say changes the story]
+prompt: >-
+  Write this talk as **branching dialogue**: 2 or 3 answers at each step, each
+  with its own reply. Bring the paths back together after a few steps. First
+  show me the whole tree.
+demo: branching-dialogue
+adjust:
+  - The choices feel fake? Ask for a separate reply to each answer, one that would sound wrong after any other answer.
+  - Too much to write? Ask for paths that come back together sooner.
+watch:
+  - { title: Buttons that hide the real answer, text: "If the button says “No” and the hero then shouts an insult, the player feels tricked. Show what the hero will really say." }
+  - { title: Paths that never come back together, text: "Each new choice adds paths, and someone has to write every one of them. A few steps later, let them lead to the same place." }
+related:
+  - { name: Skill tree }
+  - { name: Emergent gameplay }
+sources:
+  - https://en.wikipedia.org/wiki/Dialogue_tree
+  - https://raw.githubusercontent.com/inkle/ink/master/Documentation/WritingWithInk.md

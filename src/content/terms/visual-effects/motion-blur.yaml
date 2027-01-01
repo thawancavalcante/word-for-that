@@ -1,0 +1,28 @@
+name: Motion blur
+kind: noun
+definition: Fast things leave a smear along the way they move.
+says:
+  - It looks choppy when it moves fast.
+  - The car doesn’t feel fast.
+  - The ball jumps from place to place.
+search: [smear fast objects, speed does not look fast]
+prompt: >-
+  Add **motion blur** to fast objects: smear each one along its path, as long as
+  **{value}** of the distance it moves in one frame. Keep the menus sharp, and
+  add a setting to turn it off.
+control: { label: Motion blur, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: motion-blur
+adjust:
+  - Hard to see what moves? Ask for less motion blur, like 20%.
+  - Still looks choppy? Ask for more, like 80%.
+watch:
+  - { title: Smearing everything, text: "Slow things and the menus should stay sharp." }
+  - { title: No way to turn it off, text: Some players feel ill or cannot follow the game with it. }
+origin: "Film cameras do it by themselves: the shutter usually stays open for half of each frame, so 50% looks like a film."
+related:
+  - { name: Frame, text: One of the still pictures that make a video or a game move. }
+  - { name: Squash and stretch }
+sources:
+  - https://red.com/red-101/shutter-angle-tutorial
+  - https://www.studiobinder.com/blog/what-is-the-180-degree-shutter-rule/
+  - https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117

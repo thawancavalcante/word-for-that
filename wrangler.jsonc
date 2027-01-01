@@ -1,0 +1,8 @@
+{
+  "name": "word-for-that",
+  "compatibility_date": "2026-12-31",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "wordforthat.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

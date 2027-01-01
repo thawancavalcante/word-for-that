@@ -1,0 +1,27 @@
+name: Database index
+kind: noun
+aliases: [index]
+definition: A sorted shortcut that finds rows without reading them all.
+says:
+  - Finding one customer takes longer every month.
+  - The search was fast with 100 orders, and now it is slow.
+  - It reads the whole table to find one name.
+search: [slow search in a big table, find a row fast, slow query, speed up a search by column]
+prompt: >-
+  This search is slow. Add a **database index** on the columns that it uses to
+  find rows. Then check that the database uses it, and that it reads fewer rows
+  than before. Do not add one to every column.
+demo: database-index
+adjust:
+  - Still slow with the index? Ask to check if the database uses it for this search.
+  - Saving got slower? Ask to remove the indexes that no search uses.
+watch:
+  - { title: Adding one to every column, text: "The database must update each index when rows change. Too many make saving slower and fill the disk." }
+  - { title: Mixing it up with a position, text: "In code, “index” is often the place of an item in a list, like first or second. That is another thing." }
+related:
+  - { name: Cache }
+  - { name: Pagination }
+  - { name: Foreign key }
+sources:
+  - https://www.postgresql.org/docs/current/indexes-intro.html
+  - https://use-the-index-luke.com/sql/anatomy

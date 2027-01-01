@@ -1,0 +1,28 @@
+name: Layering
+kind: noun
+aliases: [stacking]
+definition: Several sounds played together to make one.
+says:
+  - My explosion is only a thin little crack.
+  - The punch sounds sharp, but it has no weight.
+  - One recording alone is not big enough.
+search: [make a sound effect bigger, combine sounds into one, thin sound effect]
+prompt: >-
+  Build this sound with **layering**: play three sounds that start at the same
+  moment, so that people hear one. Give each its own job: a sharp start, a deep
+  body and a long tail. If the result is too loud, turn all three down.
+demo: layering
+adjust:
+  - The result still sounds thin? Ask to turn up the deep layer.
+  - You hear three sounds, not one? Ask for all of them to start at the same moment.
+watch:
+  - { title: Two deep sounds at once, text: "They cover each other. Keep one of them, and give every other layer a different job." }
+  - { title: Adding sounds without a reason, text: "Each layer makes the result louder, until its tops are cut off. Most strong sounds need only 2 to 4 layers." }
+related:
+  - { name: Clipping }
+  - { name: EQ }
+  - { name: Attack }
+sources:
+  - https://violetrecording.com/how-to-layer-sounds/
+  - https://www.soundonsound.com/techniques/sound-design-visual-media
+  - https://www.ableton.com/en/blog/learn-how-to-make-high-impact-sounds-for-movies-and-trailers/

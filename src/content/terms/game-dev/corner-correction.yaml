@@ -1,0 +1,29 @@
+name: Corner correction
+kind: noun
+aliases: [jump corner correction]
+definition: Nudges the character past a corner the jump would barely clip.
+says:
+  - He bumps his head on the edge of a block.
+  - I was almost past it, and my jump stopped.
+  - The tip of a ledge stops my whole jump.
+search: [head hits the edge of a block, slide around a block when jumping, jump stopped by a few pixels]
+prompt: >-
+  Add **corner correction**: if a jump hits a corner with **{value}** of the
+  character or less, move the character aside, and the jump goes on. A bigger
+  hit still stops the jump.
+control: { label: Corner correction, min: 0, max: 40, step: 4, default: 16, unit: px }
+demo: corner-correction
+adjust:
+  - Small bumps still stop the jump? Ask for more corner correction, like 24 px.
+  - The character slips past blocks that should stop it? Ask for less corner correction, like 12 px.
+watch:
+  - { title: Slipping past everything, text: "If the head hits the middle of a block, the jump must stop. Moving the character that far looks like a mistake." }
+  - { title: Pushed into a wall, text: "Move the character only if there is free space beside the block." }
+related:
+  - { name: Coyote time }
+  - { name: Jump buffering }
+  - { name: Hitbox }
+sources:
+  - https://raw.githubusercontent.com/NoelFB/Celeste/master/Source/Player/Player.cs
+  - https://blizzardwatch.com/2020/03/13/celeste-developer-game-feel/
+  - https://anchitsh.github.io/platformer.html

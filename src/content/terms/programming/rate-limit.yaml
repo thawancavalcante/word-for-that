@@ -1,0 +1,29 @@
+name: Rate limit
+kind: noun
+aliases: [rate limiting]
+definition: The server says no after too many requests in a short time.
+says:
+  - One visitor makes my site slow for everyone.
+  - The service blocks me, then works again later.
+  - A robot tries a thousand passwords on my login.
+search: [too many requests, error 429, stop one person from using the server too much, block people who send too much to my server]
+prompt: >-
+  Add a **rate limit** to the server: at most **{value}** requests per minute
+  from each user. Refuse the rest with error 429, “too many requests”, and say
+  when to try again. After that time, accept requests again.
+control: { label: Rate limit, min: 4, max: 32, step: 4, default: 12, unit: none }
+demo: rate-limit
+adjust:
+  - Normal visitors are refused? Ask for a higher rate limit, like 20.
+  - One visitor still sends too much? Ask for a lower rate limit, like 8.
+watch:
+  - { title: Sending it again at once, text: "If a server refuses your app, asking again in a loop does not help. Wait first, and wait longer each time." }
+  - { title: Mixing it up with throttle, text: "With a rate limit, the server refuses. With throttle, your own app sends less often." }
+related:
+  - { name: Throttle }
+  - { name: Retry }
+  - { name: API }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Glossary/Rate_limit
+  - https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429
+  - https://docs.stripe.com/rate-limits

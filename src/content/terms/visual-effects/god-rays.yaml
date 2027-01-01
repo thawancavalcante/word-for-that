@@ -1,0 +1,30 @@
+name: God rays
+kind: noun
+aliases: [light shafts, sunbeams, crepuscular rays]
+definition: Beams of light you can see in the air.
+says:
+  - The sun shines in, but the air looks empty.
+  - I want stripes of sunlight between the trees.
+  - Make it look like light in an old church.
+search: [light through the window, sun through the clouds, light in dusty air]
+prompt: >-
+  Add **god rays** where strong light comes through gaps, like windows, leaves
+  or clouds: soft beams side by side in the air, at **{value}** strength, with
+  darker air between them. Add a little dust or fog. Keep what is behind the
+  beams easy to see.
+control: { label: God rays, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: god-rays
+adjust:
+  - The beams hide what is behind them? Ask for weaker god rays, like 30%.
+  - You hardly notice the beams? Ask for stronger god rays, like 70%.
+watch:
+  - { title: Beams in clean air, text: "You only see light in the air when it hits dust, smoke or fog. Ask for a little of that too." }
+  - { title: Nothing in the way of the light, text: "Beams need something with gaps in front of the light. Ask for a window, branches or clouds." }
+origin: "Another name, crepuscular rays, comes from the Latin word for twilight."
+related:
+  - { name: Lens flare }
+  - { name: Fog }
+  - { name: Bloom }
+sources:
+  - https://dev.epicgames.com/documentation/unreal-engine/using-light-shafts-in-unreal-engine
+  - https://en.wikipedia.org/wiki/Sunbeam

@@ -1,0 +1,31 @@
+name: Parallax
+kind: noun
+aliases: [parallax scrolling]
+definition: Near things move faster than far ones.
+says:
+  - My game’s background is like flat wallpaper.
+  - The mountains rush by as fast as the road.
+  - I want depth, like from a train window.
+search: [background moves slower, layers at different speeds, depth in a flat game]
+prompt: >-
+  Add **parallax** to the background: split it into layers. When the view moves,
+  the farthest layer moves **{value}** slower than the ground. A layer halfway
+  between the two is slowed only half as much. Make each layer wide enough to
+  leave no gaps.
+control: { label: Parallax, min: 0, max: 100, step: 10, default: 80, unit: "%" }
+demo: parallax
+adjust:
+  - The background still looks close? Ask for more parallax, like 90%.
+  - The far layer seems stuck? Ask for less parallax, like 60%.
+watch:
+  - { title: A layer that ends too soon, text: "It leaves an empty strip at the side of the picture. Ask for wider layers, or for layers that repeat." }
+  - { title: Movement that nobody can turn off, text: "On a web page, this movement bothers some people. Ask for a way to turn it off." }
+origin: "In the 1930s, animated films already used a camera that looked through several painted layers. The game Moon Patrol made the idea popular in 1982."
+related:
+  - { name: Depth of field }
+  - { name: Fog }
+  - { name: Scroll-driven animation }
+sources:
+  - https://en.wikipedia.org/wiki/Parallax_scrolling
+  - https://docs.godotengine.org/en/stable/tutorials/2d/2d_parallax.html
+  - https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html

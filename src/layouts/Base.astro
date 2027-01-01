@@ -1,0 +1,52 @@
+---
+import '../styles/site.css';
+import { SITE_NAME } from '../config';
+import { pageAddress, shareImage } from '../lib/address';
+
+interface Props {
+  title: string;
+  description: string;
+  picture?: string; // what the share image says, for people who do not see it
+  entry?: boolean; // the entry page has no link to itself
+  editUrl?: string;
+  noindex?: boolean; // a page that search engines must not list, so it has no canonical address and no share image
+}
+const { title, description, picture, entry = false, editUrl, noindex = false } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <>
+      <link rel="canonical" href={pageAddress(Astro.url.pathname)} />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={description} />
+      <meta property="og:url" content={pageAddress(Astro.url.pathname)} />
+      <meta property="og:image" content={shareImage(Astro.url.pathname)} />
+      <meta property="og:image:alt" content={picture} />
+      <meta name="twitter:card" content="summary_large_image" />
+    </>}
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
+  </head>
+  <body>
+    <header class:list={['top', { 'entry-top': entry }]}>
+      <a class="mark" href="/">{SITE_NAME}</a>
+      <div class="search needs-js" role="search">
+        <label class="sr" for="q">Describe what you want</label>
+        <input id="q" autocomplete="off" placeholder={entry ? 'Or describe it: jump feels unfair' : 'Describe it: jump feels unfair'} />
+        <div class="results" id="results" hidden></div>
+        <p class="sr" id="results-live" role="status"></p>
+      </div>
+      {!entry && <nav><a href="/">Topics</a></nav>}
+    </header>
+    <slot />
+    {editUrl && <footer class="end">Something missing? <a href={editUrl}>Edit this entry on GitHub</a></footer>}
+    <script>import '../scripts/search-box';</script>
+  </body>
+</html>

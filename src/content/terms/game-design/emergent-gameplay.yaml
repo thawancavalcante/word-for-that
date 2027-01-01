@@ -1,0 +1,28 @@
+name: Emergent gameplay
+kind: noun
+aliases: [emergence]
+definition: Simple rules that mix into moments nobody planned.
+says:
+  - Every fight goes exactly the way I wrote it.
+  - Players only ever do what I planned.
+  - Things in my world never affect each other.
+search: [fire that spreads and sets off other things, let players invent their own solutions, systems that interact, unexpected moments in a game]
+prompt: >-
+  Build **emergent gameplay**: a few simple rules that work everywhere, like
+  fire that burns all grass. Each rule acts on players, enemies and objects
+  alike. Do not script the mixes. List the ones that make the game too easy.
+demo: emergent-gameplay
+adjust:
+  - Nothing surprising ever happens? Ask for each rule to act on more kinds of things.
+  - Too much chaos to follow? Ask for fewer rules, and for each effect to be easy to see.
+watch:
+  - { title: One trick that beats everything, text: "Players will find mixes that you did not think of. If one of them wins every fight, nobody plays any other way." }
+  - { title: A surprise that somebody wrote, text: "If you wrote that the bridge falls when the player arrives, it falls every time. That is a planned event, not rules that mix." }
+related:
+  - { name: Progression }
+  - { name: Dominant strategy }
+  - { name: Procedural generation }
+sources:
+  - https://en.wikipedia.org/wiki/Emergent_gameplay
+  - https://jesperjuul.net/text/openandtheclosed.html
+  - https://gamedeveloper.com/design/5-design-lessons-learned-from-i-the-legend-of-zelda-breath-of-the-wild-i-

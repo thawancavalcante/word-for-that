@@ -1,0 +1,27 @@
+name: Variable jump height
+kind: noun
+definition: Tap for a hop, hold for a full jump.
+says:
+  - Every jump is the same size.
+  - I cannot do a small jump under a low ceiling.
+  - Pressing longer does not take me higher.
+search: [small jump and big jump, keep the button down to go higher, let go early for a short jump]
+prompt: >-
+  Add **variable jump height**: a quick tap gives a small hop. While the button
+  is held, the character keeps rising, for **{value}** at most. When the button
+  is let go, stop the rise early.
+control: { label: Longest hold, min: 0, max: 400, step: 20, default: 200, unit: ms }
+demo: variable-jump-height
+adjust:
+  - Tap and hold feel the same? Ask for a longer hold, like 240 ms.
+  - The full jump goes too high? Ask for a shorter hold, like 160 ms.
+watch:
+  - { title: A late start, text: "The jump must start at the press. If the game waits to see how long the button is held, the character reacts late." }
+  - { title: Not always needed, text: "If no place in the game asks for a small hop, one fixed height is fine." }
+related:
+  - { name: Jump buffering }
+  - { name: Coyote time }
+sources:
+  - https://raw.githubusercontent.com/NoelFB/Celeste/master/Source/Player/Player.cs
+  - https://anchitsh.github.io/platformer.html
+  - https://www.gamedeveloper.com/design/platformer-controls-how-to-avoid-limpness-and-rigidity-feelings

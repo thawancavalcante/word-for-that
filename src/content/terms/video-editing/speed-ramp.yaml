@@ -1,0 +1,28 @@
+name: Speed ramp
+kind: noun
+aliases: [speed ramping]
+definition: The same shot goes from fast to slow, or back.
+says:
+  - Slow it down right when he is in the air, then go on as before.
+  - The best moment of the trick is over before I can enjoy it.
+  - The slow part starts so suddenly that it looks like an error.
+search: [slow motion only in the middle, time remapping, change speed inside a clip]
+prompt: >-
+  Add a **speed ramp** to this shot: slow down little by little to **{value}**
+  of normal speed at the best moment, and then go back to normal. Keep it one
+  shot, with no cuts and no sudden change of speed.
+control: { label: Slowest speed, min: 10, max: 90, step: 10, default: 30, unit: "%" }
+demo: speed-ramp
+adjust:
+  - You hardly notice the slow part? Ask for a slower middle, like 20% of normal speed.
+  - The slow part seems to stand still? Ask for a faster middle, like 50% of normal speed.
+watch:
+  - { title: A sudden change of speed, text: "The speed should change little by little. In one step, it looks like an error." }
+  - { title: Slow motion from a normal video, text: "Film the shot with more pictures each second, or the slow part looks choppy." }
+related:
+  - { name: Frame rate }
+  - { name: Jump cut }
+sources:
+  - https://www.adobe.com/creativecloud/video/hub/guides/premiere-pro-speed-ramp.html
+  - https://www.cined.com/creating-speed-ramps-in-davinci-resolve-quick-tip/
+  - https://www.studiobinder.com/blog/complete-guide-frame-rates-video

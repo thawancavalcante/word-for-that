@@ -1,0 +1,26 @@
+name: Particles
+kind: noun
+aliases: [particle system]
+definition: Many tiny images that together look like fire, smoke or sparks.
+says:
+  - The explosion is just one flat picture.
+  - Add some dust when he lands.
+  - Make it sparkle.
+search: [sparks that fly out, smoke coming out of the engine, confetti burst, lots of little dots flying]
+prompt: >-
+  Add **particles** to the explosion: throw out **{value}** small sparks in
+  random directions. Let them fall, shrink and disappear in 0.8 s.
+control: { label: Particles, min: 5, max: 150, step: 5, default: 40, unit: none }
+demo: particles
+adjust:
+  - Hard to see what is going on? Ask for fewer, like 20.
+  - Still looks weak? Ask for more, like 100.
+watch:
+  - { title: Too many at once, text: "Thousands of them can slow the game down. Test it on a weak phone." }
+  - { title: All the same, text: "Change the size, speed and direction a little, or they look like a pattern." }
+related:
+  - { name: Bloom }
+  - { name: Screen shake }
+sources:
+  - https://docs.unity3d.com/Manual/ParticleSystems.html
+  - https://docs.godotengine.org/en/latest/tutorials/2d/particle_systems_2d.html

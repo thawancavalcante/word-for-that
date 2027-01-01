@@ -1,0 +1,22 @@
+/* What term pages and topic pages share. The two files can load in any order, so neither may override the other. */
+.sheet { display: grid; grid-template-columns: 200px minmax(0, 1fr); max-width: 1344px; margin: auto; }
+/* In the HTML the page itself comes before the side list, for the keyboard and for screen readers. */
+.sheet > main { grid-area: 1/2; }
+.index { grid-area: 1/1; font: 16px/1.3 var(--sans); padding: 40px 0 40px 32px; border-right: 1px solid; }
+.index a { display: block; padding: 9px 16px 9px 0; text-decoration: none; }
+.index [aria-current] { background: var(--accent); font-weight: 700; margin-left: -32px; padding-left: 32px; }
+
+h1 { font: 800 clamp(40px, 4.5vw, 60px)/1 var(--sans); letter-spacing: -.025em; overflow-wrap: break-word; }
+/* A long word makes the title smaller, just enough to stay on one line. --word is its width at a font size of 1px (wordWidth in src/lib/text.ts). */
+.name { container-type: inline-size; }
+.name h1 { font-size: min(clamp(40px, 4.5vw, 60px), 100cqw / var(--word)); }
+.says li { font-family: var(--serif-i); line-height: 1.5; }
+.code { font: 500 16px/1.6 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.code b { display: block; font: 700 16px var(--sans); }
+.code b:not(:first-child) { margin-top: 18px; }
+
+@media (max-width: 900px) {
+  .sheet { display: flex; flex-direction: column; }
+  .index { border: 0; border-top: 1px solid; padding: 24px 20px; }
+  .index [aria-current] { margin: 0 -20px; padding-left: 20px; }
+}

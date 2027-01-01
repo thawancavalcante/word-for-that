@@ -1,0 +1,28 @@
+name: Stagger
+kind: noun
+aliases: [staggered animation]
+definition: Items start one after another, with a small wait between each start.
+says:
+  - The whole list pops in at once, as one block.
+  - The photos should come in like a wave.
+  - I want the menu items to enter in turn.
+search: [one by one, cascade, row after row, items of a list come in with a small delay, cards come in one after another]
+prompt: >-
+  When the list appears, bring in its items with a **stagger**: each one starts
+  **{value}** after the one before, from top to bottom. Let the moves overlap.
+  With a long list, do this only for the first few items.
+control: { label: Stagger, min: 40, max: 240, step: 20, default: 100, unit: ms }
+demo: stagger
+adjust:
+  - Takes too long? Ask for a shorter wait, like 40 ms.
+  - Still looks like one block? Ask for a longer wait, like 160 ms.
+watch:
+  - { title: Long lists, text: "The waits add up. With 30 items and 100 ms between them, the last one starts after almost 3 seconds." }
+  - { title: No clear order, text: "Items that come in from all over are hard to follow. Go in one direction, like top to bottom." }
+related:
+  - { name: Follow-through }
+  - { name: Ease out }
+sources:
+  - https://m1.material.io/motion/choreography.html
+  - https://docs.flutter.dev/cookbook/effects/staggered-menu-animation
+  - https://gsap.com/resources/getting-started/Staggers/

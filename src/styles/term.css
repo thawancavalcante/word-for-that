@@ -1,0 +1,117 @@
+.index .up { font-size: 20px; font-weight: 800; letter-spacing: -.01em; padding-bottom: 9px; text-decoration: underline 1px; }
+.words > li { font-size: 15px; color: var(--soft); margin-top: 22px; }
+/* The yellow band is taller than its word. The space keeps it clear of the label when the first word is the current one, and it is there in every section, so nothing moves. */
+.words ul { margin-top: 8px; font-size: 16px; color: var(--ink); }
+.index .words a { padding-block: 6px; }
+/* The list stays beside the text and scrolls on its own, so every word is in reach. 75px is the header. */
+@media screen and (min-width: 900.02px) {
+  .menu { position: sticky; top: 0; display: flex; flex-direction: column; max-height: calc(100vh - 75px); margin: -40px 0 -40px -32px; padding: 40px 0 0 32px; }
+  /* A line at the top or at the bottom says that there is more. The white covers are as tall as the space over the first label and under the last word.
+     They move with the list, so each one hides its line at that end. At the bottom there is also a fade, on its own empty space at the end of the list. */
+  /* A scroll bar that takes space (--bar) is outside the border, so that the lines and the yellow band end at the border. */
+  .words {
+    position: relative; overflow-y: auto; scrollbar-width: thin; scrollbar-gutter: stable; scrollbar-color: #8b8b8b transparent; scroll-padding-block: 22px 40px; overflow-anchor: none; margin: 0 calc(-1 * var(--bar, 0px)) 0 -32px; padding-left: 32px;
+    background:
+      linear-gradient(Canvas 0 0) top / 100% 22px no-repeat local, linear-gradient(Canvas 0 0) bottom / 100% calc(40px + var(--rest, 0px)) no-repeat local,
+      linear-gradient(var(--ink) 0 0) top left / calc(100% - var(--bar, 0px)) 1px no-repeat, linear-gradient(var(--ink) 0 0) bottom left / calc(100% - var(--bar, 0px)) 1px no-repeat;
+  }
+  .words::after { content: ""; display: block; position: sticky; bottom: 0; height: 40px; margin: var(--rest, 0) 0 0 -32px; background: linear-gradient(transparent, Canvas) top / 100% calc(100% - 1px) no-repeat; pointer-events: none; }
+  .index .words a { margin-left: -32px; padding-left: 32px; }
+  .words [aria-current] { mix-blend-mode: multiply; } /* the lines show through the yellow band */
+  .words a:focus-visible { outline-offset: -3px; } /* the list would cut an outline outside the link */
+}
+/* Forced colors remove gradients. Only the list itself keeps its own, in the colors of the system. */
+@media screen and (min-width: 900.02px) and (forced-colors: active) {
+  .words { forced-color-adjust: none; --ink: CanvasText; }
+  .words > li { forced-color-adjust: auto; }
+  .words [aria-current] { mix-blend-mode: normal; }
+}
+
+/* The name and the rest of the text lie one under the other, beside the figure. The row of the rest takes what a taller figure needs. */
+.entry { display: grid; grid-template: auto 1fr auto / minmax(0, 1fr) minmax(0, 1.32fr); gap: 0 56px; padding: 36px 32px 64px 48px; }
+.rest { grid-row: 2; }
+.fig { grid-area: 1 / 2 / span 2; }
+h2 { font: 700 16px/1.55 var(--sans); margin: 26px 0 6px; }
+.pos { font-family: var(--serif-i); margin: 12px 0 18px; }
+.def { font-size: 23px; line-height: 1.38; }
+.prompt { border: 2px solid var(--accent); padding: 20px 22px 22px; margin-top: 28px; }
+.prompt h2 { margin: 0 0 8px; }
+.prompt p { font-size: 19px; line-height: 1.45; }
+/* The same prompt with its longest value lies under it, out of sight, so the box is always tall enough and the page does not move. */
+.same { display: grid; }
+.same > p { grid-area: 1/1; }
+.room { visibility: hidden; }
+.prompt b { text-decoration: underline 3px var(--accent); text-underline-offset: 4px; text-decoration-skip-ink: none; }
+.prompt [data-prompt-value] { white-space: nowrap; }
+.prompt button { margin-top: 16px; background: var(--accent); font: 700 16px var(--sans); padding: 0 22px; min-width: 140px; }
+.adjust li { line-height: 1.45; }
+.adjust li + li { margin-top: 6px; }
+
+.stage { position: relative; container-type: inline-size; border: 1px solid; user-select: none; -webkit-user-select: none; }
+/* The two shapes that the figures draw (see Pen), so that the page does not move when the figure comes. */
+.stage canvas { display: block; width: 100%; height: round(100cqw * 340 / 460, 1px); }
+@container (min-width: 430px) { .stage canvas { height: round(100cqw * 400 / 640, 1px); } }
+@media print { .stage canvas { height: auto !important; } } /* the page is narrower on paper, and the figure is not drawn again */
+.stage.playable { cursor: pointer; touch-action: manipulation; }
+.stage:focus-visible { outline-offset: 0; }
+.hint { position: absolute; top: 18px; left: 20px; font: 500 16px/1.5 var(--sans); color: #444; pointer-events: none; }
+.stage[data-playing] .hint { visibility: hidden; }
+.pads { display: none; gap: 10px; margin-top: 12px; }
+.pads button { flex: 1; height: 56px; background: var(--ink); color: #fff; font: 700 18px var(--sans); touch-action: none; user-select: none; -webkit-user-select: none; }
+.pads button:last-child { flex: 2; }
+.pads button.down { background: var(--accent); color: var(--ink); }
+.fig .code { border: 1px solid; padding: 22px 24px; }
+
+.ctl { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 24px; align-items: center; font: 16px/1.5 var(--sans); margin-top: 6px; }
+.ctl .n { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
+/* Every value, one per line and out of sight: the number is always as wide as the widest one, so the track keeps its length.
+   All of them, because the digits of this font have different widths and the longest text is not always the widest. */
+.ctl .n::after { content: attr(data-values); display: block; height: 0; overflow: hidden; visibility: hidden; white-space: pre; }
+.switch { display: inline-flex; align-items: center; gap: 12px; background: none; padding: 0; font-weight: 600; white-space: nowrap; }
+.switch i { flex: none; width: 50px; height: 28px; border-radius: 14px; background: var(--off); position: relative; transition: background 160ms ease; }
+.switch i::after { content: ""; position: absolute; inset: 4px auto 4px 4px; width: 20px; border-radius: 50%; background: #fff; transition: transform 180ms var(--ease-out); }
+.switch[aria-checked=true] i { background: var(--accent); }
+.switch[aria-checked=true] i::after { transform: translateX(22px); }
+@media (forced-colors: active) { .switch i, .switch i::after { border: 1px solid; } } /* the system takes their backgrounds away */
+input[type=range] { --fill: var(--accent); appearance: none; width: 100%; height: 44px; margin: 0; background: none; cursor: pointer; touch-action: pan-y; }
+.ctl[data-off] input[type=range] { --fill: var(--off); }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--fill) var(--p), var(--track) var(--p)); }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--fill) var(--p), var(--track) var(--p)); }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 26px; height: 26px; margin-top: -10px; border-radius: 50%; background: var(--fill); border: 4px solid #fff; }
+input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--fill); border: 4px solid #fff; }
+figcaption { font: 16px/1.45 var(--sans); padding-top: 10px; }
+.status { min-height: 3.1em; }
+.unit { font-size: 15px; color: var(--soft); margin-top: 8px; }
+/* Without a button to hold in place, the unit follows the status and the space is kept below both. */
+figcaption:has(.unit):not(:has(.replay:not([hidden]))) { min-height: 5.6em; }
+figcaption:has(.unit):not(:has(.replay:not([hidden]))) .status { min-height: 0; }
+.replay { background: none; border: 1px solid; font: 600 16px var(--sans); padding: 0 18px; margin-top: 8px; }
+
+.notes { grid-column: 1/-1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: 0 56px; border-top: 1px solid; margin-top: 44px; padding-top: 6px; }
+dt { font-weight: 700; }
+dd { margin-bottom: 14px; max-width: 36em; }
+
+/* The text takes up to three lines here, but not from 600 to 900px, where the figure is as wide as the page.
+   Its space is always kept, so nothing below it moves while the control does. */
+@media (max-width: 599.98px), (min-width: 900.02px) and (max-width: 1199.98px) {
+  .status { min-height: 4.35em; }
+  figcaption:has(.unit):not(:has(.replay:not([hidden]))) { min-height: 8.4em; } /* and two for the unit */
+  .replay { margin-top: 14px; }
+}
+@media (max-width: 389.98px) {
+  .status { min-height: 5.8em; } /* four lines */
+  figcaption:has(.unit):not(:has(.replay:not([hidden]))) { min-height: 9.8em; }
+}
+@media (max-width: 900px) {
+  /* The figure is above the prompt here, and after it in the HTML. Browsers that know reading-flow follow the eye. */
+  .entry { display: flex; flex-direction: column; reading-flow: flex-visual; padding: 26px 20px 40px; }
+  .fig { order: 1; margin-top: 22px; }
+  .rest { order: 2; }
+  .notes { order: 3; display: block; }
+  .index .words a { padding-block: 9px; }
+  .ctl { display: flex; flex-wrap: wrap; } /* after a long name, the value goes to its own line */
+  .ctl .n { margin-left: auto; }
+  .ctl input { order: 1; }
+  .fig .code { font-size: 14px; padding: 18px 14px; }
+}
+@media (pointer: coarse), (max-width: 700px) { .pads { display: flex; } .hint { display: none; } }

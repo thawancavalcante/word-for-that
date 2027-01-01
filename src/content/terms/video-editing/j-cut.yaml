@@ -1,0 +1,27 @@
+name: J-cut
+kind: noun
+definition: You hear the next shot before you see it.
+says:
+  - The change of scene feels too sudden.
+  - The cuts in the conversation feel hard.
+  - I want to hear her before she appears.
+search: [sound starts before the picture, bring the audio in early]
+prompt: >-
+  Make a **J-cut** between the two shots: start the sound of the second shot
+  **{value}** before its picture. Until then, keep showing the first shot.
+control: { label: J-cut, min: 0.2, max: 2, step: 0.1, default: 0.8, unit: s }
+demo: j-cut
+adjust:
+  - The cut still feels hard? Ask for the sound to start earlier, like 1.2 s before.
+  - People wonder where the voice comes from? Ask for less, like 0.4 s before.
+watch:
+  - { title: Two voices at once, text: "If the first person is still talking, the early sound covers the words." }
+  - { title: Every single cut, text: "Used all the time, it stops pulling people into the next shot." }
+origin: "On the timeline, the sound sticks out to the left under the picture, like the foot of a letter J."
+related:
+  - { name: L-cut }
+  - { name: Match cut }
+sources:
+  - https://en.wikipedia.org/wiki/J_cut
+  - https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut
+  - https://www.studiobinder.com/blog/what-is-a-j-cut/

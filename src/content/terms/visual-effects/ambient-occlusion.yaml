@@ -1,0 +1,29 @@
+name: Ambient occlusion
+kind: noun
+aliases: [AO, SSAO]
+definition: Soft shadow where things meet.
+says:
+  - My furniture looks like it floats above the floor.
+  - The corners of my 3D room look as bright as the open walls.
+  - I can’t tell if the box touches the ground.
+search: [dark corners in a 3D room, objects look like they float, small shadow under things]
+prompt: >-
+  Add **ambient occlusion** at **{value}** strength: a soft shadow in corners,
+  in narrow gaps and where things touch. Make it fade a short way from there,
+  whatever side the light comes from. Keep open, flat places bright.
+control: { label: Ambient occlusion, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: ambient-occlusion
+adjust:
+  - Things still seem to float? Ask for more ambient occlusion, like 70%.
+  - The corners look dirty? Ask for less ambient occlusion, like 30%.
+watch:
+  - { title: A shadow that never shows, text: "It only darkens the weak light that comes from all sides. If one strong lamp is the only light, you see no change. Ask for some light from all sides too." }
+  - { title: Dark bands around everything, text: "If the shadow is too strong, people look at the bands and not at the scene. Ask for a weaker shadow." }
+origin: "In 2007, the game studio Crytek introduced a version that works only with what the camera sees."
+related:
+  - { name: Vignette }
+  - { name: Normal map }
+sources:
+  - https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/lighting/shadows-in-urp/post-processing-ssao/ssao
+  - https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html
+  - https://learnopengl.com/Advanced-Lighting/SSAO

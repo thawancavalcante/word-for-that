@@ -1,0 +1,27 @@
+name: Rim light
+kind: noun
+aliases: [edge light]
+definition: A bright edge that separates a figure from the background.
+says:
+  - My character disappears into the dark background.
+  - I can’t tell where her black hair ends and the night begins.
+  - Put a thin line of light along his shoulders.
+search: [light from behind, bright line on hair and shoulders, make a dark person stand out, backlit person, glowing contour of a silhouette]
+prompt: >-
+  Add a **rim light** to the main figure: a light behind it, a little above and
+  to one side. Only the edge on that side gets bright, at **{value}** strength.
+  Keep the front as dark as it was, and add no bright edge to the background.
+control: { label: Rim light, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: rim-light
+adjust:
+  - The figure still melts into the dark? Ask for more rim light, like 70%.
+  - The edge looks like a neon tube? Ask for less rim light, like 30%.
+watch:
+  - { title: A light straight behind the figure, text: "It also shows what you did not want to see, like loose hairs. Ask to move the light to one side." }
+  - { title: A bright line on every side, text: "It looks like a drawn line, not like light. Ask for it only on the side of the light." }
+related:
+  - { name: Outline }
+  - { name: Bloom }
+sources:
+  - https://www.studiobinder.com/blog/what-is-a-rim-light-photography-definition/
+  - https://nofilmschool.com/what-is-a-rim-light-3-point-lighting

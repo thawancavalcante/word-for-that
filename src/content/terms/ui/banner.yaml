@@ -1,0 +1,28 @@
+name: Banner
+kind: noun
+definition: A wide message near the top that stays until you deal with it.
+says:
+  - Nobody noticed that their card expired.
+  - The warning goes away before people read it.
+  - Everyone must see this notice until it is fixed.
+search: [a notice across the top of the page, a warning that does not go away, a bar that says something is wrong]
+prompt: >-
+  When something needs attention, like an expired card, show a **banner**: one
+  wide line under the top bar that pushes the page down and covers nothing. It
+  has a short text and one button, and it stays until the problem is fixed.
+  Never show two at once.
+demo: banner
+adjust:
+  - Covers the top of the page? Ask for it to push the page down.
+  - Still there after the problem is solved? Ask for it to leave as soon as that happens.
+watch:
+  - { title: More than one, text: "Two or three in a pile push the page out of view, and people stop reading them. Show the most important one." }
+  - { title: A close button on a serious problem, text: "One wrong click hides it for good. If it is serious, let it stay until the problem is solved." }
+related:
+  - { name: Toast }
+  - { name: Modal }
+  - { name: Sticky header }
+sources:
+  - https://primer.style/product/components/banner/guidelines
+  - https://design.va.gov/components/banner/
+  - https://carbondesignsystem.com/components/notification/usage/

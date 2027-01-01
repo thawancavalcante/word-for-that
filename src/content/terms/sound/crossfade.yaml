@@ -1,0 +1,26 @@
+name: Crossfade
+kind: noun
+definition: One sound gets quieter while the next one gets louder, with no gap between them.
+says:
+  - The music changes too suddenly.
+  - There is a silence between the songs.
+  - You can hear where the music starts again.
+search: [blend two songs, smooth change from one music to another, overlap the end of one track with the start of the next, one track drops while another rises]
+prompt: >-
+  **Crossfade** the two songs: over **{value}**, turn the first one down while
+  the second one comes up. Keep the total volume the same in the middle.
+control: { label: Crossfade, min: 0.5, max: 3, step: 0.5, default: 1.5, unit: s }
+demo: crossfade
+adjust:
+  - The change still feels sudden? Ask for a longer crossfade, like 3 s.
+  - The two songs fight each other? Ask for a shorter crossfade, like 0.5 s.
+watch:
+  - { title: Quieter in the middle, text: "If the music gets quieter during the change, ask for an equal power crossfade: both songs stay a little louder in the middle." }
+  - { title: Songs that do not fit, text: "Two different rhythms together sound like a mess. Change on the beat, and fast." }
+related:
+  - { name: Ducking }
+  - { name: Fade out }
+  - { name: Cross dissolve }
+sources:
+  - https://www.soundonsound.com/sound-advice/q-should-use-linear-or-constant-power-crossfades
+  - https://manual.audacityteam.org/man/fade_and_crossfade.html

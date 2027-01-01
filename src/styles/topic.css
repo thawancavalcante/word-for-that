@@ -1,0 +1,34 @@
+.sheet { min-height: calc(100vh - 75px); } /* 75px is the header: the side line reaches the bottom of a short page */
+.topic { padding: 36px 32px 64px 48px; }
+.line { font-family: var(--serif-i); margin: 12px 0 0; }
+.jump ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 10px; font: 600 16px/1.3 var(--sans); }
+.jump a { display: block; padding: 9px 0; text-decoration-thickness: 1px; }
+.topic h2 { font: 800 28px/1.15 var(--sans); letter-spacing: -.015em; padding-top: 34px; margin-bottom: 14px; }
+
+/* Each card has its own borders and lies 1px over the next one, so a row that is not full has no empty cells.
+   A card spans two rows, shared with its neighbours: the picture, then the name with its definition. Each part names its row,
+   because without JavaScript a figure is not there. */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); padding: 0 1px 1px 0; }
+.cards > li { position: relative; grid-row: span 2; display: grid; grid-template: subgrid / minmax(0, 1fr); border: 1px solid; margin: 0 -1px -1px 0; padding-bottom: 18px; }
+.about { grid-row: 2; padding: 0 18px; }
+.cards h3 { font: 800 24px/1.1 var(--sans); letter-spacing: -.01em; margin: 15px 0 5px; overflow-wrap: break-word; }
+.cards p { line-height: 1.4; }
+
+/* The name comes first in the code, for screen readers. */
+.picture { grid-row: 1; container-type: inline-size; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid var(--track); pointer-events: none; }
+/* The two shapes that the figures draw: see Pen. Text makes its box taller when it needs to; a figure never changes shape. */
+.shape { flex: none; position: relative; aspect-ratio: 460/340; display: flex; flex-direction: column; justify-content: center; }
+.shape canvas { position: absolute; top: 0; left: 0; width: 100%; } /* its rounded height must not change the box */
+@media print { .shape canvas { height: 100% !important; object-fit: contain; } } /* the page is narrower on paper, and the figure is not drawn again */
+.shape:is(.code, .says) { padding: 16px 18px; }
+.shape.code { font-size: 13px; }
+@container (min-width: 430px) { .shape { aspect-ratio: 640/400; } }
+
+.missing { columns: 3 150px; font: 16px/1.5 var(--sans); }
+.missing li { padding: 4px 0; break-inside: avoid; }
+@media (hover: hover) and (pointer: fine) { .jump a:hover { text-decoration: underline 3px var(--accent); } }
+
+@media (max-width: 900px) {
+  .sheet { min-height: 0; }
+  .topic { padding: 26px 20px 40px; }
+}

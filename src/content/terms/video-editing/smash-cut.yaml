@@ -1,0 +1,26 @@
+name: Smash cut
+kind: noun
+definition: A sudden jump between two opposite moments.
+says:
+  - The loud part comes in too softly to scare anybody.
+  - He says nothing can go wrong, and then boom, chaos.
+  - The joke needs the next moment to hit all at once.
+search: [from silence to noise at once, Gilligan cut, abrupt change for a joke or a scare, sudden cut from screaming to quiet, wakes up suddenly from a bad dream]
+prompt: >-
+  Make a **smash cut** from the calm shot to the loud one: change picture and
+  sound at the same instant, with no fade. Keep the first shot quiet right up to
+  the cut, and start the second one in the middle of the noise.
+demo: smash-cut
+adjust:
+  - The change does not surprise anybody? Ask for a quieter first shot and a louder start of the second.
+  - People see it coming? Ask to cut earlier, before the calm shot feels finished.
+watch:
+  - { title: Too many of them, text: "Used again and again, it stops surprising people." }
+  - { title: Only a shock, text: "The two moments should be opposites for a reason, like a promise and what really happens." }
+related:
+  - { name: Jump cut }
+  - { name: Cross dissolve }
+sources:
+  - https://en.wikipedia.org/wiki/Smash_cut
+  - https://www.studiobinder.com/blog/what-is-a-smash-cut-definition/
+  - https://www.adobe.com/creativecloud/video/post-production/cuts-in-film/smash-cut.html

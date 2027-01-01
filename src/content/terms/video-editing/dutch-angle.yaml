@@ -1,0 +1,28 @@
+name: Dutch angle
+kind: noun
+aliases: [Dutch tilt, canted angle]
+definition: "The camera leans, so the picture feels uneasy."
+says:
+  - Something is wrong here, but it all looks calm.
+  - I want people to feel dizzy, as if the world is falling over.
+  - He is losing his mind, and every wall still stands straight.
+search: [oblique angle, crooked horizon, slanted picture, camera tilted to one side, make a scene feel strange]
+prompt: >-
+  Use a **Dutch angle** for the moment when something feels wrong: lean the
+  camera **{value}** to one side, so that the horizon is slanted.
+  Keep the camera level in the calm shots.
+control: { label: Dutch angle, min: 5, max: 45, step: 5, default: 20, unit: ° }
+demo: dutch-angle
+adjust:
+  - The lean looks like a mistake? Ask for a bigger angle, like 25°.
+  - People notice the lean more than the story? Ask for a smaller angle, like 15°.
+watch:
+  - { title: Every shot slanted, text: "Soon nobody feels uneasy, and people only notice the camera. Keep the lean for the moment when something is wrong." }
+  - { title: A camera that looks up or down, text: "That is called a tilt, and the horizon stays level. For a Dutch angle, the camera leans to one side." }
+origin: "Nobody is sure. The name probably comes from “Deutsch”, the German word for “German”, because old German silent films used it."
+related:
+  - { name: Rule of thirds }
+  - { name: Pan }
+sources:
+  - https://en.wikipedia.org/wiki/Dutch_angle
+  - https://www.adobe.com/in/creativecloud/video/production/cinematography/camera-shots-and-angles/dutch-angle-shot.html

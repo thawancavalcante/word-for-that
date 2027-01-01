@@ -1,0 +1,27 @@
+name: Buff
+kind: noun
+definition: A change that makes a character stronger for a while. A debuff makes it weaker.
+says:
+  - The potion should make him hit harder for ten seconds.
+  - I pick up the power-up and nothing feels different.
+  - He should be faster, but only for a moment.
+search: [debuff, status effect, power-up that runs out, poison that makes you weaker]
+prompt: >-
+  Add a **buff**: when the player picks it up, they hit **{value}** harder for
+  10 s, then go back to normal. Show an icon with the time left. Picking up
+  another one starts the 10 s again and does not add more strength.
+control: { label: Buff, min: 0, max: 100, step: 25, default: 50, unit: "%" }
+demo: buff
+adjust:
+  - Players do not notice it? Ask for a stronger buff, like 75%.
+  - Fights are too easy with it? Ask for a weaker one, like 25%.
+watch:
+  - { title: Two at the same time, text: "If each new buff adds to the last one, the player can become far too strong. Decide what a second one does." }
+  - { title: It never ends, text: "If the strength stays, it is an upgrade, and nobody has to choose a good moment to use it." }
+related:
+  - { name: Cooldown }
+  - { name: Progression }
+sources:
+  - https://en.wikipedia.org/wiki/Status_effect
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+  - https://dev.epicgames.com/documentation/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine

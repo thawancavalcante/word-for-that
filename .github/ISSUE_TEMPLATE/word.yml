@@ -1,0 +1,35 @@
+name: Suggest a word
+description: A word that is missing on the site. Three short questions.
+title: "Word: "
+body:
+  - type: input
+    id: word
+    attributes:
+      label: What is the word?
+      placeholder: Fast travel
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Which topic is it from?
+      options:
+        - Game dev
+        - Game design
+        - UI
+        - Animation
+        - Visual effects
+        - Video editing
+        - Programming
+        - Sound
+        - Another one, or I am not sure
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What would you say if you did not know the word?
+      description: One or two sentences, without the word itself.
+      placeholder: Walking back takes forever.
+    validations:
+      required: true

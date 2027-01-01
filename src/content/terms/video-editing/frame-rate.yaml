@@ -1,0 +1,27 @@
+name: Frame rate
+kind: noun
+aliases: [fps, frames per second]
+definition: How many pictures are shown each second.
+says:
+  - The ball skips across the screen when it moves fast.
+  - Why does this clip look less smooth than the others?
+  - It looks like a TV show, and I wanted it to look like a film.
+search: [choppy video, number of pictures in a second, 24 or 60]
+prompt: >-
+  Export the whole video at a **frame rate** of **{value}** pictures
+  per second (fps). Film the shots for slow motion with many more, like 120.
+control: { label: Frame rate, min: 6, max: 60, step: 6, default: 30, unit: none }
+demo: frame-rate
+adjust:
+  - Fast action looks choppy? Ask for a higher frame rate, like 60 fps.
+  - You want it to look like a film? Ask for a lower frame rate, like 24 fps.
+watch:
+  - { title: Slow motion from a normal video, text: "If you filmed only 24 or 30 pictures each second, the slow part looks choppy." }
+  - { title: Mixing it up with shutter speed, text: "Shutter speed is how long the camera takes for each picture, not how many pictures there are." }
+related:
+  - { name: Speed ramp }
+  - { name: Motion blur }
+  - { name: Jank }
+sources:
+  - https://www.adobe.com/creativecloud/video/discover/frame-rate.html
+  - https://www.studiobinder.com/blog/complete-guide-frame-rates-video

@@ -1,0 +1,26 @@
+name: Onion skinning
+kind: noun
+aliases: [onion skin]
+definition: Seeing the frames before and after, faintly, while you draw or pose one.
+says:
+  - I cannot see my last drawing when I start the next one.
+  - My character changes size with every new drawing.
+  - I want to see the last pose under the new one.
+search: [see the frame before faintly, trace over my last drawing, see-through copy of the previous pose]
+prompt: >-
+  Add **onion skinning** to the editor: show the frames before and after this
+  one, faintly, each side in its own color. Keep them out of playback and
+  export, and let me turn them off.
+adjust:
+  - Too many lines to read? Ask for only the frame before.
+  - Cannot judge the whole movement? Ask for more frames on each side, fainter the farther they are.
+watch:
+  - { title: Before and after look alike, text: "With one color for both, you cannot tell which way the thing is moving. Give each side its own color." }
+  - { title: Copies in the result, text: "The faint copies are a help while you work. Check that they do not show in the exported animation." }
+origin: From onion skin paper, a thin paper that animators could see through, to draw over the drawing below.
+related:
+  - { name: Keyframe }
+  - { name: Tween }
+  - { name: Trail }
+sources:
+  - https://en.wikipedia.org/wiki/Onion_skinning

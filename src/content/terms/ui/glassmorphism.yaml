@@ -1,0 +1,30 @@
+name: Glassmorphism
+kind: noun
+aliases: [frosted glass]
+definition: Panels that look like frosted glass over what is behind.
+says:
+  - The panel hides my nice background photo.
+  - My see-through box is hard to read.
+  - Let the picture show softly through the menu.
+search: [blurry see-through panel, blur the background behind a box, milky window over a photo, acrylic effect, translucent panel, iPhone style blur]
+prompt: >-
+  Give this panel a **glassmorphism** look: see-through white with a thin
+  border, and everything behind it blurred by **{value}**. Keep the
+  words on it dark and sharp. Make the panel solid for people who turn off
+  transparency.
+control: { label: Blur, min: 0, max: 50, step: 5, default: 25, unit: px }
+demo: glassmorphism
+adjust:
+  - The picture behind makes the words hard to read? Ask for more blur, like 35 px.
+  - The panel looks like plain gray? Ask for less blur, like 15 px.
+watch:
+  - { title: A glass panel over an empty background, text: "With only one flat color behind it, there is nothing to blur, and the panel looks like any other. Put it over a picture or strong colors." }
+  - { title: Glass on every panel, text: "When everything is see-through, nothing stands out and the page is tiring to read. Use it for one or two panels." }
+origin: The designer Michal Malewicz gave this style its name in 2020.
+related:
+  - { name: Bento grid }
+  - { name: Motion blur }
+sources:
+  - https://www.nngroup.com/articles/glassmorphism/
+  - https://www.figma.com/resource-library/glassmorphism/
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter

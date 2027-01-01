@@ -1,0 +1,25 @@
+name: Empty state
+kind: noun
+definition: What a page shows when there is nothing in it yet.
+says:
+  - New users see a blank page.
+  - People sign up and don’t know what to do.
+  - With no items, it looks broken.
+search: [the list has nothing in it, what to show before the first item, empty inbox, no results screen]
+prompt: >-
+  Design the **empty state** of the project list: say what will appear here,
+  and add one button to create the first project. Write another message for a
+  search that finds nothing.
+demo: empty-state
+adjust:
+  - People still don’t know what to do? Ask for one button, with the first step written on it.
+  - Looks like an error? Ask for a line that says what will appear here.
+watch:
+  - { title: One message for everything, text: "“Nothing yet”, “nothing found” and “still loading” are three different cases. Write one message for each." }
+  - { title: Too much to read, text: One line and one button are enough. }
+related:
+  - { name: Skeleton screen }
+  - { name: Onboarding, text: The first steps that show a new user around. }
+sources:
+  - https://www.nngroup.com/articles/empty-state-interface-design/
+  - https://www.sap.com/design-system/fiori-design-web/v1-148/foundations/best-practices/global-patterns/designing-for-empty-states

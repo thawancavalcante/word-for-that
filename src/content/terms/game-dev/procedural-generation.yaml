@@ -1,0 +1,28 @@
+name: Procedural generation
+kind: noun
+aliases: [procedural content generation, PCG]
+definition: Rules build the level, instead of a person placing every piece.
+says:
+  - Players finish my ten levels and get bored.
+  - Every new game should have a different cave.
+  - I have no time to make a hundred maps by hand.
+search: [random levels, endless new maps, the game makes its own levels, random dungeon every time I play, worlds made by code]
+prompt: >-
+  Build levels with **procedural generation**: from rules, not by hand. Each new
+  game gets a new level that can be finished. Show its seed, the number that
+  brings it back.
+demo: procedural-generation
+adjust:
+  - Players get stuck in some levels? Ask for a check that every level can be finished.
+  - The levels feel alike after a while? Ask for more kinds of pieces and rooms.
+watch:
+  - { title: Leaving everything to chance, text: "With chance alone, a gap can be too wide to jump. The rules say what is allowed, and chance only picks from that." }
+  - { title: No place to remember, text: "Rules do not know what makes a place special. Build the most important places by hand." }
+related:
+  - { name: Tilemap }
+  - { name: Grayboxing }
+  - { name: Emergent gameplay }
+sources:
+  - https://nagachiang.github.io/notes-procedual-content-generation-in-games-ch1
+  - https://gamedeveloper.com/design/procedural-level-generation-in-the-dungeoning
+  - https://en.wikipedia.org/wiki/Procedural_generation

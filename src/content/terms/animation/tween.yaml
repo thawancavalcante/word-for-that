@@ -1,0 +1,29 @@
+name: Tween
+kind: noun
+aliases: [inbetween, interpolation]
+definition: The frames between two poses, made for you.
+says:
+  - I drew the first and the last picture. I do not want to draw the rest.
+  - It is in one place and then suddenly in the other, with nothing in the middle.
+  - Can it draw the missing pictures for me?
+search: [fill the gap from one pose to the next, in-between drawings, missing drawings]
+prompt: >-
+  Add a **tween** from the first pose to the second: make **{value}** frames
+  between them, so the move does not jump. Do not change the two poses. The
+  whole move must take as long as before.
+control: { label: Tween, min: 1, max: 19, step: 2, default: 11, unit: none }
+demo: tween
+adjust:
+  - Still jumps? Ask for more frames between, like 15.
+  - Should look drawn by hand? Ask for fewer frames between, like 5.
+watch:
+  - { title: More frames can make it slower, text: "If each frame stays on the screen for the same time, more frames make a longer move. Say how long the move must take." }
+  - { title: Two tweens on one thing, text: "If two of them move the same thing at the same time, they fight over where it should be. Stop the first one before the second one starts." }
+origin: "Short for “in-betweening”: drawing the pictures that go between two main ones."
+related:
+  - { name: Keyframe }
+  - { name: Morph }
+  - { name: Linear }
+sources:
+  - https://en.wikipedia.org/wiki/Inbetweening
+  - https://docs.godotengine.org/en/stable/classes/class_tween.html

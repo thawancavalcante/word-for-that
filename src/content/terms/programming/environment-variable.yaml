@@ -1,0 +1,38 @@
+name: Environment variable
+kind: noun
+aliases: [env var]
+definition: A setting kept outside the code.
+says:
+  - My secret key is written in the code.
+  - If I share my code, people will see my password.
+  - The test app and the live app need different settings.
+search: [where to keep secret keys, hide a password that is in my code, ".env file", different settings on my computer and on the server, config value outside the code]
+prompt: >-
+  Keep this secret out of the code: put it in an **environment variable**, and
+  let the code read it by its name. Do the same with every value that differs
+  between my test app and the live one. If a value is missing, stop and say
+  which one.
+code:
+  without: |-
+    // the secret is in the code
+    key = "made-up-secret-123"
+    pay(order, key)
+  with: |-
+    // the code has only the name
+    key = env("PAY_KEY")
+    pay(order, key)
+
+    // set outside the code
+    PAY_KEY = made-up-secret-123
+adjust:
+  - The app does not find a value? Ask it to check all of them at the start and name the missing one.
+  - The secret was already in the code? Ask how to replace it with a new secret.
+watch:
+  - { title: Saving the secrets with the code, text: "On your own computer, the values are often in a file called .env. If you save that file with the code, everyone who gets the code gets the secrets too." }
+  - { title: Taking the value for a number, text: "The value is always text. The code has to turn “10” into a number before it can add to it." }
+related:
+  - { name: Authorization }
+  - { name: API }
+sources:
+  - https://12factor.net/config
+  - https://nodejs.org/en/learn/command-line/how-to-read-environment-variables-from-nodejs

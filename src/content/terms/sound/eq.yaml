@@ -1,0 +1,30 @@
+name: EQ
+kind: noun
+aliases: [equalizer, equalization]
+definition: Turning some parts of a sound up and others down.
+says:
+  - The song is all boom and no sparkle.
+  - The bass is so heavy that I miss the rest.
+  - This song sounds dull next to the others.
+search: [less bass and more treble, fix a boomy recording, make a dull song brighter, boost the bass, muddy sound, sliders for each frequency]
+prompt: >-
+  Use **EQ** on the music, because it sounds heavy: turn its low part down by
+  **{value}** and its high part up by the same amount, and leave the middle as
+  it is. Compare it with the original at the same volume, and stop before it
+  gets sharp.
+control: { label: EQ, min: 0, max: 12, step: 2, default: 6, unit: dB }
+demo: eq
+adjust:
+  - Still too heavy? Ask for more EQ, like 8 dB.
+  - Too thin and sharp? Ask for less EQ, like 4 dB.
+watch:
+  - { title: Copying numbers, text: "Numbers that worked for one song can be wrong for yours. Change a little, listen, then change again." }
+  - { title: Cutting too much, text: "Each part gives a sound some of its character. If you take a lot away, the character goes too." }
+origin: "Short for equalizer. The first ones made telephone lines carry the low and the high parts of a voice equally well."
+related:
+  - { name: Low-pass filter }
+  - { name: High-pass filter }
+  - { name: Compression }
+sources:
+  - https://izotope.com/en/learn/principles-of-equalization
+  - https://en.wikipedia.org/wiki/Equalization_(audio)

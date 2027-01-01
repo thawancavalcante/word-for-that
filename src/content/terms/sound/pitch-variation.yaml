@@ -1,0 +1,27 @@
+name: Pitch variation
+kind: noun
+aliases: [pitch randomization, random pitch]
+definition: "Each repeat sounds a little higher or lower, so it sounds less copied."
+says:
+  - Every footstep sounds exactly the same.
+  - Ten coins in a row sound like a machine.
+  - The same shot sound over and over gets annoying.
+search: [footsteps sound like copies, same sound effect too often, make every shot sound a little different]
+prompt: >-
+  Use **pitch variation** on this sound: each time it plays, pick its pitch by
+  chance, at most **{value}** higher or lower than the original. Do not repeat a
+  fixed pattern. It must still sound like the same thing.
+control: { label: Pitch variation, min: 0, max: 30, step: 5, default: 10, unit: "%" }
+demo: pitch-variation
+adjust:
+  - It still sounds copied? Ask for more pitch variation, like 15%.
+  - It sounds like a different thing each time? Ask for less pitch variation, like 5%.
+watch:
+  - { title: Using a fixed pattern, text: "If the pitch goes high, low, high, low, people hear the pattern. Pick each pitch by chance." }
+  - { title: Changing only the pitch, text: "It is still one recording. If you have several, also switch between them, and never play the same one twice in a row." }
+related:
+  - { name: Loop }
+  - { name: Layering }
+sources:
+  - https://docs.godotengine.org/en/stable/classes/class_audiostreamrandomizer.html
+  - https://docs.unity.com/en-us/engine/current/manual/audio/random-container/ui

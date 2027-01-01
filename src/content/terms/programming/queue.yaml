@@ -1,0 +1,27 @@
+name: Queue
+kind: noun
+aliases: [message queue]
+definition: Jobs wait in line until a worker is free to do each one.
+says:
+  - The page freezes until all the emails are sent.
+  - Everyone uploads a video at once and nothing gets finished.
+  - Finish one thing, then take the next.
+search: [job queue, do slow work in the background, wait in line for your turn]
+prompt: >-
+  Put the slow work in a **queue**: save each job in line, and let the page go
+  on at once. A worker, a separate program, takes the next job when it is free.
+  If a job fails, try it again. A job that runs twice must do no harm.
+demo: queue
+adjust:
+  - The line keeps growing? Ask for more workers, like 3.
+  - People do not know if their job is done? Ask to show “waiting”, “working” and “done”.
+watch:
+  - { title: Believing that each job runs once, text: "Some queues can hand out the same job twice, or a later job first. Doing a job again must not send or charge twice." }
+  - { title: Mixing it up with rate limit, text: "A rate limit refuses what is too much. In a queue nothing is refused: every job waits for its turn." }
+related:
+  - { name: Rate limit }
+  - { name: Idempotent }
+  - { name: Lock }
+sources:
+  - https://aws.amazon.com/message-queue/
+  - https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues.html

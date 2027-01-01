@@ -1,0 +1,28 @@
+name: Morph
+kind: verb
+aliases: [morphing]
+definition: One shape turns smoothly into another.
+says:
+  - The menu lines should bend into an X.
+  - The heart should become a star as I watch.
+  - The play icon is just swapped for the pause icon.
+search: [change shape, icon turns into another icon, shape shifting]
+prompt: >-
+  When the icon changes, **morph** it: move the corners of the first shape until
+  they form the second one. Each corner goes to the closest corner of the new
+  shape, so nothing flips or crosses. Keep it quick, and do not fade one picture
+  into the other.
+demo: morph
+adjust:
+  - Twists on the way? Ask to match each corner with the closest corner of the new shape.
+  - Hard to notice? Ask for a slower change.
+watch:
+  - { title: Corners that cross, text: "If a corner goes to the wrong side, the shape flips or folds on the way. Look at the middle of the move, not only at the end." }
+  - { title: A fade by mistake, text: "In a fade, one picture gets pale while the other appears. In a morph, there is one shape all the time, and its edges move." }
+origin: "From “metamorphosis”, a Greek word for a change of form. The verb dates from the 1980s, with computer animation."
+related:
+  - { name: Tween }
+  - { name: Shared element transition }
+sources:
+  - https://gsap.com/docs/v3/Plugins/MorphSVGPlugin
+  - https://www.vocabulary.com/dictionary/morph

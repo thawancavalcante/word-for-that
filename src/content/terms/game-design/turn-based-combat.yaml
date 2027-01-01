@@ -1,0 +1,24 @@
+name: Turn-based combat
+kind: noun
+definition: A way of fighting where each side waits for its turn to act.
+says:
+  - Everybody attacks at once and it is chaos.
+  - I want time to think before choosing what to do.
+  - The winner is just whoever taps fastest.
+search: [fights where you take turns, my move and then the enemy's move, pick an attack from a menu and wait, battles that do not need fast reflexes]
+prompt: >-
+  Use **turn-based combat**: one character acts at a time, and the others wait.
+  Show whose turn it is and who comes next. On the player's turn, wait for a
+  choice, such as attack, defend or use an item, with no time limit.
+adjust:
+  - Fights drag on? Ask for faster attack animations and fewer enemies in each fight.
+  - Same choice every turn? Ask for enemies that are weak against different attacks.
+watch:
+  - { title: Long waits, text: "If many enemies act one after another with slow animations, players spend the fight watching." }
+  - { title: A menu with one answer, text: "If one attack is always the best, taking turns only makes the fight longer." }
+related:
+  - { name: Dominant strategy }
+  - { name: Telegraphing }
+  - { name: Real-time combat, text: Everybody can act at any moment while the clock keeps running. }
+sources:
+  - https://en.wikipedia.org/wiki/Timekeeping_in_games

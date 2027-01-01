@@ -1,0 +1,30 @@
+name: Follow-through
+kind: noun
+aliases: [overlapping action]
+definition: Loose parts keep moving after the body stops.
+says:
+  - Her hair freezes the moment she stops running.
+  - The cape looks glued to his back.
+  - The dog’s ears look like they are made of wood.
+search: [floppy ears, hair and clothes that swing, coat settles after the turn]
+prompt: >-
+  Add **follow-through**: when the body stops, loose parts like hair, ears, a
+  tail or a coat keep moving for **{value}**. They swing forward, then back, and
+  settle. The body stays still, and each part settles at its own pace.
+control: { label: Follow-through, min: 100, max: 900, step: 100, default: 500, unit: ms }
+demo: follow-through
+adjust:
+  - Looks like a cartoon? Ask for a shorter time, like 300 ms.
+  - Parts still look glued on? Ask for a longer time, like 700 ms.
+watch:
+  - { title: Too much swing, text: "Long, wide swings look funny. In a serious scene, keep them short and small." }
+  - { title: A wag on purpose, text: "A dog that wags its tail to show joy is another thing, called secondary action. Here the parts move only because the body stopped." }
+origin: "The 1981 book “The Illusion of Life”, by Johnston and Thomas, names it as one of the principles of animation."
+related:
+  - { name: Overshoot }
+  - { name: Secondary action }
+  - { name: Anticipation }
+sources:
+  - https://en.wikipedia.org/wiki/Follow_through_and_overlapping_action
+  - https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+  - https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html

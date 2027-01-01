@@ -1,0 +1,27 @@
+name: Reveal
+kind: noun
+aliases: [mask reveal]
+definition: An edge moves across and uncovers what is under it.
+says:
+  - The photo should show up from left to right, as if I pull a cover off it.
+  - The title should come out bit by bit from behind a straight line.
+  - I want the picture wiped in, not faded in.
+search: [uncover a picture, wipe in, pull the cover off, curtain opens over a title, headline appears from behind an edge]
+prompt: >-
+  Show the picture with a **reveal**: a straight edge moves over it once, from
+  left to right, and uncovers it in about 1 s. The picture itself does not move,
+  grow or fade. Keep its full place free from the start.
+demo: reveal
+adjust:
+  - Feels slow? Ask for an edge that crosses the picture in less time.
+  - Feels backwards? Ask for the edge to start on the side where people start to read.
+watch:
+  - { title: Growing the box instead, text: "If the box of the picture grows from nothing, it pushes everything below it away. Keep the full place free, and move only the edge." }
+  - { title: A slide by mistake, text: "In a slide, the picture comes in from the side. In a reveal, the picture is already in its place, and only the edge moves." }
+related:
+  - { name: Line drawing }
+  - { name: Morph }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path
+  - https://emilkowal.ski/ui/the-magic-of-clip-path
+  - https://en.wikipedia.org/wiki/Wipe_(transition)

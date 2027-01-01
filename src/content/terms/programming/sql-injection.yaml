@@ -1,0 +1,27 @@
+name: SQL injection
+kind: noun
+definition: Text from a stranger runs as a command in your database.
+says:
+  - Someone typed odd text and got all users.
+  - A name with an apostrophe breaks my form.
+  - Can a text field open my whole database?
+search: [stop people from hacking my form, make a database search safe, quotes in a text break the search, hacker types code in the login field, a quote mark in a field shows the whole table]
+prompt: >-
+  Protect this app from **SQL injection**. Never glue text from a person into a
+  database command: send the command and the values apart, as parameters. If
+  people can choose a table or a column, accept only names from a fixed list.
+demo: sql-injection
+adjust:
+  - A name like O’Brien gives an error? Ask to send it as a parameter, apart from the command.
+  - People choose the column to sort by? Ask for a fixed list of the names they can choose.
+watch:
+  - { title: Only checking what people type, text: "Checking the text helps, but it is not enough alone. The command and the values must still travel apart." }
+  - { title: Trusting the database tool, text: "Many apps use a tool that writes the commands for them. It does not always protect you, so ask to check every command that contains typed text." }
+origin: An article in the magazine Phrack described the trick in December 1998. It did not use this name yet.
+related:
+  - { name: Authorization }
+  - { name: Row level security }
+sources:
+  - https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+  - https://community.owasp.org/attacks/SQL_Injection
+  - https://phrack.org/issues/54/nt-web-technology-vulnerabilities.html

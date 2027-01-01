@@ -1,0 +1,31 @@
+name: Low-pass filter
+kind: noun
+aliases: [LPF]
+definition: Keeps the low part of a sound and removes the high part.
+says:
+  - I hear every detail through a closed door.
+  - Make the music come from the next room.
+  - He is under water but hears as if on land.
+search: [muffled sound, music through a wall, sound under water, sound from behind a door]
+prompt: >-
+  Put a **low-pass filter** on the sound while a door or water is in its way:
+  remove the top **{value}** of its pitch range, and do not turn the rest down.
+  Let the filter come in over 0.3 s, not at once. At 80%, only the deepest sounds
+  are left.
+control: { label: Low-pass filter, min: 0, max: 80, step: 10, default: 60, unit: "%" }
+demo: low-pass-filter
+adjust:
+  - It still sounds too clear? Ask to remove more of the pitch range, like 70%.
+  - Too muffled to follow the music? Ask to remove less of the pitch range, like 40%.
+watch:
+  - { title: Taking away too much, text: "Without any of its high part, a sound gets dull, and words are hard to understand." }
+  - { title: Only turning the volume down, text: "A quiet sound still has its high part, so it does not sound muffled." }
+origin: "The name says what gets through: the low part passes, the high part does not."
+related:
+  - { name: High-pass filter }
+  - { name: EQ }
+  - { name: Reverb }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/API/BiquadFilterNode/type
+  - https://docs.unity.com/en-us/engine/current/manual/audio/reference/filters/class-audio-low-pass-filter
+  - https://izotope.com/en/learn/principles-of-equalization

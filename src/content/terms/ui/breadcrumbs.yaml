@@ -1,0 +1,28 @@
+name: Breadcrumbs
+kind: noun
+aliases: [breadcrumb trail, navigation path]
+definition: A trail of links that shows where you are.
+says:
+  - I don’t know which part of the site this is.
+  - Let me go one level up from this page.
+  - Show which section this page belongs to.
+search: [small links at the top like home then shoes then boots, the path to this page, where am I on this site]
+prompt: >-
+  Add **breadcrumbs** near the top of every page: one small row of links from
+  the home page down to this one. The last name is the page itself and is not
+  a link. Show the levels of the site, not the pages that the person visited.
+demo: breadcrumbs
+adjust:
+  - Too long for a phone? Ask for only the link to the level above.
+  - Looks like a second menu? Ask for smaller text in one quiet row.
+watch:
+  - { title: Showing the pages visited, text: "The Back button of the browser already does that. This row shows where the page sits in the site, even for someone who came from a search." }
+  - { title: Using them as the only menu, text: "These links only go up. People still need a main menu to reach the other sections." }
+origin: From the tale of Hansel and Gretel, where a trail of bread crumbs marks the way home.
+related:
+  - { name: Sticky header }
+  - { name: Tabs }
+sources:
+  - https://www.nngroup.com/articles/breadcrumbs/
+  - https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/
+  - https://en.wikipedia.org/wiki/Breadcrumb_navigation

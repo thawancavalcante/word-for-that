@@ -1,0 +1,30 @@
+name: Spring
+kind: noun
+aliases: [spring animation, spring physics]
+definition: Movement that pulls to its place like a real spring.
+says:
+  - When I let go of the card, it should wobble and calm down.
+  - The button should jiggle like jelly when I press it.
+  - I want it to feel elastic, not like a machine.
+search: [bouncy, swings back and forth and dies out, wobbly]
+prompt: >-
+  When it moves to its place, move it like a **spring**: it is pulled there,
+  swings past, comes back, each time less, until it rests. Use a bounce of
+  **{value}**. It must rest soon. Let people click it while it swings.
+control: { label: Bounce, min: 30, max: 70, step: 10, default: 50, unit: '%' }
+demo: spring
+adjust:
+  - Swings for too long? Ask for less bounce, like 30%.
+  - Too stiff? Ask for more bounce, like 60%.
+watch:
+  - { title: Bounce on everything, text: "When every panel swings, the page gets tiring. Keep a strong bounce for playful moments." }
+  - { title: It never rests, text: "At a bounce of 100% it swings forever. Stay well below that." }
+origin: Named after the real spring that it copies.
+related:
+  - { name: Overshoot }
+  - { name: Ease out }
+sources:
+  - https://developer.apple.com/tutorials/data/documentation/swiftui/spring/init(duration:bounce:).json
+  - https://motion.dev/docs/react-transitions
+  - https://blog.maximeheckel.com/posts/the-physics-behind-spring-animations/
+  - https://web.dev/articles/choosing-the-right-easing

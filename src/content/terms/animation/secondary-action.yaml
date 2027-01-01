@@ -1,0 +1,27 @@
+name: Secondary action
+kind: noun
+definition: A small extra movement that supports the main one.
+says:
+  - He walks, but I can’t tell that he is happy.
+  - Nothing shows me that she is nervous.
+  - The walk works, but it has no personality.
+search: [show the mood while walking, whistle while he walks, tap the fingers while waiting, touches his glasses in a conversation, extra gesture]
+prompt: >-
+  Add a **secondary action** to the walk: while the character walks, it also
+  does one small thing that shows how it feels, like wagging its tail when it is
+  happy. Keep it small, so that people still look at the walk first.
+demo: secondary-action
+adjust:
+  - People look only at the extra movement? Ask for a smaller extra movement.
+  - The mood is not clear? Ask for another movement that fits the mood better.
+watch:
+  - { title: Not follow-through, text: "In follow-through, a tail swings only because the body stopped. Here the coyote wags it on purpose, to show its mood." }
+  - { title: A small smile in a big jump, text: "Nobody sees a change in the face during a big movement. Show it before or after." }
+related:
+  - { name: Follow-through }
+  - { name: Idle animation }
+  - { name: Anticipation }
+sources:
+  - https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation
+  - https://www.cartoonbrew.com/how-to/six-animation-mix-ups-toniko-pantoja-215186.html
+  - https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html

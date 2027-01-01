@@ -1,0 +1,30 @@
+name: Throttle
+kind: verb
+aliases: [throttling]
+definition: "Act at most once every so often, even if the typing or clicking goes on."
+says:
+  - The page gets slow while I scroll.
+  - Dragging it runs the same code hundreds of times.
+  - It should update while I move, only not so often.
+search: [run it less often during scrolling, limit how often a function runs, at most one time per second, run at steady intervals, ignore button mashing]
+prompt: >-
+  **Throttle** the code that runs during scrolling or dragging: run it at once
+  the first time, then at most once every **{value}**. If something changed
+  during a wait, run it again when that wait ends, so that the last position is
+  never lost.
+control: { label: Throttle, min: 50, max: 800, step: 50, default: 200, unit: ms }
+demo: throttle
+adjust:
+  - Moves in jumps? Ask for a shorter throttle, like 100 ms.
+  - Still slow? Ask for a longer throttle, like 300 ms.
+watch:
+  - { title: When only the end matters, text: "In a search field, you want one search after the typing stops. That is debounce, not throttle." }
+  - { title: Losing the last step, text: "If the last step comes during a wait and is ignored, the page ends in the wrong place." }
+origin: From the word for slowing the flow of a fluid by blocking part of its way.
+related:
+  - { name: Debounce }
+  - { name: Rate limit }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Glossary/Throttle
+  - https://css-tricks.com/debouncing-throttling-explained-examples/
+  - https://lodash.com/docs/4.17.15#throttle

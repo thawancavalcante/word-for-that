@@ -1,0 +1,27 @@
+name: Currency sink
+kind: noun
+aliases: [gold sink]
+definition: Something that takes money out of the game, so the money keeps its value.
+says:
+  - Everyone is rich, so gold means nothing.
+  - Prices between players go up every week.
+  - Old players have millions, and new ones cannot afford anything.
+search: [too much gold in the game, inflation in a game, repair costs and taxes, make players spend their money, take coins out of the economy, players are too rich]
+prompt: >-
+  Add a **currency sink**: repairs, fees and nice things to buy take about
+  **{value}** of the coins that players earn. These coins leave the game and
+  never go to another player. Show me how many coins come in and go out each day.
+control: { label: Coins taken out, min: 0, max: 100, step: 10, default: 70, unit: "%" }
+demo: currency-sink
+adjust:
+  - Prices still go up fast? Ask for more coins to be taken out, like 90%.
+  - Players can never save for anything? Ask for fewer coins to be taken out, like 50%.
+watch:
+  - { title: Counting trades between players, text: "When one player pays another, the coins only change hands. They are still in the game." }
+  - { title: Fees that feel like a punishment, text: "If every fight costs more than it pays, people stop playing. Things that players want to buy take coins out too." }
+related:
+  - { name: Core loop }
+  - { name: Drop rate }
+sources:
+  - https://en.wikipedia.org/wiki/Gold_sink
+  - https://unity.com/resources/game-economy-design-guide

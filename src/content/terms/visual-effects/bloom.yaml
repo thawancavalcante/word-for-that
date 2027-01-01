@@ -1,0 +1,26 @@
+name: Bloom
+kind: noun
+aliases: [glow]
+definition: Light that spills over the edges of bright things.
+says:
+  - The lamp doesn’t look bright.
+  - The neon sign looks like plain paint.
+  - The fire gives no light.
+search: [make the light shine, soft light around the lamp]
+prompt: >-
+  Add **bloom** to the scene: only the brightest parts spread a soft light
+  around them, with a strength of **{value}**. Keep faces and text sharp.
+control: { label: Bloom, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: bloom
+adjust:
+  - Everything looks foggy? Ask for less bloom, like 20%.
+  - The lamp still looks flat? Ask for more, like 70%.
+watch:
+  - { title: Everything shines, text: "If white walls and shirts shine too, ask that only real lights do, not everything that is bright." }
+  - { title: Text, text: "Letters with light around them are hard to read. Ask for menus without bloom." }
+related:
+  - { name: Particles }
+  - { name: Lens flare }
+sources:
+  - https://docs.unity3d.com/Packages/com.unity.postprocessing@3.2/manual/Bloom.html
+  - https://en.wikipedia.org/wiki/Bloom_(shader_effect)

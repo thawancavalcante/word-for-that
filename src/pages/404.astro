@@ -1,0 +1,33 @@
+---
+import '../styles/sheet.css';
+import '../styles/topic.css';
+import { SITE_NAME } from '../config';
+import Base from '../layouts/Base.astro';
+import { drawing } from '../lib/drawings';
+import { loadSite } from '../lib/site';
+
+const { topics } = await loadSite();
+const help = 'The address may have changed. Describe what you want in the search, or pick a topic.';
+---
+<Base title={`There is no page here · ${SITE_NAME}`} description={help} noindex>
+  <div class="sheet">
+    <main class="topic">
+      <h1>There is no page here</h1>
+      <p class="line">{help}</p>
+      <div class="lost" aria-hidden="true" set:html={drawing('game-dev.svg')} />
+    </main>
+    <nav class="index" aria-label="All topics">
+      <ul>{topics.map((t) => <li><a href={`/${t.id}`}>{t.name}</a></li>)}</ul>
+    </nav>
+  </div>
+</Base>
+<style>
+  h1 { text-wrap: balance; }
+  .lost { max-width: 860px; margin-top: 32px; }
+  /* Two columns of topics on a phone, so that all of them are on the first screen, under the drawing. */
+  @media (max-width: 900px) {
+    .lost { margin-top: 20px; }
+    .topic { padding-bottom: 24px; }
+    .index ul { columns: 2; }
+  }
+</style>

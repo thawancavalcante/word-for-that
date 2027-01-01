@@ -1,0 +1,26 @@
+name: Dithering
+kind: noun
+aliases: [dither]
+definition: Dots of a few colors that look like more colors.
+says:
+  - The sky in my picture turns into ugly stripes.
+  - I can use only four colors, but I need the shades between them.
+  - With so few colors, the shadow has hard steps instead of a soft change.
+search: [dots that mix two colors, old game look with few colors, stripes in a gradient]
+prompt: >-
+  Use **dithering** to mix my few colors: put small dots of two colors side by
+  side, so that from far away they look like a color in between. Change the
+  share of each color little by little, so that no stripes show. Add no new
+  colors.
+demo: dithering
+adjust:
+  - The picture looks rough? Ask for smaller dots, or for a few more colors.
+watch:
+  - { title: A picture that gets too light, text: "Where you want a middle gray, black dots and white dots in equal numbers look too light. Ask the tool to use fewer white dots there, until the area looks as dark as that gray." }
+origin: "The word probably comes from an old English word for “to tremble”."
+related:
+  - { name: Film grain }
+  - { name: Anti-aliasing }
+sources:
+  - https://en.wikipedia.org/wiki/Dither
+  - https://surma.dev/things/ditherpunk/

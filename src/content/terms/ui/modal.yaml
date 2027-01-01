@@ -1,0 +1,29 @@
+name: Modal
+kind: noun
+aliases: [modal dialog]
+definition: A window that blocks the page until you answer.
+says:
+  - People delete things by accident.
+  - Ask if they are sure before it is gone.
+  - They must choose yes or no before they go on.
+search: [a popup that asks are you sure, a box in the middle with the page dark behind it]
+prompt: >-
+  Before an action that cannot be undone, ask in a **modal**: a small window
+  over a dark page that is locked until the person answers. Name each button
+  after what it does. Keyboard keys only reach the buttons in the window, and
+  Escape means no: nothing is deleted or lost.
+demo: modal
+adjust:
+  - The page behind still works? Ask for it to be locked while the window is open, for the mouse and for the keyboard.
+  - Too many questions? Ask for it only before actions that cannot be undone.
+watch:
+  - { title: News and offers, text: "It stops people in the middle of something. Keep it for real warnings and for answers you need." }
+  - { title: Hiding what they need, text: "The window covers the page. If people must read the page to answer, ask in the page itself." }
+related:
+  - { name: Toast }
+  - { name: Popover }
+  - { name: Drawer }
+sources:
+  - https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/
+  - https://www.nngroup.com/articles/modal-nonmodal-dialog/
+  - https://www.nngroup.com/articles/popups/

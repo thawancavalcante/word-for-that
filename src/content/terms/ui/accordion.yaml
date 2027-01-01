@@ -1,0 +1,26 @@
+name: Accordion
+kind: noun
+definition: Titles that open and close to show what is under them.
+says:
+  - The help page is one long wall of text.
+  - Show me only the questions, and the answer when I click.
+  - I scroll past ten answers to find mine.
+search: [questions that open when you click, hide the text under its title, a list that folds, collapsible sections, expand and collapse with an arrow]
+prompt: >-
+  Put this text in an **accordion**: a list of titles, all closed at first. A
+  click on a title opens its text right under it and moves the others down. A
+  second click closes it. Let several stay open, and give each title a small
+  arrow that shows if it is open.
+demo: accordion
+adjust:
+  - People want to compare two answers? Ask for several texts to stay open at the same time.
+  - Not clear that the titles open? Ask for a small arrow on each one, which turns when it opens.
+watch:
+  - { title: Hiding what everybody needs, text: "If most people read all of it, every title is one more click. Leave that text open on the page." }
+  - { title: Opening one closes the others, text: "Then nobody can compare two answers, and the page jumps. Let each text stay open until the person closes it." }
+related:
+  - { name: Tabs }
+  - { name: Drawer }
+sources:
+  - https://www.w3.org/WAI/ARIA/apg/patterns/accordion/
+  - https://www.nngroup.com/articles/accordions-on-desktop/

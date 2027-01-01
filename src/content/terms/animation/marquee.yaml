@@ -1,0 +1,28 @@
+name: Marquee
+kind: noun
+aliases: [scrolling ticker]
+definition: Text that slides by without end.
+says:
+  - The news should run along the bottom, like on TV.
+  - The names of our clients should glide past in an endless row.
+  - My sentence is too long for the bar, so let it run through.
+search: [news bar, running text, endless row of logos]
+prompt: >-
+  Turn this text into a **marquee**: it slides to the left at **{value}** pixels
+  per second, and its start follows right behind its end. Add a button that
+  pauses it. For people who ask for less motion, show the whole text and keep
+  it still.
+control: { label: Pixels per second, min: 40, max: 240, step: 20, default: 80, unit: none }
+demo: marquee
+adjust:
+  - Too fast to read? Ask for fewer pixels per second, like 60.
+  - Too slow to notice? Ask for more pixels per second, like 120.
+watch:
+  - { title: No way to pause it, text: "Text that never stops is hard to read, and it pulls the eye away from the rest. If it runs for more than 5 seconds, people need a button that pauses it." }
+  - { title: No version that stands still, text: "Phones and computers have a setting for less motion. When it is on, the text must stand still, on two lines if it is long." }
+related:
+  - { name: Number ticker }
+  - { name: Linear }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/marquee
+  - https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html

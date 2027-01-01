@@ -1,0 +1,30 @@
+name: Panning
+kind: noun
+aliases: [stereo panning]
+definition: Placing a sound to the left or to the right.
+says:
+  - The car is on the right, but I hear it in the middle.
+  - I can’t hear which side the enemy is on.
+  - In headphones, everything sits in one spot.
+search: [sound from the left or the right, sound in one ear, sound follows the character on the screen, hear it only in the left ear, footsteps on one side]
+prompt: >-
+  Use **panning** so that people hear a thing where they see it: place its
+  sound **{value}** of the way toward that side. 0% is the middle, and 100% is
+  one speaker alone. Keep deep sounds, like a bass or a big drum, in the middle.
+control: { label: Panning, min: 0, max: 100, step: 10, default: 60, unit: "%" }
+demo: panning
+adjust:
+  - It still seems to be in the middle? Ask for more panning, like 80%.
+  - One ear hears almost nothing? Ask for less panning, like 40%.
+watch:
+  - { title: Listening only in stereo, text: "Many small speakers join left and right into one. There, a sound far to one side gets weaker, so check it there too." }
+  - { title: Moving the deep sounds, text: "A bass or a big drum far to one side needs a good reason. Keep it in the middle." }
+origin: "From panorama, a wide view, like a camera that turns from side to side."
+related:
+  - { name: Reverb }
+  - { name: Ambience }
+  - { name: Pan }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/API/StereoPannerNode
+  - https://en.wikipedia.org/wiki/Panning_(audio)
+  - https://www.izotope.com/en/learn/10-tips-for-better-mixes-through-panning

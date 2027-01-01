@@ -1,0 +1,27 @@
+name: Row level security
+kind: noun
+aliases: [RLS]
+definition: The database gives each person only the rows a rule allows.
+says:
+  - Any user can read the whole table.
+  - I forgot one filter, and everyone saw all the notes.
+  - Customers should get only their own lines.
+search: [row security policies, limit which rows a user can read, users see only their own data, hide the rows of other people]
+prompt: >-
+  Turn on **row level security** for every table with data of users. Each user
+  can read and change only their own rows. Without a rule, give no rows. Test it
+  as two normal users, not as the owner of the database.
+demo: row-level-security
+adjust:
+  - A list is empty, but the table has rows? Ask for a rule that lets these users read their rows.
+  - A team has to share its rows? Ask for a rule that also allows the rows of the same team.
+watch:
+  - { title: Testing only as the owner, text: "The rules normally do not apply to the owner of a table, so the owner gets every row. Log in as two normal users, and check which rows each one gets." }
+  - { title: Putting the secret key in the browser, text: "Some services have a secret key that skips all the rules. In the browser anyone can find it, and then read every row. Keep it on the server." }
+related:
+  - { name: Authorization }
+  - { name: SQL injection }
+  - { name: Environment variable }
+sources:
+  - https://www.postgresql.org/docs/current/ddl-rowsecurity.html
+  - https://supabase.com/docs/guides/database/postgres/row-level-security

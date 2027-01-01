@@ -1,0 +1,29 @@
+name: Field of view
+kind: noun
+aliases: [FOV, viewing angle]
+definition: How wide a slice of the world the camera sees.
+says:
+  - It feels like looking through a pipe.
+  - Enemies beside me are never in the picture.
+  - Everything looks too close, and I want to see more to the left and right.
+search: [view too narrow, show more at the sides, camera angle in degrees, edges of the picture look stretched]
+prompt: >-
+  Set the **field of view** of the camera to **{value}**, measured from
+  the left side of the picture to the right side. Let players change it in the
+  settings.
+control: { label: Field of view, min: 40, max: 120, step: 5, default: 70, unit: ° }
+demo: field-of-view
+adjust:
+  - Players do not see what is beside them? Ask for a wider field of view, like 100°.
+  - Things near the edges look stretched? Ask for a narrower field of view, like 60°.
+watch:
+  - { title: "Same number, different view", text: "Some tools measure the angle from left to right, others from top to bottom. Say which one you mean." }
+  - { title: No setting for players, text: "An angle that does not fit how far the player sits from the screen can make that person feel ill. Let players change it." }
+related:
+  - { name: Camera smoothing }
+  - { name: Vision cone }
+  - { name: Raycast }
+sources:
+  - https://docs.godotengine.org/en/stable/classes/class_camera3d.html
+  - https://docs.unity.com/en-us/engine/current/script-reference/unityengine/camera/fieldofview
+  - https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117

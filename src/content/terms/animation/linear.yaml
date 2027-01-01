@@ -1,0 +1,27 @@
+name: Linear
+kind: adjective
+aliases: [linear easing]
+definition: The same speed from start to end.
+says:
+  - The loading circle rushes and then drags in every turn.
+  - The clouds hurry and then crawl for no reason.
+  - The belt should run steadily, like in a factory.
+search: [constant speed, steady pace, moves evenly, speed never changes, does not slow down or speed up]
+prompt: >-
+  Make the movement **linear**: the same speed from start to end, with no slow
+  start and no slow end. Use it for things that keep going, like a loading
+  circle, or that follow the scroll. Do not use it for menus and panels.
+demo: linear
+adjust:
+  - Looks like a robot? Ask for ease out, so it slows down before it stops.
+  - Too fast to follow? Ask for a longer time. The move gets slower, and its speed stays even.
+watch:
+  - { title: Things that start and stop, text: "Real things speed up and slow down. A panel that keeps one speed looks unnatural." }
+  - { title: Almost the same name in CSS, text: "In CSS, the code that styles web pages, “linear” keeps one speed. “linear()”, with brackets, can draw any change of speed, even a bounce." }
+related:
+  - { name: Ease in }
+  - { name: Ease out }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function
+  - https://www.nngroup.com/articles/animation-duration/
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations

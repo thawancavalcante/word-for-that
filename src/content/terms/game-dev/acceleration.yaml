@@ -1,0 +1,29 @@
+name: Acceleration
+kind: noun
+definition: How quickly a character reaches full speed.
+says:
+  - My character runs as if he weighs nothing.
+  - Walking starts like a machine, from zero to running in no time.
+  - I touch the arrow key and he shoots off, too sudden to control.
+search: [time to reach top speed, character starts to run too suddenly, make running feel heavier, takes a moment to build up speed when he runs]
+prompt: >-
+  Add **acceleration**: when the player presses left or right, the character
+  needs **{value}** to go from standing still to full speed. When the player
+  lets go, the character stops faster than that, so it does not slide.
+control: { label: Time to full speed, min: 0, max: 800, step: 50, default: 200, unit: ms }
+demo: acceleration
+adjust:
+  - The start still feels sudden? Ask for a longer time to full speed, like 300 ms.
+  - The character feels slow to react? Ask for a shorter time to full speed, like 100 ms.
+watch:
+  - { title: Sliding like on ice, text: "If stopping takes long too, the character slides past the place where the player wants to stop." }
+  - { title: No control in the air, text: "If the character speeds up much more slowly in the air, the player cannot correct a jump." }
+related:
+  - { name: Dash }
+  - { name: Variable jump height }
+  - { name: Ease in }
+sources:
+  - https://raw.githubusercontent.com/NoelFB/Celeste/master/Source/Player/Player.cs
+  - https://www.gamedeveloper.com/design/platformer-controls-how-to-avoid-limpness-and-rigidity-feelings
+  - https://anchitsh.github.io/platformer.html
+  - https://docs.godotengine.org/en/stable/tutorials/physics/kinematic_character_2d.html

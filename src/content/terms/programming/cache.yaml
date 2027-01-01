@@ -1,0 +1,27 @@
+name: Cache
+kind: noun
+aliases: [caching]
+definition: "A copy kept close, so the next time is faster."
+says:
+  - The same photos load again on every visit.
+  - It asks the server for the same thing again and again.
+  - Going back to a page should be instant.
+search: [keep a copy to load faster, do not download it twice, save the answer for later, old data still shows, page is outdated after a change]
+prompt: >-
+  Add a **cache** for data that is read often and changes little. The first
+  time, get it from the source and keep a copy close. After that, use the copy.
+  Get a new one when the data changes or the copy is too old.
+demo: cache
+adjust:
+  - People see old data? Ask for copies that expire sooner, like after 1 minute.
+  - Still slow the second time? Ask to keep each copy for longer.
+watch:
+  - { title: Showing old data, text: "The copy does not change when the original does. Decide how old a copy may be, and what must always be new." }
+  - { title: Sharing private pages, text: "If many people use the same copy, one person can see the page of another. Keep personal data out of a shared cache." }
+related:
+  - { name: Database index }
+  - { name: API }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
+  - https://aws.amazon.com/caching/
+  - https://en.wikipedia.org/wiki/Cache_(computing)

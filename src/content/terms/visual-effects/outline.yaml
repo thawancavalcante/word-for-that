@@ -1,0 +1,29 @@
+name: Outline
+kind: noun
+aliases: [stroke]
+definition: A line around a thing so that it stands out.
+says:
+  - I can’t find the thing that I have to pick up.
+  - There is so much on the table that nobody sees the key.
+  - I can’t see which object I selected.
+search: [bright line around an object, show what I can pick up, mark the selected thing, border around a character, colored contour around an enemy]
+prompt: >-
+  Draw an **outline** around the selected thing: a line of **{value}** in one
+  bright color, equally wide on every side, with no gaps at the corners. Draw
+  it outside the shape, so that it hides no part of the thing. Mark only one
+  thing at a time.
+control: { label: Outline, min: 0, max: 20, step: 1, default: 4, unit: px }
+demo: outline
+adjust:
+  - The thing is still hard to find? Ask for a thicker outline, like 6 px.
+  - The line looks heavy? Ask for a thinner outline, like 2 px.
+watch:
+  - { title: A line around everything, text: "Then no single thing stands out. Ask for it only around the one that matters now." }
+  - { title: Gaps at sharp corners, text: "On 3D things, the line can break where two flat sides meet. Turn the thing around and look at its corners." }
+related:
+  - { name: Rim light }
+  - { name: Bloom }
+  - { name: Focus ring }
+sources:
+  - https://ameye.dev/notes/rendering-outlines/
+  - https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html

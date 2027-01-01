@@ -1,0 +1,28 @@
+name: Compression
+kind: noun
+aliases: [compressor, dynamic range compression]
+definition: Loud parts come down, so quiet and loud get closer.
+says:
+  - I turn it up for the whisper, then the shout hurts.
+  - Her laugh is much louder than her words.
+  - Some words jump out and others get lost.
+search: [whisper too quiet and shout too loud, even out a voice, loud and quiet parts in one recording]
+prompt: >-
+  Use **compression** on the voice: turn down only its loud parts, the loudest
+  by **{value}**, and leave the quiet parts as they are. A shout must still be a
+  little louder than a whisper. If the voice is too quiet after that, turn all
+  of it up.
+control: { label: Compression, min: 0, max: 12, step: 2, default: 6, unit: dB }
+demo: compression
+adjust:
+  - The shout still hurts? Ask for more compression, like 8 dB.
+  - The voice sounds flat? Ask for less compression, like 4 dB.
+watch:
+  - { title: Using it without a reason, text: "If no part is too loud, leave the sound alone. Doing it twice makes it flat." }
+  - { title: Pressing the quiet parts too, text: "If almost everything comes down, you can hear the volume go up and down. Only the loud parts should move." }
+related:
+  - { name: Normalization }
+  - { name: Ducking }
+sources:
+  - https://www.izotope.com/en/learn/what-is-audio-compression
+  - https://www.izotope.com/en/learn/8-common-compression-mistakes-music-producers-make

@@ -1,0 +1,29 @@
+name: Film grain
+kind: noun
+aliases: [grain, noise]
+definition: Fine moving specks, as in old film.
+says:
+  - My video looks too clean, like plastic.
+  - I want it to look like an old movie, with tiny dots that never stand still.
+  - The picture is so smooth that it looks fake.
+search: [old movie look, tiny dots all over the video, rough texture on the picture]
+prompt: >-
+  Add **film grain** over the whole picture: fine, uneven specks, some darker
+  and some lighter, at **{value}** strength. Draw new specks in every frame, so
+  that no pattern stays in place. Keep the brightness of the picture, and keep
+  menus and text clean.
+control: { label: Film grain, min: 0, max: 100, step: 10, default: 30, unit: "%" }
+demo: film-grain
+adjust:
+  - The specks draw the eye? Ask for less film grain, like 10%.
+  - The picture still looks too clean? Ask for more film grain, like 50%.
+watch:
+  - { title: Specks that stand still, text: "If they never change, it looks like dirt on the glass. Ask for new ones in every frame." }
+  - { title: Too much of it, text: "Strong specks make the picture look dirty and tire the eye. Ask for weaker ones in the bright parts." }
+origin: "The picture on film is made of tiny pieces of silver or dye. You see them when it is shown very large."
+related:
+  - { name: Dithering }
+  - { name: Vignette }
+sources:
+  - https://en.wikipedia.org/wiki/Film_grain
+  - https://docs.unity.com/en-us/engine/6000.0/manual/post-processing-and-full-screen-effects/urp/effect-list/film-grain

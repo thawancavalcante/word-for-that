@@ -1,0 +1,27 @@
+name: Knockback
+kind: noun
+definition: The target is pushed away by the hit.
+says:
+  - I hit the enemy and it does not move.
+  - Enemies stay glued to me when I hit them.
+  - A big punch should send the enemy flying.
+search: [push enemies back, enemy slides away after a hit, shove the target]
+prompt: >-
+  Add **knockback**: when a hit lands, push the target **{value}** away from
+  the attacker. The push starts fast and slows down. Let the target slide: it
+  must not appear in the new place at once.
+control: { label: Knockback, min: 0, max: 140, step: 10, default: 60, unit: px }
+demo: knockback
+adjust:
+  - The hit does not seem to move the enemy? Ask for more knockback, like 80 px.
+  - The enemy ends too far away for your next hit? Ask for less knockback, like 30 px.
+watch:
+  - { title: The wrong way, text: "If the direction is wrong, the hit pulls the target closer. The push must point away from the attacker." }
+  - { title: Lost second hit, text: "In a quick series of hits, a long push sends the target out of reach, and the next hit misses." }
+related:
+  - { name: Hit stop }
+  - { name: Hitbox }
+sources:
+  - https://ssbwiki.com/Knockback
+  - https://gdquest.com/library/juicy_attack
+  - https://uhiyama-lab.com/en/notes/ue/game-feel-hit-feedback/

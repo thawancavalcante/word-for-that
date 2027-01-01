@@ -1,0 +1,26 @@
+name: Line drawing
+kind: noun
+aliases: [animated line drawing]
+definition: A line that draws itself, as if by an invisible pen.
+says:
+  - My logo should look like someone is sketching it.
+  - The signature should write itself on the page.
+  - The route on the map should grow bit by bit.
+search: [sketch effect, handwriting that appears, a path that grows along its way]
+prompt: >-
+  Show the outline of this picture as a **line drawing**: at first the place is
+  empty, then one line grows along the outline in about 2 s, as if someone draws
+  it. What is drawn stays. Play it once, when people first see the picture.
+demo: line-drawing
+adjust:
+  - Feels slow? Ask for a line that is complete in less time.
+  - Starts at a strange point? Ask for the line to start somewhere else, like at the top left.
+watch:
+  - { title: A picture without lines, text: "A photo or a filled shape has no line to follow. Ask for an outline of it first, and let the line follow that." }
+  - { title: The whole outline flashes first, text: "If the outline can be seen for a moment before the line starts, the surprise is gone. Ask for an empty place until then." }
+related:
+  - { name: Reveal }
+  - { name: Scroll-driven animation }
+sources:
+  - https://jakearchibald.com/2013/animated-line-drawing-svg/
+  - https://motion.dev/docs/react-svg-animation

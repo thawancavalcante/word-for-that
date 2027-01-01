@@ -1,0 +1,27 @@
+name: Difficulty curve
+kind: noun
+definition: How the challenge grows as the player gets better.
+says:
+  - It gets boring after ten minutes.
+  - Level three is impossible.
+  - New players give up early.
+search: [the game gets too hard too fast, make each level a bit harder, later levels get tougher]
+prompt: >-
+  Plan the **difficulty curve** of the first 10 levels: start easy, make each
+  level about **{value}** harder than the one before, and put an easier one
+  after each big challenge. Tell me what changes in each level.
+control: { label: Difficulty curve, min: 0, max: 30, step: 5, default: 10, unit: "%" }
+demo: difficulty-curve
+adjust:
+  - Players give up? Ask for smaller steps, like 5% per level.
+  - Players get bored? Ask for bigger steps, like 15%.
+watch:
+  - { title: Only testing it yourself, text: "You know the game by heart, so it feels easy to you. Watch someone new play." }
+  - { title: Only bigger numbers, text: "An enemy with more health takes longer, but it is not a new challenge." }
+related:
+  - { name: Flow }
+  - { name: Core loop }
+sources:
+  - https://www.gamedeveloper.com/design/the-flow-applied-to-game-design
+  - https://www.gamedeveloper.com/design/game-design-theory-applied-the-flow-channel
+  - https://www.gamedeveloper.com/design/why-beta-testers-are-so-valuable---examples-from-real-life

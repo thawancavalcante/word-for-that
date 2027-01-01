@@ -1,0 +1,28 @@
+name: Trail
+kind: noun
+aliases: [ribbon trail, weapon trail]
+definition: A streak that follows something fast.
+says:
+  - I can’t see where the sword went.
+  - The swing is over before I notice it.
+  - I want a line of light behind the blade.
+search: [streak behind the sword, glowing line that follows the ball]
+prompt: >-
+  Add a **trail** to the things that move fast, like a thrown ball or a blade:
+  a bright streak along the path of the last **{value}**. Make it thinner and
+  paler toward its old end. Keep its curves smooth, and leave none behind slow
+  things.
+control: { label: Trail, min: 0, max: 300, step: 20, default: 120, unit: ms }
+demo: trail
+adjust:
+  - The streak covers the action? Ask for a shorter trail, like 60 ms.
+  - The move is still hard to follow? Ask for a longer trail, like 200 ms.
+watch:
+  - { title: Corners in the curve, text: "The streak is made of points joined together. With too few of them, a fast swing looks like straight pieces. Ask for more points." }
+  - { title: Streaks everywhere, text: "If every moving thing leaves one, nobody knows where to look. Keep it for what matters." }
+related:
+  - { name: Motion blur }
+  - { name: Particles }
+sources:
+  - https://docs.unity.com/en-us/engine/current/manual/visual-effects/lines-trails-billboards/rendering-trails/class-trail-renderer
+  - https://docs.godotengine.org/en/stable/tutorials/3d/particles/trails.html

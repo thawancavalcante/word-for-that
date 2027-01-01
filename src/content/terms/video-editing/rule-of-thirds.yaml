@@ -1,0 +1,26 @@
+name: Rule of thirds
+kind: noun
+definition: Placing the subject on lines that split the frame in three.
+says:
+  - The person is always stuck in the middle of the picture.
+  - Every shot looks like a passport photo.
+  - He looks to the side, but there is no space in front of him.
+search: [where to put the person in the picture, off center, grid on the camera screen, compose a photo with a grid, divide the frame into nine boxes]
+prompt: >-
+  Frame the shot with the **rule of thirds**: split the picture into three equal
+  parts each way, and put the eyes of the subject where two lines cross. Leave
+  open space on the side the subject looks at. Do not draw the lines.
+demo: rule-of-thirds
+adjust:
+  - The subject faces the near edge, with no open space in front? Ask to move it to the line on the other side.
+  - The ground cuts the picture in half? Ask to put it on the lower line.
+watch:
+  - { title: It is a guide, text: "A subject in the middle can be the right choice, when you want the picture to feel still or strange." }
+  - { title: Space on the wrong side, text: "With the open space behind the subject, it seems to look at the edge of the picture." }
+origin: "The first to write the name was John Thomas Smith, in 1797, in the book “Remarks on Rural Scenery”."
+related:
+  - { name: Close-up }
+  - { name: Dutch angle }
+sources:
+  - https://www.studiobinder.com/blog/rule-of-thirds/
+  - https://en.wikipedia.org/wiki/Rule_of_thirds

@@ -1,0 +1,28 @@
+name: Cooldown
+kind: noun
+definition: The wait before you can use a power again.
+says:
+  - Players press the same attack nonstop.
+  - He can throw fireballs without ever stopping.
+  - The big attack should not work twice in a row.
+search: [stop players from spamming a power, time between two uses of a power, recharge time of an ability, countdown on an ability icon, wait to cast a spell again]
+prompt: >-
+  Give the strongest power a **cooldown**: after each use, it cannot be used
+  again for **{value}**. Empty its icon at each use, fill it little by little
+  during the wait, and make it look ready when it is full. The other powers keep
+  working.
+control: { label: Cooldown, min: 0, max: 10, step: 2, default: 4, unit: s }
+demo: cooldown
+adjust:
+  - Players still use it all the time? Ask for a longer cooldown, like 8 s.
+  - Too much waiting around? Ask for a shorter cooldown, like 2 s.
+watch:
+  - { title: Always the same order, text: "If every power has a wait, players press each one as soon as it is back and stop thinking." }
+  - { title: The wait is the only price, text: "If the power has no other risk, there is no reason to save it for the right moment." }
+related:
+  - { name: Dominant strategy }
+  - { name: Buff }
+sources:
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+  - https://github.com/Clubbable/GASDocumentation
+  - https://critpoints.net/2016/08/18/the-cooldown-effect/

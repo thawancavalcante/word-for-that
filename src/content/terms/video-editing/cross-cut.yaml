@@ -1,0 +1,26 @@
+name: Cross-cut
+kind: noun
+aliases: [cross-cutting, intercutting]
+definition: Going back and forth between two scenes, often happening at the same time.
+says:
+  - I want to follow two things that happen at once.
+  - When we get back to her, nobody remembers why.
+  - Keep switching between the thief and the police.
+search: [parallel editing, meanwhile in another place, alternate between two stories, switch between the hero and the villain, jump back and forth between two places]
+prompt: >-
+  **Cross-cut** between the two scenes: a few seconds of one, then of the other,
+  and back again. The story moves forward each time. Start every piece with a
+  picture that shows which scene it is.
+demo: cross-cut
+adjust:
+  - No tension? Ask for shorter and shorter pieces toward the end.
+  - Hard to know where we are? Ask for longer pieces and fewer changes.
+watch:
+  - { title: No link between them, text: "If the two scenes have nothing to do with each other, the changes only confuse." }
+  - { title: Nothing has changed, text: "If a scene is the same each time you go back to it, the video feels stuck." }
+related:
+  - { name: Smash cut }
+  - { name: Match cut }
+sources:
+  - https://www.studiobinder.com/blog/cross-cutting-parallel-editing-definition/
+  - https://www.adobe.com/creativecloud/video/discover/cross-cutting-film.html

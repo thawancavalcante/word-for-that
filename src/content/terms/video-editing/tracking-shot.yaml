@@ -1,0 +1,26 @@
+name: Tracking shot
+kind: noun
+aliases: [following shot, travel shot]
+definition: The camera travels along with the subject.
+says:
+  - He runs out of the picture after one second.
+  - Go next to her while she walks and talks.
+  - I want to feel that I am running with him.
+search: [camera moves with the person, trucking shot, dolly shot, camera on rails, film while walking beside someone, gimbal shot]
+prompt: >-
+  Film it as a **tracking shot**: the camera travels beside the person at the
+  same speed. The person stays in the same part of the picture while the
+  background goes by. Do not only turn the camera from one place.
+demo: tracking-shot
+adjust:
+  - The person drifts to the edge of the picture? Ask for the camera to keep the same speed as the person.
+  - It feels too far away from the action? Ask for the camera to travel closer to the person.
+watch:
+  - { title: Only turning the camera, text: "If the camera stays in one place and turns, it is a pan. You watch the person go by, but you do not travel with them." }
+  - { title: Zooming in, text: "A zoom makes things bigger, but the camera stays where it is." }
+related:
+  - { name: Pan }
+  - { name: Rack focus }
+sources:
+  - https://www.studiobinder.com/camera-shots/camera-movements/tracking-shot/
+  - https://en.wikipedia.org/wiki/Tracking_shot

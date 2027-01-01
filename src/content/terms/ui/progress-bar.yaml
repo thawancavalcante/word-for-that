@@ -1,0 +1,28 @@
+name: Progress bar
+kind: noun
+aliases: [percent-done indicator]
+definition: A line that fills up and shows how much is left.
+says:
+  - I have no idea how long this upload will take.
+  - It has been working for a minute. Is it almost done?
+  - Tell me how many of my files are already sent.
+search: [a line that fills while a file uploads, show the percent that is done, how much of the download is left]
+prompt: >-
+  Show a **progress bar** while a long task runs: a line that fills from left
+  to right and never goes back. It follows the real work: when **{value}** of
+  the work is done, the same share of the line is full. Write the percent
+  beside it.
+control: { label: Work done, min: 0, max: 100, step: 10, default: 60, unit: "%" }
+demo: progress-bar
+adjust:
+  - The line runs to the end and then waits there? Ask for a line that grows only when a part of the work is done.
+  - People cannot stop a long task? Ask for a Cancel button beside the line.
+watch:
+  - { title: A progress bar for a short wait, text: "Choose a progress bar for waits of 10 s or more. For a few seconds, a spinner is enough. For a page that loads, use a skeleton screen." }
+  - { title: A line with an invented speed, text: "If the app cannot measure the work, the line lies. Use a spinner, and say in words what is happening." }
+related:
+  - { name: Spinner }
+  - { name: Skeleton screen }
+sources:
+  - https://www.nngroup.com/articles/progress-indicators/
+  - https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/progress

@@ -1,0 +1,29 @@
+name: Pagination
+kind: noun
+aliases: [paging]
+definition: A long list comes in small pieces.
+says:
+  - It loads all 5,000 orders just to show the first ten.
+  - My list is so long that the browser gets stuck.
+  - Under the list I want 1, 2, 3 and arrows for back and next.
+search: [next and previous buttons, split a long list, load a list bit by bit, numbered pages, show twenty results at a time]
+prompt: >-
+  Add **pagination** to this list: load **{value}** items at a time. Below the
+  list, show page numbers and arrows for the previous and the next page. Always
+  sort in the same way, so that no item shows up twice or is missing. Do not
+  load the whole list first.
+control: { label: Items per page, min: 5, max: 100, step: 5, default: 20, unit: none }
+demo: pagination
+adjust:
+  - Too many clicks to find something? Ask for more items per page, like 50.
+  - Each page takes long to load? Ask for fewer items per page, like 10.
+watch:
+  - { title: Pages of a list without a fixed sorting, text: "If the list is sorted in another way each time, an item can show up on two pages, or on none. Ask to sort by date, and then by a number that is different for each item." }
+  - { title: Jumping very far into a long list, text: "Page 5,000 can be slow, because the database still goes through all the items before it. Ask to continue after the last item that was shown." }
+related:
+  - { name: Database index }
+  - { name: Cache }
+  - { name: Infinite scroll }
+sources:
+  - https://docs.stripe.com/api/pagination
+  - https://www.postgresql.org/docs/current/queries-limit.html

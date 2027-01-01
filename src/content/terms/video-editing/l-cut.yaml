@@ -1,0 +1,28 @@
+name: L-cut
+kind: noun
+definition: The sound of the first shot goes on over the next picture.
+says:
+  - His voice stops dead when the picture changes.
+  - I want to see her face while he is still talking.
+  - Let him finish his sentence over the next picture.
+search: [keep the audio going after the picture changes, show the listener while someone talks, split edit]
+prompt: >-
+  Make an **L-cut** between the two shots: change the picture to the second
+  shot, but let the sound of the first shot go on for **{value}** more. Start
+  the sound of the second shot only after that, so the two never cover each
+  other.
+control: { label: L-cut, min: 0.2, max: 2, step: 0.1, default: 0.8, unit: s }
+demo: l-cut
+adjust:
+  - The voice still stops too soon? Ask for the first sound to go on longer, like 1.4 s.
+  - The new shot’s own sound comes in too late? Ask for less, like 0.4 s.
+watch:
+  - { title: Two voices at once, text: "If someone in the new shot starts to talk, end the old sound first." }
+  - { title: Cut in the middle of a word, text: "End the first sound where the sentence ends, even if the time changes a little." }
+origin: "On the timeline, the sound sticks out to the right under the next picture, like the foot of a letter L."
+related:
+  - { name: J-cut }
+  - { name: B-roll }
+sources:
+  - https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut.html
+  - https://www.studiobinder.com/blog/what-is-an-l-cut-in-film/

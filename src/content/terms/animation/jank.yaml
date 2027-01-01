@@ -1,0 +1,29 @@
+name: Jank
+kind: noun
+aliases: [stutter]
+definition: Movement that hitches because frames are missing.
+says:
+  - The page freezes while I scroll, then leaps ahead.
+  - The menu gets stuck halfway and then catches up.
+  - It runs well on my computer, but it hiccups on my phone.
+search: [dropped frames, skipped frames, stops for a moment and then leaps]
+prompt: >-
+  Fix the **jank**: the movement stops for about **{value}** frames, then jumps
+  ahead. Find the work that keeps the computer busy at that moment, and do it
+  before or after the movement. Test it on a slow phone.
+control: { label: Frames lost, min: 2, max: 8, step: 1, default: 4, unit: none }
+demo: jank
+adjust:
+  - Hitches only at the start? Ask to load everything before the movement starts.
+  - Hitches all the time? Ask to move fewer things at the same time.
+watch:
+  - { title: Heavy work during the movement, text: "At 60 frames per second, the computer has only 1/60 of a second to make each frame. If it has a lot of other work at that moment, the next frames come late." }
+  - { title: Pushing the rest of the page around, text: "If a thing moves because the empty space around it changes, the computer has to place the rest of the page again for every frame. Ask to move only the thing itself." }
+related:
+  - { name: Tween }
+  - { name: Hit stop }
+  - { name: Frame rate }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Glossary/Jank
+  - https://web.dev/articles/smoothness
+  - https://developer.android.com/topic/performance/vitals/render

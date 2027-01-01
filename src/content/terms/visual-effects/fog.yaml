@@ -1,0 +1,29 @@
+name: Fog
+kind: noun
+aliases: [distance fog, depth fog]
+definition: Far things fade into one color.
+says:
+  - The hills in the back look too close.
+  - You can see the place where the world suddenly ends.
+  - I want the mountains to disappear little by little into the sky.
+search: [misty distance, far things get paler, hide the end of the map]
+prompt: >-
+  Add **fog** to the distance: the farther away a thing is, the more it fades
+  into one color, up to **{value}** for the farthest things. Use the color of
+  the sky, so that both blend. Keep everything near the camera clear.
+control: { label: Fog, min: 0, max: 100, step: 10, default: 60, unit: "%" }
+demo: fog
+adjust:
+  - Far things still look close? Ask for more fog, like 80%.
+  - Hard to see where to go? Ask for less fog, like 30%.
+watch:
+  - { title: A color that does not match, text: "If the sky has another color, far things look like paper shapes in front of it. Ask for the same color in both." }
+  - { title: Stripes, text: "Thick fog can show bands of color instead of a smooth change. Look for them in the sky, and ask for a smoother one." }
+origin: "Many games of the 1990s used it to hide that they could not draw things far away."
+related:
+  - { name: Depth of field }
+  - { name: God rays }
+sources:
+  - https://en.wikipedia.org/wiki/Distance_fog
+  - https://en.wikipedia.org/wiki/Aerial_perspective
+  - https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html

@@ -1,0 +1,31 @@
+name: Idempotent
+kind: adjective
+definition: Doing it twice has the same effect as doing it once.
+says:
+  - The customer was charged twice.
+  - Clicking twice pays twice.
+  - It breaks when it tries again.
+search: [safe to retry, send the same request again without harm, repeat without side effects]
+prompt: >-
+  Make the payment request **idempotent**: give each order its own key, a unique
+  code sent with the request. Save the result with that key, and return the
+  saved result if the same key comes again.
+code:
+  without: |-
+    charge(order)              // $20
+    charge(order)              // $20 again
+  with: |-
+    charge(order, key: "A42")  // $20
+    charge(order, key: "A42")  // no charge
+adjust:
+  - Still charged twice? Ask if the second try sends the same key as the first.
+  - A real new order gets blocked? Ask for a new key for each order.
+watch:
+  - { title: A new key on every try, text: Then each try counts as a new payment. Keep the same key for the same order. }
+  - { title: Saving the key too late, text: "If two requests arrive together, both can still charge." }
+related:
+  - { name: Race condition }
+  - { name: Retry }
+sources:
+  - https://docs.stripe.com/api/idempotent_requests
+  - https://docs.stripe.com/error-low-level

@@ -1,0 +1,27 @@
+name: Focus ring
+kind: noun
+aliases: [focus indicator, focus outline]
+definition: The outline that shows which button or field your keys will act on.
+says:
+  - I press Tab and lose my place on the page.
+  - I can’t tell which button the Enter key will press.
+  - People without a mouse get lost in my form.
+search: [blue line around a button, move through a page with the Tab key, see where I am without a mouse, keyboard focus]
+prompt: >-
+  When someone moves with the Tab key, draw a clear **focus ring** around
+  the button, link or field they are on. Make it at least 2 px thick, in a
+  color that stands out. A mouse click on a button shows no ring, but
+  reaching the same button with Tab does.
+demo: focus-ring
+adjust:
+  - Hard to see the outline? Ask for a thicker outline, in a color that stands out more from the page.
+  - The outline also shows after a mouse click? Ask for the outline only when people move with the Tab key.
+watch:
+  - { title: Removing the outline, text: "Some people remove it because it looks ugly. Then people who use the keyboard cannot see which button they are on. Change its color or its shape, but keep it." }
+  - { title: Using the outline to show a choice, text: "The outline only says which button your keys will act on, not which option is chosen. Mark the chosen option in another way, such as a filled color." }
+related:
+  - { name: Segmented control }
+  - { name: Tooltip }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible
+  - https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html

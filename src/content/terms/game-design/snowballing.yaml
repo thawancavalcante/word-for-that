@@ -1,0 +1,26 @@
+name: Snowballing
+kind: noun
+aliases: [snowball effect, slippery slope]
+definition: A small lead makes it easier to get an even bigger one.
+says:
+  - Whoever wins the first fight wins it all.
+  - After five minutes I already know who will win.
+  - The rich player only gets richer.
+search: [the winner gets stronger and stronger, the gap gets bigger and bigger, match decided too early, positive feedback loop, small advantage becomes impossible to beat]
+prompt: >-
+  Limit the **snowballing** in my game: what the leader wins in one round lets
+  them earn at most **{value}** more in the next one. A player who is behind must
+  still be able to win. Show me how the gap between players grows in a match.
+control: { label: Extra coins per round, min: 0, max: 50, step: 10, default: 20, unit: "%" }
+demo: snowballing
+adjust:
+  - Matches are decided too early? Ask for a smaller bonus for the leader, like 10%.
+  - Winning a round hardly matters? Ask for a bigger bonus for the leader, like 30%.
+watch:
+  - { title: A match that is over long before it ends, text: "If nobody can reach the leader anymore, the last minutes are boring and people leave. Let the match end sooner, or make a big lead harder to keep." }
+  - { title: Calling every big lead by this name, text: "A better player can be far ahead without any help from the game. It is snowballing when the lead itself makes the next win easier." }
+related:
+  - { name: Rubber banding }
+  - { name: Dominant strategy }
+sources:
+  - https://sirlin.net/articles/slippery-slope-and-perpetual-comeback

@@ -1,0 +1,27 @@
+name: Reverb
+kind: noun
+aliases: [reverberation]
+definition: The sound that stays in a room for a moment after its source stops.
+says:
+  - The cave doesn’t sound big.
+  - The voice sounds like it was recorded in a closet.
+  - The steps sound like they are in no place at all.
+search: [make it sound like a church, sound of a big empty room]
+prompt: >-
+  Add **reverb** to the footsteps in the cave: let the sound of each step fade
+  away over **{value}**, and keep the step itself clear. Use almost none
+  outdoors.
+control: { label: Reverb, min: 0.5, max: 4, step: 0.5, default: 2, unit: s }
+demo: reverb
+adjust:
+  - Hard to understand the words? Ask for less reverb, like 0.5 s.
+  - The cave still sounds small? Ask for more, like 3.5 s.
+watch:
+  - { title: Words that melt together, text: "In a long reverb, each word covers the next one. Use less on voices." }
+  - { title: The same room everywhere, text: "Change it when the player goes from the cave to the field." }
+related:
+  - { name: Echo }
+  - { name: Ducking }
+sources:
+  - https://en.wikipedia.org/wiki/Reverberation
+  - https://www.gikacoustics.com/blogs/knowledge-base/what-is-rt60

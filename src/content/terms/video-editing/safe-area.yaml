@@ -1,0 +1,26 @@
+name: Safe area
+kind: noun
+aliases: [safe zone]
+definition: The part of the frame that no button or edge covers.
+says:
+  - The like button sits on top of my text.
+  - My title disappears behind the profile picture when I post the video.
+  - The words at the bottom are hidden by the app.
+search: [text hidden behind buttons, where to put text in a phone video, title safe, action safe, TikTok icons over my text, captions covered by the app]
+prompt: >-
+  Keep faces and text inside the **safe area** of this phone video: out of the
+  top 14%, the bottom 35% and 6% at each side. The background still fills the
+  whole frame. Check it with the buttons of the app drawn over the video.
+demo: safe-area
+adjust:
+  - A button still covers a word? Ask to move the text further away from that button.
+  - The video is for TV? Ask to keep the text at least 5% away from every edge.
+watch:
+  - { title: Text at the very bottom, text: "The bottom needs the most free space, because apps put their own text and buttons there." }
+  - { title: The same numbers for every app, text: "Each app puts its buttons in different places. Look up the numbers of the app where you will post." }
+related:
+  - { name: Aspect ratio }
+  - { name: Lower third }
+sources:
+  - https://www.facebook.com/business/ads-guide/update/image/instagram-reels
+  - https://tech.ebu.ch/docs/r/r095.pdf

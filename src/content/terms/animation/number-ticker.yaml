@@ -1,0 +1,30 @@
+name: Number ticker
+kind: noun
+aliases: [count up, animated number]
+definition: A number that rolls up to its value.
+says:
+  - The total just sits there. I want it to climb.
+  - Our 10,000 customers should race up from zero.
+  - I want to see my score run up, not just swap.
+search: [animated counter, digits that spin, odometer, numbers count up when the page opens]
+prompt: >-
+  Show this number with a **number ticker**: when people first see it, it rolls
+  up from 0 in **{value}**, fast at first and slower at the end, and stops
+  exactly at the real value. Keep all digits equally wide, so that nothing
+  around the number moves.
+control: { label: Number ticker, min: 500, max: 5000, step: 500, default: 2000, unit: ms }
+demo: number-ticker
+adjust:
+  - Takes too long? Ask for a shorter roll, like 1,000 ms.
+  - Over before people see it? Ask for a longer roll, like 3,000 ms.
+watch:
+  - { title: A number that shakes, text: "In many fonts a 1 is narrower than an 8, so the number gets wider and narrower while it rolls. Ask for digits that are all equally wide." }
+  - { title: A long wait for the real value, text: "Until the roll stops, people read a wrong number. Keep it short, and show the real value at once to people who ask for less motion." }
+related:
+  - { name: Marquee }
+  - { name: Ease out }
+sources:
+  - https://number-flow.barvian.me/
+  - https://github.com/inorganik/countUp.js
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric
+  - https://motion.dev/docs/react-animate-number

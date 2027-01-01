@@ -1,0 +1,39 @@
+name: Refactor
+kind: noun
+aliases: [refactoring]
+definition: Cleaning the code without changing what it does.
+says:
+  - The code works, but nobody understands it.
+  - The same lines are copied in five places.
+  - I am afraid to touch this file.
+search: [clean up messy code, make code easier to read, the same code is repeated]
+prompt: >-
+  **Refactor** this code so that it is easier to read, but does exactly the same
+  as before. Go in small steps, and run the tests after each one. Do not add
+  features or fix bugs on the way: list them for me instead.
+code:
+  without: |-
+    // the tax rule is written twice
+    mug = 10 + 10 * 0.2
+    hat = 20 + 20 * 0.2
+    show(mug, hat)
+    // result: $12 and $24
+  with: |-
+    // the tax rule is in one place
+    tax(price) = price * 0.2
+    mug = 10 + tax(10)
+    hat = 20 + tax(20)
+    show(mug, hat)
+    // same result: $12 and $24
+adjust:
+  - Something works differently now? Ask to go back to the last step that worked, and to take smaller steps.
+  - Too many changes to check? Ask for one small change at a time.
+watch:
+  - { title: Adding something new on the way, text: "If the program does something new, this is no longer a refactor. Ask for new things in a separate change." }
+  - { title: Cleaning without tests, text: "Without tests, nobody notices when a small step breaks something. Ask for tests of what the code does now, before the first step." }
+related:
+  - { name: Edge case }
+  - { name: Rollback }
+sources:
+  - https://refactoring.com/
+  - https://martinfowler.com/bliki/DefinitionOfRefactoring.html

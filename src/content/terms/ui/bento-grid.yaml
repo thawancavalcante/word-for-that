@@ -1,0 +1,27 @@
+name: Bento grid
+kind: noun
+definition: Boxes of different sizes that fit together in one block.
+says:
+  - All the boxes on my page look equally important.
+  - I want big and small cards that fit with no holes.
+  - Show what my app does in one nice block, not in a list.
+search: [layout like a Japanese lunch box, cards of different sizes, feature boxes like on the Apple site, boxes that fit like a puzzle]
+prompt: >-
+  Arrange these parts in a **bento grid**: boxes of different sizes that
+  fill one block, with the same small space between them. Give the biggest
+  box to the most important part, and put one idea in each box. On a phone,
+  put the boxes in one column.
+demo: bento-grid
+adjust:
+  - Nothing stands out? Ask for one box that is much bigger than the others.
+  - The block looks too full? Ask for fewer boxes, with one picture, number or short line in each.
+watch:
+  - { title: Too much in one block, text: "With many boxes, each full of text, people do not know where to look. Nine boxes or fewer are enough." }
+  - { title: An order that only works for the eye, text: "Some people hear the page read aloud or move through it with the keyboard. Ask for the same order for them, with the most important box first." }
+origin: The name comes from bento, a Japanese lunch box with a separate place for each food.
+related:
+  - { name: Breakpoint }
+  - { name: Glassmorphism }
+sources:
+  - https://www.freecodecamp.org/news/bento-grids-in-web-design/
+  - https://www.nngroup.com/articles/visual-hierarchy-ux-definition/

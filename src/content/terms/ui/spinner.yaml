@@ -1,0 +1,25 @@
+name: Spinner
+kind: noun
+aliases: [loader]
+definition: A turning circle that says wait, but not what is coming.
+says:
+  - I clicked and I can’t tell if it is working or frozen.
+  - People click the same button again because the photo takes a few seconds.
+  - Show that the app is busy, even if nobody knows for how long.
+search: [a circle that goes round and round, the round thing that turns while I wait, a small sign that says it is busy]
+prompt: >-
+  Show a **spinner**, a small turning circle, in the place where the content
+  will appear. Show it only when loading takes longer than 1 s. Take it away
+  when the content arrives, and also when loading fails.
+demo: spinner
+adjust:
+  - Still looks stuck? Ask for a few words beside the circle that say what is loading.
+  - People wait longer than 10 s? Ask for a progress bar in its place.
+watch:
+  - { title: A spinner for every wait, text: "Choose a spinner for one small part of the page that takes about 2 to 10 s. If a whole page loads and you know its shape, a skeleton screen says more." }
+  - { title: A spinner that never ends, text: "If loading fails, the circle must go, and a message must say what went wrong." }
+related:
+  - { name: Skeleton screen }
+  - { name: Progress bar }
+sources:
+  - https://www.nngroup.com/articles/progress-indicators/

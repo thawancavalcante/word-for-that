@@ -1,0 +1,28 @@
+name: Lower third
+kind: noun
+aliases: [chyron, name strap]
+definition: Text near the bottom that says who is speaking.
+says:
+  - Who is this person, and why should I listen to her?
+  - Put his name and his job on the screen while he talks.
+  - The name covers her face in the interview.
+search: [name of the person in an interview, name bar, caption with a name, title under a speaker]
+prompt: >-
+  When a person speaks for the first time, show a **lower third**: a small bar
+  near the bottom with the name and the job. Leave it long enough to read, then
+  take it away. Never cover the face.
+demo: lower-third
+adjust:
+  - The name is gone before you can read it? Ask for the bar to stay longer.
+  - The bar pulls the eye away from the person? Ask for a smaller bar with only one color.
+watch:
+  - { title: Too much text, text: "A name and a job are enough. People cannot read a long text and listen at the same time." }
+  - { title: Too many colors, text: "Use one simple style for every person in the video." }
+origin: It is called a lower third because it usually sits in the lowest of three equal parts of the screen.
+related:
+  - { name: Safe area }
+  - { name: B-roll }
+sources:
+  - https://www.studiobinder.com/blog/what-is-a-lower-third/
+  - https://en.wikipedia.org/wiki/Lower_third
+  - https://www.adobe.com/creativecloud/video/discover/lower-third-graphics.html

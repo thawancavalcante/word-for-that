@@ -1,0 +1,25 @@
+name: Chip
+kind: noun
+definition: A small pill you tap to filter or choose.
+says:
+  - There are too many things here, and I only want one kind.
+  - I open a menu each time I want fewer results.
+  - Let me turn a filter on and off with one tap.
+search: [filter chip, small round buttons above a list, quick filters, little tags I can turn on and off]
+prompt: >-
+  Above the list, add a row of **chips**: small buttons with round ends and
+  one or two words on each. One tap turns a filter on, and the list shows only
+  what matches. A second tap turns it off. Mark each one that is on with a
+  color and a check mark.
+demo: chip
+adjust:
+  - Want to see two kinds together? Ask for more than one filter on at the same time.
+  - Hard to tap on a phone? Ask for a bigger area to tap around each one.
+watch:
+  - { title: A chip that only gives information, text: "Choose a chip when people can tap it to change something. Choose a badge when it only shows a number or a state." }
+  - { title: Chips for the main action, text: "Chips come and go with the content. Something like Save or Pay needs a normal button that is always in the same place." }
+related:
+  - { name: Badge }
+  - { name: Segmented control }
+sources:
+  - https://raw.githubusercontent.com/material-components/material-components-android/master/docs/components/Chip.md

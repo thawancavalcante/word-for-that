@@ -1,0 +1,27 @@
+name: Clipping
+kind: noun
+aliases: [digital clipping]
+definition: "The sound is too loud, so its tops are cut off."
+says:
+  - My voice crackles when I shout.
+  - The loudest moments sound broken.
+  - I turned it up and now it is scratchy.
+search: [distorted sound, recording sounds rough when it is loud, crackling voice, waveform with flat tops, peaks are cut off]
+prompt: >-
+  Fix the **clipping** in this sound: it is about **{value}** over the limit, so
+  its tops are cut off. Go back to the original, turn it down by at least that
+  much, and export it again. Turning down the damaged copy does not repair it.
+control: { label: Clipping, min: 1, max: 8, step: 1, default: 6, unit: dB }
+demo: clipping
+adjust:
+  - Only the loudest part is rough? Ask to turn the original down a little, like 3 dB.
+  - Nearly all of it is rough? Ask to turn the original down more, like 8 dB.
+watch:
+  - { title: Turning it down too late, text: "The tops that were cut off do not come back. The sound gets quieter, but it stays rough." }
+  - { title: Counting on a repair, text: "Repair tools only guess the missing tops. If you can, record again with a lower level." }
+related:
+  - { name: Compression }
+  - { name: Normalization }
+sources:
+  - https://www.izotope.com/en/learn/how-to-fix-audio-clipping
+  - https://en.wikipedia.org/wiki/Audio_clipping

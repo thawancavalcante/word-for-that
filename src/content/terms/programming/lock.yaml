@@ -1,0 +1,28 @@
+name: Lock
+kind: noun
+aliases: [mutex]
+definition: While one task uses something, the others wait.
+says:
+  - Somebody else saved, and my changes were gone.
+  - Two programs write in the same file and ruin it.
+  - Only one person at a time should edit this.
+search: [one at a time, two people edit the same thing, make the others wait]
+prompt: >-
+  Use a **lock** here: while one task changes this file or row, the others wait,
+  and then read the new version before they change it. Open the lock when the
+  task ends, also after an error. If a task waits too long, stop it and show a
+  message.
+demo: lock
+adjust:
+  - The others wait too long? Ask to lock only the file or row that changes, not everything.
+  - A task waits and never goes on? Ask for a limit to the wait, like 5 s, and then a message.
+watch:
+  - { title: Two tasks that wait for each other, text: "Task A has the file and wants the photo. Task B has the photo and wants the file. Both wait forever. Ask that every task takes the file first, and then the photo." }
+  - { title: Keeping it locked while a person thinks, text: "If someone opens a form and goes to lunch, all the others wait. Ask to lock only during the save, and to check first that nobody else changed it." }
+related:
+  - { name: Race condition }
+  - { name: Queue }
+  - { name: Transaction }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API
+  - https://www.postgresql.org/docs/current/explicit-locking.html

@@ -1,0 +1,27 @@
+name: Stinger
+kind: noun
+aliases: [sting, sounder]
+definition: One short sound that marks a moment.
+says:
+  - I want a ta-da when someone finds a secret.
+  - Finding the treasure does not feel special.
+  - When you win, the same music just goes on.
+search: [ta-da sound, short victory sound, sound for finding a secret, music for one big moment, dramatic hit sound, dun dun dun]
+prompt: >-
+  Add a **stinger** to the big moments, like finding a treasure: one short burst
+  of notes, about 1 second long, that starts exactly when it happens. The music
+  goes on under it, so the notes of both must fit together. Small events do not
+  get one.
+demo: stinger
+adjust:
+  - The moment still feels small? Ask for a louder stinger.
+  - It sounds wrong together with the music? Ask for a stinger in the same musical key as the music.
+watch:
+  - { title: Notes that clash, text: "The stinger plays over the music. If the notes of the two do not fit together, it sounds like a mistake." }
+  - { title: A feeling that is not clear, text: "People must hear at once if something good or something bad happened. Make a win sound happy and a loss sound sad." }
+related:
+  - { name: Riser }
+  - { name: Adaptive music }
+sources:
+  - https://en.wikipedia.org/wiki/Sting_(musical_phrase)
+  - https://edu.maximegoulet.com/?p=1042

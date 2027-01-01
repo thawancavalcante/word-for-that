@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- The picture that a chat shows for a page. tools/share-images.mjs opens this file and calls show() once for each page. -->
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: Franklin; src: url('../src/fonts/franklin.woff2'); font-weight: 100 900; }
+  @font-face { font-family: SourceS; src: url('../src/fonts/serif.woff2'); font-weight: 100 900; }
+  @font-face { font-family: SourceSI; src: url('../src/fonts/serif-i.woff2'); font-weight: 100 900; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; padding: 30px 44px 42px; border: 2px solid; color: #141414; background: #fff; display: grid; grid-template: auto 1fr auto / 1fr auto; gap: 0 44px; }
+  h1 { grid-column: 1/-1; font: 800 118px/1 Franklin; letter-spacing: -.025em; white-space: nowrap; justify-self: start; margin-bottom: 22px; }
+  .text { font: 46px/1.28 SourceS; text-wrap: pretty; }
+  .site { grid-row: 3; font: 800 30px/1 Franklin; align-self: end; }
+  .picture { grid-area: 2/2 / span 2; align-self: end; border: 2px solid; }
+  .picture :is(img, svg) { display: block; }
+  /* Three terms have code in place of a figure. The two blocks lie side by side when that lets the letters be larger. */
+  .code { grid-template-rows: auto auto 1fr auto; }
+  .code .text { grid-column: 1/-1; font-size: 40px; margin-bottom: 22px; }
+  .code .picture { grid-area: 3/1 / auto / span 2; border: 0; align-self: start; display: flex; flex-wrap: wrap; gap: .7em 1.6em; font: 500 38px/1.4 ui-monospace, Consolas, monospace; white-space: pre; }
+  .code .site { grid-row: 4; margin-top: 26px; }
+  .code b { display: block; font: 700 1em/1.4 Franklin; }
+  /* A word with text only shows what a person says. */
+  .words .text { grid-column: 1/-1; margin-bottom: 26px; }
+  .words .picture { grid-area: 3/1 / auto / span 2; border: 0; align-self: start; font: 38px/1.38 SourceSI; list-style: none; }
+  .words .picture b { display: block; font: 700 32px/1.5 Franklin; }
+  .words { grid-template-rows: auto auto 1fr auto; }
+  .words .site { grid-row: 4; margin-top: 26px; }
+  /* The drawings of the topics, with the letters that home.css gives them. */
+  .text i { display: block; font-family: SourceSI; margin-bottom: 16px; }
+  .text b { display: block; font: 600 40px/1.4 Franklin; }
+  svg text { font: 600 21px Franklin; fill: #141414; }
+  svg .mono text { font: 600 27px ui-monospace, Consolas, monospace; }
+  .topic .picture { width: 640px; padding: 20px; }
+  .home { grid-template-rows: auto auto 1fr; }
+  .home h1 { grid-area: 1/1; }
+  .home .text { grid-area: 2/1 / auto / span 2; font-size: 36px; text-wrap: balance; }
+  .home .picture { grid-area: 3/1 / auto / span 2; }
+  .home .picture { border-width: 1px 0 0 1px; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .home svg { border: solid; border-width: 0 1px 1px 0; padding: 8px; width: 100%; height: 142px; }
+  .home .site { grid-area: 1/2; margin-bottom: 42px; }
+</style>
+<h1></h1>
+<div class="text"></div>
+<div class="picture"></div>
+<p class="site">wordforthat.dev</p>
+<script>
+  const parts = ['h1', '.text', '.picture', '.site'].map((part) => document.querySelector(part));
+  const [name, text, picture] = parts;
+
+  /** Makes the letters smaller, down to `least` px, until `fits` is true. */
+  function shrink(element, least, fits) {
+    for (let size = parseFloat(getComputedStyle(element).fontSize); !fits() && size > least; size--) element.style.fontSize = `${size - 1}px`;
+  }
+
+  /** Fills the card. Stops with an error when a text is cut or lies over something, even with its smallest letters. */
+  async function show(card) {
+    document.body.className = card.kind;
+    for (const part of parts) part.style.fontSize = '';
+    name.textContent = card.name;
+    text.innerHTML = card.text;
+    picture.innerHTML = card.picture;
+    await Promise.all([...[...document.fonts].map((font) => font.load()), ...[...document.images].map((image) => image.decode())]);
+    // Where the letters and the pictures really are, also when they go out of their boxes. The space over the letters counts too, so the name starts high.
+    const places = () => parts.map((part) => {
+      const range = new Range();
+      range.selectNodeContents(part);
+      return range.getBoundingClientRect();
+    });
+    const inside = () => places().every((at) => at.width && at.left >= 40 && at.top >= 10 && at.right <= 1160 && at.bottom <= 590);
+    const apart = () => places().every((a, i, all) => all.slice(i + 1).every((b) => a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top));
+    shrink(name, 70, () => name.getBoundingClientRect().right <= 1154);
+    if (card.kind === 'code' || card.kind === 'words') shrink(picture, 24, () => inside() && apart());
+    else shrink(text, 38, () => inside() && apart());
+    if (!inside() || !apart()) throw new Error(`a part does not fit or lies over another one (left, top, right, bottom): ${places().map((at) => [at.left, at.top, at.right, at.bottom].map(Math.round).join(' ')).join(' / ')}`);
+  }
+</script>

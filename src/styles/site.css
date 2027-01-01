@@ -1,0 +1,64 @@
+@font-face { font-family: Franklin; src: url('../fonts/franklin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: SourceS; src: url('../fonts/serif.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: SourceSI; src: url('../fonts/serif-i.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --ink: #141414;
+  --accent: #ffc629; /* the only accent: outlines, translucent areas, small solid shapes, never text */
+  --soft: #50525e; /* secondary text */
+  --off: #8b8b8b;
+  --track: #d5d5d5;
+  --sans: Franklin, sans-serif;
+  --serif: SourceS, Georgia, serif;
+  --serif-i: SourceSI, Georgia, serif;
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+}
+
+/* In a layer, so page styles win no matter which file loads first. */
+@layer reset {
+  * { box-sizing: border-box; min-width: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font: 18px/1.55 var(--serif); color: var(--ink); background: #fff; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+  h1, h2, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+  ul { list-style: none; }
+  p, li, dd { text-wrap: pretty; } /* no single word on the last line */
+  a { color: inherit; text-underline-offset: 3px; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; min-height: 44px; border: 0; transition: transform 140ms var(--ease-out); }
+  button:active { transform: scale(.97); }
+}
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* A link that covers its whole cell. The cell needs position: relative. */
+.cover { text-decoration-thickness: 1px; }
+.cover::after { content: ""; position: absolute; z-index: 1; inset: 0; }
+.cover:focus-visible { outline: none; }
+.cover:focus-visible::after { outline: 3px solid; outline-offset: -3px; }
+html:not(.js) .needs-js { display: none; }
+[hidden] { display: none !important; }
+
+.top { display: grid; grid-template-columns: 200px minmax(0, 520px) auto; gap: 32px; align-items: center; justify-content: space-between; padding: 14px 32px; border-bottom: 1px solid; font-family: var(--sans); }
+.top.entry-top { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); }
+.mark { font-weight: 800; text-decoration: none; }
+.top nav { font-size: 16px; }
+.top nav a { display: block; padding: 10px 0; margin: -10px 0; text-decoration: none; }
+.search { position: relative; }
+.search input { width: 100%; height: 46px; padding: 0 16px; font-size: 16px; border: 1px solid var(--ink); border-radius: 0; background: #fff; }
+.results { position: absolute; z-index: 9; inset: calc(100% + 6px) 0 auto; background: #fff; box-shadow: 0 10px 30px rgb(0 0 0/.22); padding: 6px; }
+.results > * { display: block; padding: 10px 12px; text-decoration: none; font-size: 15px; line-height: 1.35; }
+.results b { display: block; font-size: 16px; }
+.results span { color: var(--soft); }
+.end { border-top: 1px solid; padding: 24px 32px; font: 16px/1.5 var(--sans); }
+
+@media (hover: hover) and (pointer: fine) {
+  .top nav a:hover, .index a:hover { text-decoration: underline; }
+  .cover:hover { text-decoration: underline 3px var(--accent); }
+  .results a:hover { background: #f0f1f4; }
+}
+@media (max-width: 900px) {
+  .top { grid-template-columns: 1fr auto; gap: 12px; padding: 12px 20px; }
+  .top.entry-top { grid-template-columns: 1fr; }
+  .search { grid-column: 1/-1; grid-row: 2; }
+  .end { padding: 22px 20px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

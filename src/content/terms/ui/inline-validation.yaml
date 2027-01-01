@@ -1,0 +1,26 @@
+name: Inline validation
+kind: noun
+aliases: [live validation]
+definition: The form shows what is wrong beside the field.
+says:
+  - I only learn of a mistake after I click Send.
+  - It says there is a mistake, but not in which field.
+  - Tell me the email is wrong before I finish.
+search: [an error message under the field, check each field when I leave it, red text next to a field, password is too short, warn me while I type in a form]
+prompt: >-
+  Add **inline validation** to the form: when a person leaves a field, show
+  right under it what is wrong and how to fix it. Show no error before they
+  leave the field, and remove the message as soon as the text is right.
+demo: inline-validation
+adjust:
+  - Errors appear too early? Ask for the check to wait until the person leaves the field.
+  - The message does not help? Ask for words that say how to fix it, like “Add the @”.
+watch:
+  - { title: An error at the first letter, text: "Nobody has a full email after one letter. Wait until the person leaves the field." }
+  - { title: One message far from the field, text: "A single message at the top of the form makes people search for the mistake. Put each message under its field." }
+related:
+  - { name: Tooltip }
+  - { name: Toast }
+sources:
+  - https://www.nngroup.com/articles/errors-forms-design-guidelines/
+  - https://baymard.com/blog/inline-form-validation

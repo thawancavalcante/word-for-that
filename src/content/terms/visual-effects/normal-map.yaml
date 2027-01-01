@@ -1,0 +1,29 @@
+name: Normal map
+kind: noun
+definition: A picture that makes a flat surface look bumpy under light.
+says:
+  - My brick wall looks like a printed photo, even with a lamp beside it.
+  - I can’t build each bump of the wall in 3D.
+  - The leather of my 3D chair looks like paper.
+search: [bump map, fake bumps on a 3D surface, blue and purple picture for a 3D model, make a flat wall look rough]
+prompt: >-
+  Give this flat surface a **normal map**, so that light shows bumps on it. Add
+  no real bumps. Test it with a light at **{value}** of its width, from the
+  left. When the light moves, the side of each bump that faces it must be the
+  bright one.
+control: { label: Light position, min: 0, max: 100, step: 10, default: 30, unit: "%" }
+demo: normal-map
+adjust:
+  - The bumps are hard to see? Ask for a light closer to one side, like 10%.
+  - The bumps look too deep? Ask for a weaker normal map.
+watch:
+  - { title: Bumps that look like holes, text: "Some tools read up and down in the normal map the other way around, and then the wrong side of each bump is bright. Ask the tool to flip the green part of its colors, the “green channel”." }
+  - { title: A wall that is flat from the side, text: "The bumps are only light and shadow, so the outline of the wall stays straight. For big bumps, ask for real shapes." }
+related:
+  - { name: Ambient occlusion }
+  - { name: Parallax }
+sources:
+  - https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shader-built-in-configure-properties/standard-shader-texture-maps/material-parameter-normal-map/map
+  - https://learnopengl.com/Advanced-Lighting/Normal-Mapping
+  - https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html
+  - https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Normal-Strength-Node.html

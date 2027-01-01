@@ -1,0 +1,28 @@
+name: Screen shake
+kind: noun
+aliases: [camera shake]
+definition: A quick camera jolt that makes an impact feel stronger.
+says:
+  - Explosions feel weak.
+  - The landing has no weight.
+  - Big hits look the same as small ones.
+search: [make the camera shake, no impact when it lands, view rattles in an explosion]
+prompt: >-
+  Add **screen shake** when the bomb explodes: move the camera in
+  random directions, **{value}** at most, and let the shake die out in 0.3 s. Do
+  not shake the menus or the score. Add a setting to turn the shake off.
+control: { label: Screen shake, min: 0, max: 24, step: 1, default: 8, unit: px }
+demo: screen-shake
+adjust:
+  - Makes you dizzy? Ask for less screen shake, like 4 px.
+  - Barely notice it? Ask for more, like 14 px.
+watch:
+  - { title: Shaking everything, text: "If small events shake too, the big one stops feeling big." }
+  - { title: Motion sickness, text: "Some players feel ill, so let them turn it down or off." }
+related:
+  - { name: Hit stop }
+  - { name: Knockback }
+sources:
+  - https://gdcvault.com/play/1023146/Math-for-Game-Programmers-Juicing
+  - https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117
+  - https://freegamesprites.com/es/news/game-feel-2d-combat-juice-tricks

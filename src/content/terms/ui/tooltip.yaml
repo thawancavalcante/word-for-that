@@ -1,0 +1,28 @@
+name: Tooltip
+kind: noun
+definition: A tiny label that explains something when you point at it.
+says:
+  - I don’t know what these icons mean.
+  - I have to click a button to find out what it does.
+  - Tell me what it does before I click.
+search: [text that appears when the mouse is over an icon, a small name under the mouse, explain an icon]
+prompt: >-
+  Give each icon button a **tooltip**: a tiny label with one to three words
+  that appears beside it after the pointer rests there for **{value}**, or
+  when the keyboard reaches it. It leaves with the pointer or with Escape.
+  Put no buttons or links inside.
+control: { label: Tooltip, min: 100, max: 1500, step: 100, default: 500, unit: ms }
+demo: tooltip
+adjust:
+  - Labels flash while the mouse only passes by? Ask for a longer wait, like 800 ms.
+  - Too slow to appear? Ask for a shorter wait, like 300 ms.
+watch:
+  - { title: Hiding what people need, text: "Rules for a password, for example, must be on the page all the time, not only when someone points." }
+  - { title: Saying the same thing twice, text: "If the button already says Save, a label that says Save adds nothing. Use it where there is only an icon." }
+related:
+  - { name: Popover }
+  - { name: Toast }
+sources:
+  - https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/
+  - https://www.nngroup.com/articles/tooltip-guidelines/
+  - https://design.gitlab.com/components/tooltip

@@ -1,0 +1,27 @@
+name: Anticipation
+kind: noun
+definition: A small move the other way before the main one.
+says:
+  - The jump comes out of nowhere.
+  - The punch has no power behind it.
+  - You can’t tell he is about to move.
+search: [wind-up before the punch, he should crouch before he jumps, get ready before the attack]
+prompt: >-
+  Add **anticipation** to the jump: before the character leaves the ground, it
+  crouches for **{value}**. Then it shoots up fast.
+control: { label: Anticipation, min: 50, max: 600, step: 50, default: 250, unit: ms }
+demo: anticipation
+adjust:
+  - Feels slow to jump? Ask for a shorter crouch, like 100 ms.
+  - Still comes out of nowhere? Ask for a longer crouch, like 400 ms.
+watch:
+  - { title: Slow controls, text: "In a game, the player waits during the crouch. Keep it very short for the player. An enemy can take longer." }
+  - { title: A long wait for a small move, text: "A long preparation promises something big. Save it for the big moves." }
+related:
+  - { name: Squash and stretch }
+  - { name: Follow-through }
+  - { name: Telegraphing }
+sources:
+  - https://en.wikipedia.org/wiki/Anticipation_(animation)
+  - https://www.gamedeveloper.com/design/adding-weight-to-your-game-design-part-2-anticipation
+  - https://www.gamedeveloper.com/production/the-12-principles-of-animation-in-video-games

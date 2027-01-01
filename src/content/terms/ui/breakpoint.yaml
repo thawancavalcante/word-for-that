@@ -1,0 +1,27 @@
+name: Breakpoint
+kind: noun
+definition: The width where the layout changes shape.
+says:
+  - The columns are too thin on a phone.
+  - My page looks broken on a small screen.
+  - Put columns under each other on a phone.
+search: [change the layout on a small screen, three columns that become one, media query, responsive layout, columns stack on a phone, screen size where the design switches]
+prompt: >-
+  Add a **breakpoint** at **{value}** of window width. From that width up,
+  put the parts of the page side by side. Below it, put them one under the
+  other. Nobody should need to scroll sideways.
+control: { label: Breakpoint, min: 400, max: 1000, step: 50, default: 750, unit: px }
+demo: breakpoint
+adjust:
+  - Columns already too thin before they change? Ask for a higher breakpoint, like 850 px.
+  - One wide column where three would fit? Ask for a lower breakpoint, like 650 px.
+watch:
+  - { title: One breakpoint for each phone model, text: "There are too many screen sizes to follow. Make the window narrower and see where your own page starts to look bad. That is the width to use." }
+  - { title: Mixing up two meanings, text: "Programmers also use this word for a line of code where the program stops so that they can look inside. Say that you mean the layout." }
+related:
+  - { name: Bento grid }
+  - { name: Drawer }
+sources:
+  - https://web.dev/learn/design/media-queries
+  - https://www.nngroup.com/articles/breakpoints-in-responsive-design/
+  - https://tailwindcss.com/docs/responsive-design

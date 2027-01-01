@@ -1,0 +1,25 @@
+name: Squash and stretch
+kind: noun
+definition: A shape flattens when it lands and gets longer when it moves fast.
+says:
+  - The bounce looks stiff.
+  - It feels like a solid block.
+  - Make it more cartoony.
+prompt: >-
+  Add **squash and stretch** to the bounce: on landing, squash the ball by
+  **{value}** and widen it so the volume stays the same. Stretch it along the
+  path while it moves fast.
+control: { label: Squash and stretch, min: 5, max: 50, step: 5, default: 30, unit: "%" }
+demo: squash-and-stretch
+adjust:
+  - Looks like jelly? Ask for less squash, like 10%.
+  - Still looks stiff? Ask for more, like 45%.
+watch:
+  - { title: Changing the volume, text: "If it gets flatter without getting wider, it looks like it is shrinking." }
+  - { title: Hard things, text: A stone or a metal box should barely change shape. }
+related:
+  - { name: Anticipation }
+  - { name: Overshoot }
+sources:
+  - https://education.siggraph.org/static/HyperGraph/animation/character_animation/principles/squash_and_stretch.htm
+  - https://en.wikipedia.org/wiki/Squash_and_stretch

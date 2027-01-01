@@ -1,0 +1,20 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      packages: { patterns: ['*'] } # one pull request for all
+    ignore:
+      - dependency-name: typescript # @astrojs/check does not accept version 7 yet
+        update-types: ['version-update:semver-major']
+  - package-ecosystem: npm
+    directory: /.github/deploy # wrangler, which only the deploy uses
+    schedule: { interval: monthly }
+    groups:
+      deploy: { patterns: ['*'] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      actions: { patterns: ['*'] }

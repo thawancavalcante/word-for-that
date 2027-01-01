@@ -1,0 +1,26 @@
+name: Cut on action
+kind: noun
+aliases: [cutting on action, match on action]
+definition: Cutting in the middle of a movement so the cut is hard to notice.
+says:
+  - The camera gets closer and it feels like a bump.
+  - I notice every change from far to near.
+  - Hide the change of angle while he sits down.
+search: [change the camera angle while someone moves, invisible cut between two angles, same movement continues from another camera, seamless cut when a door opens]
+prompt: >-
+  **Cut on action** from the wide shot to the close one: change while the person
+  moves, in the first part of the movement. Start the second shot from exactly
+  the same position, so that no part of the movement is missing or seen twice.
+demo: cut-on-action
+adjust:
+  - The cut still shows? Ask for it during the movement, not before or after it.
+  - The movement seems to stop for a moment? Ask for both shots to match at the cut.
+watch:
+  - { title: The same movement twice, text: "If the second shot repeats the start of the movement, people see the person sit down two times." }
+  - { title: Positions that do not match, text: "An arm that is up in one shot and down in the next pulls the eye to the cut." }
+related:
+  - { name: Match cut }
+  - { name: Jump cut }
+sources:
+  - https://www.studiobinder.com/blog/what-is-a-match-on-action-cut/
+  - https://www.videomaker.com/article/c10/13536-cutting-on-action/

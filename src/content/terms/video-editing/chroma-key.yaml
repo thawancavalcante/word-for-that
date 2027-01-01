@@ -1,0 +1,27 @@
+name: Chroma key
+kind: noun
+aliases: [green screen]
+definition: Taking out one color to put another picture there.
+says:
+  - I filmed in my room, but it should look like I am on a beach.
+  - Put a city behind me instead of this plain wall.
+  - I want to stand in front of a moving map, like in a weather report.
+search: [replace the background of a video, remove the green behind a person, blue screen, color keying, make the background transparent, take one color out behind the presenter]
+prompt: >-
+  Use a **chroma key**: take the color of the wall out of this shot and put my
+  new background there. Leave no line of that color around the person. Make the
+  light on the person match the new background.
+demo: chroma-key
+adjust:
+  - A thin green line stays around the person? Ask to clean that color from the edges.
+  - Parts of the person disappear too? Ask to take out fewer shades of the color.
+watch:
+  - { title: Clothes in the color of the wall, text: "Everything in that color disappears, clothes and objects too. If something in the shot must be green, use a blue wall." }
+  - { title: Shadows on the wall, text: "A shadow makes the green darker, so that part may stay in the picture. Light the whole wall evenly, and stand 3 to 4.5 meters in front of it." }
+origin: Chroma-Key was the name that the company RCA gave to its process. The TV network NBC used it.
+related:
+  - { name: Color grading }
+  - { name: Establishing shot }
+sources:
+  - https://www.adobe.com/creativecloud/video/discover/how-to-use-green-screen.html
+  - https://en.wikipedia.org/wiki/Chroma_key

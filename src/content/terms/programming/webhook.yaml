@@ -1,0 +1,27 @@
+name: Webhook
+kind: noun
+aliases: [web hook, HTTP callback]
+definition: Another service sends your app a message when something happens.
+says:
+  - My app checks every minute if the order was paid.
+  - I only see a new payment after I refresh the page.
+  - The payment company should tell my app when someone pays.
+search: [get told when something happens in another service, stop asking again and again for news]
+prompt: >-
+  Use a **webhook** for this event: give the other service an address in my app,
+  and let it send a message there when the event happens. Check that the message
+  really comes from that service. Reply at once, and do slow work after that.
+demo: webhook
+adjust:
+  - One event is counted twice? Ask to skip the events that already arrived.
+  - The same message keeps coming? Ask to reply first and do the slow work after.
+watch:
+  - { title: Believing every message, text: "Anyone who finds the address can send a fake one. Ask to check the signature, the part that proves who sent it." }
+  - { title: Trusting which came first, text: "Messages can arrive twice, or a later one can come first. Look at what each one says, not at when it came." }
+origin: Jeff Lindsay made up the name in 2007, from “web” and “hook”, a programming word.
+related:
+  - { name: API }
+  - { name: Idempotent }
+sources:
+  - https://docs.stripe.com/webhooks
+  - https://en.wikipedia.org/wiki/Webhook

@@ -1,0 +1,27 @@
+name: Combobox
+kind: noun
+aliases: [autocomplete]
+definition: A field where you type to shorten a list and then pick.
+says:
+  - I scroll past a hundred countries to find mine.
+  - Let me type the first letters, then choose.
+  - The menu is so long that I get lost in it.
+search: [type to filter a long menu, a box that suggests as I type, a menu that I can search]
+prompt: >-
+  Turn this long menu into a **combobox**: a text field that opens a short
+  list while the person types. Each letter leaves only the options that match.
+  Arrow keys move through them, Enter picks one and Escape closes the list.
+  Show at most 8 options.
+demo: combobox
+adjust:
+  - Still too much to read? Ask for fewer options at a time, like 5.
+  - Hard to see what Enter will pick? Ask for a clear highlight on that option.
+watch:
+  - { title: Using it for a few options, text: "Choose a plain dropdown, a menu that you open and pick from, when the list is short. Choose a combobox when the list is long and people know what they want." }
+  - { title: A scroll bar inside the list, text: "People can miss the options below. Show fewer of them, because each new letter makes the list shorter." }
+related:
+  - { name: Chip }
+  - { name: Segmented control }
+sources:
+  - https://www.w3.org/WAI/ARIA/apg/patterns/combobox/
+  - https://baymard.com/blog/autocomplete-design

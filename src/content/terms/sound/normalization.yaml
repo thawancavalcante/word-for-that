@@ -1,0 +1,28 @@
+name: Normalization
+kind: noun
+aliases: [peak normalization]
+definition: Turning clips up or down to the same level.
+says:
+  - One video is loud and the next is too quiet.
+  - I change the volume for every episode.
+  - Each recording has a different volume.
+search: [make all my clips equally loud, same volume in every file, match the volume of recordings, equal loudness for all audio files]
+prompt: >-
+  Use **normalization** on all the clips: turn each whole clip up or down until
+  its loudest part is **{value}** below the maximum. Change everything inside a
+  clip by the same amount, so its quiet parts stay quieter. Do it last, just
+  before the export.
+control: { label: Space at the top, min: 1, max: 12, step: 1, default: 3, unit: dB }
+demo: normalization
+adjust:
+  - All clips are too quiet now? Ask for the loudest parts closer to the maximum, like 1 dB below it.
+  - Too loud when music joins in? Ask for the loudest parts further below the maximum, like 6 dB.
+watch:
+  - { title: Trusting only the loudest part, text: "One short bang can hold a whole clip down. If clips still sound unequal, ask to match how loud they sound on average." }
+  - { title: Expecting it to calm a shout, text: "The whole clip moves together, so a shout stays far above a whisper. For that, ask for compression." }
+related:
+  - { name: Compression }
+  - { name: Clipping }
+sources:
+  - https://manual.audacityteam.org/man/normalize.html
+  - https://support.audacityteam.org/audio-editing/loudness-normalization

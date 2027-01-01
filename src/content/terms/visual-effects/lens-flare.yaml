@@ -1,0 +1,26 @@
+name: Lens flare
+kind: noun
+aliases: [flare]
+definition: Rings and streaks from a strong light that hits the camera.
+says:
+  - Filming the sun puts circles on my picture.
+  - The headlights should dazzle the viewer.
+  - I want a row of shiny circles, like in films.
+search: [circles from the sun in a photo, long thin line of light, camera pointed at the sun, light artifact across the picture, shiny streaks like in space movies]
+prompt: >-
+  Add a **lens flare** when a strong light, like the sun, is in the picture:
+  a few faint rings in a line from the light through the middle, and one thin
+  streak. When the light moves, slide the rings the opposite way. When
+  something covers the light, remove the flare.
+demo: lens-flare
+adjust:
+  - The rings cover something important? Ask for fewer and fainter rings.
+watch:
+  - { title: Rings from every lamp, text: "They soon get tiring. Keep them for one strong light, and for a short moment." }
+  - { title: A pale photo, text: "In a real camera, the same light can also wash out the colors. Shade the front of the camera from the sun." }
+related:
+  - { name: God rays }
+  - { name: Bloom }
+sources:
+  - https://en.wikipedia.org/wiki/Lens_flare
+  - https://john-chapman.github.io/2017/11/05/pseudo-lens-flare.html

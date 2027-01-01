@@ -1,0 +1,26 @@
+name: Pathfinding
+kind: noun
+aliases: [path finding]
+definition: Finding a way around what blocks the path.
+says:
+  - Enemies run into walls and get stuck there.
+  - He cannot get to the other side of the wall on his own.
+  - "I click on a place, and my units do not know how to get there."
+search: [walk around obstacles, shortest route to a target, find the way through a maze]
+prompt: >-
+  Add **pathfinding** to the enemies: each one finds a short route to the player
+  around the walls, and follows it. When the player or a wall moves, find a new
+  route. If there is no way, the enemy waits.
+demo: pathfinding
+adjust:
+  - The route is longer than it has to be? Ask for the shortest route.
+  - The game slows down while it looks for a route? Ask for a grid with bigger squares.
+watch:
+  - { title: A grid that is too fine, text: "With very small squares, there are many more places to check, and the search gets slow." }
+  - { title: A route is not a movement, text: "The route only says where to go. Ask separately for how the enemy walks and turns." }
+related:
+  - { name: Raycast }
+  - { name: State machine }
+sources:
+  - https://www.redblobgames.com/pathfinding/a-star/introduction.html
+  - https://docs.godotengine.org/en/stable/classes/class_astargrid2d.html

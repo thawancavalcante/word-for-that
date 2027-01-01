@@ -1,0 +1,28 @@
+name: Hitbox
+kind: noun
+definition: An invisible shape that hurts what it touches. The shape that can be hurt is the hurtbox.
+says:
+  - My sword touches the enemy, but it misses.
+  - The enemy hurts me from too far away.
+  - I got hit by something that never touched me.
+search: [hurtbox, attack misses when it should connect, damage area of a weapon]
+prompt: >-
+  Give each attack a **hitbox**: an invisible shape, **{value}** of the size of
+  the weapon, on only during the attack. Put a hurtbox around each body. When
+  the two touch, count one hit per attack.
+control: { label: Hitbox, min: 20, max: 200, step: 10, default: 100, unit: "%" }
+demo: hitbox
+adjust:
+  - Clear hits do not count? Ask for a bigger hitbox, like 120%.
+  - Enemies get hurt before the weapon reaches them? Ask for a smaller hitbox, like 90%.
+watch:
+  - { title: Always on, text: "If the hitbox stays on after the attack, the sword keeps hurting enemies even when the player is only walking past them." }
+  - { title: Gaps in the body, text: "If a body has several hurtboxes with space between them, an attack can pass through without a hit." }
+related:
+  - { name: Hit stop }
+  - { name: Knockback }
+  - { name: Invincibility frames }
+sources:
+  - https://gdquest.com/library/hitbox_hurtbox_godot4
+  - https://gamedesignskills.com/game-design/hitbox-vs-hurtbox/
+  - https://pcgamer.com/how-hitboxes-work

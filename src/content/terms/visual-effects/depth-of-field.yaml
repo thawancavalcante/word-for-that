@@ -1,0 +1,28 @@
+name: Depth of field
+kind: noun
+aliases: [DOF]
+definition: The range of distances that looks sharp, while the rest is blurred.
+says:
+  - The background is as clear as the person, so I don’t know where to look.
+  - I want the face sharp and everything behind it soft.
+  - Make it look like a portrait from a good camera.
+search: [blurry background, blur what is far away, focus on one thing, sharp only at one distance]
+prompt: >-
+  Add **depth of field**: keep what is about **{value}** from the camera
+  sharp, and blur the rest, more so the farther it is from there. If the main
+  subject moves, keep it in the sharp range. Never blur menus or text.
+control: { label: Focus distance, min: 10, max: 100, step: 10, default: 20, unit: meters }
+demo: depth-of-field
+adjust:
+  - The wrong thing is sharp? Ask for the distance of the right one, like 60 meters.
+  - The main subject is blurred too? Ask to focus on it, like at 20 meters.
+watch:
+  - { title: Blur where people look, text: "In a game, players look around the whole picture. Keep a strong blur for photos, and for scenes where characters talk." }
+  - { title: Camera numbers go backward, text: "On a camera, a low f-number like f/1.4 blurs more, and a high one like f/16 keeps more of the picture sharp." }
+related:
+  - { name: Fog }
+  - { name: Motion blur }
+  - { name: Rack focus }
+sources:
+  - https://en.wikipedia.org/wiki/Depth_of_field
+  - https://www.studiobinder.com/blog/what-is-depth-of-field/

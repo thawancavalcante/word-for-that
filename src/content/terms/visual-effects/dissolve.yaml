@@ -1,0 +1,28 @@
+name: Dissolve
+kind: verb
+aliases: [burn away]
+definition: A thing vanishes in patches with a glowing edge.
+says:
+  - The enemy should turn to ash when it dies.
+  - I want the letter to burn up from many small holes.
+  - He fades like a ghost, but I want him to crumble.
+search: [burning paper effect, crumble into ash, holes that grow until it is gone]
+prompt: >-
+  When a thing disappears, let it **dissolve**: uneven holes open and grow,
+  each with a thin glowing edge. Let me set how much of it is gone, now
+  **{value}**. At 0% it is whole, and at 100% not even the glow is left.
+control: { label: Dissolve, min: 0, max: 100, step: 10, default: 40, unit: "%" }
+demo: dissolve
+adjust:
+  - The thing still looks almost whole? Ask to dissolve more of it, like 60%.
+  - Nobody can see what it was? Ask to dissolve less of it, like 30%.
+watch:
+  - { title: The other meaning of the word, text: "In video editing, a dissolve is a slow change from one shot to the next. Say that you want a thing to burn away in patches." }
+  - { title: Bright dots left at the end, text: "Some of the glow can stay after the thing is gone. Ask for nothing at all at 100%." }
+related:
+  - { name: Particles }
+  - { name: Hit flash }
+  - { name: Cross dissolve }
+sources:
+  - https://gamedevserj.github.io/posts/dissolve-shader-tutorial
+  - https://godotshaders.com/shader/2d-dissolve-with-burn-edge/

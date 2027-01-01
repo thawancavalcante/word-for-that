@@ -1,0 +1,29 @@
+name: Pity system
+kind: noun
+aliases: [pity timer]
+definition: After enough bad luck, the good reward is certain.
+says:
+  - Some players open a hundred chests and never get the sword.
+  - People with bad luck give up on my game.
+  - I tried so many times and still got nothing.
+search: [sure win after many tries, protect players from bad luck, guaranteed rare item, hard pity and soft pity, unlucky player gets a reward, gacha mercy]
+prompt: >-
+  Add a **pity system** to the rarest reward: count each player’s tries since
+  their last win. If they have not won before try **{value}**, that try is a
+  sure win. After any win, start the count again. Always show players the count.
+control: { label: Sure win on try, min: 4, max: 20, step: 2, default: 10, unit: none }
+demo: pity-system
+adjust:
+  - Players give up before the sure win? Ask for an earlier sure win, like on try 6.
+  - The reward does not feel rare? Ask for a later sure win, like on try 16.
+watch:
+  - { title: Thinking that a win is close, text: "Before the limit, three bad tries do not make the next one better. Only some games also raise the chance little by little." }
+  - { title: Not saying which tries count, text: "Many games count each type of chest on its own. Tell players, or they will wait for the sure win at the wrong chest." }
+related:
+  - { name: Drop rate }
+  - { name: Dynamic difficulty }
+sources:
+  - https://hearthstone.wiki.gg/wiki/Pity_Timer
+  - https://library.keqingmains.com/general-mechanics/gacha
+  - https://en.wikipedia.org/wiki/Loot_box
+  - https://www.hoyolab.com/article/42568425

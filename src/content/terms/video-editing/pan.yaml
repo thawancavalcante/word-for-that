@@ -1,0 +1,27 @@
+name: Pan
+kind: noun
+aliases: [panning shot]
+definition: The camera turns to the side without leaving its place.
+says:
+  - He looks at something on the right, and we never see it.
+  - The view is too wide to fit in one picture.
+  - Go from her face to the door without a cut.
+search: [turn the camera left or right, camera on a tripod turns, whip pan, swish pan, swivel the camera sideways, show a landscape from side to side]
+prompt: >-
+  **Pan** from the person to what they look at. The camera stays in one place
+  and only turns to the side, slowly and at an even speed. Start and end on a
+  picture that holds still for a moment.
+demo: pan
+adjust:
+  - It is hard to see what goes by? Ask for a slower turn.
+  - The turn ends on nothing? Ask for it to stop on one clear thing and stay there.
+watch:
+  - { title: No plan for the start and the end, text: "Choose the first and the last picture before you film. Without them, the turn looks lost." }
+  - { title: A camera that leaves its place, text: "If the camera itself travels, it is a tracking shot, and the result looks different." }
+origin: "From “panorama”, a very wide view."
+related:
+  - { name: Tracking shot }
+  - { name: Establishing shot }
+  - { name: Panning }
+sources:
+  - https://www.studiobinder.com/blog/what-is-a-camera-pan-definition/

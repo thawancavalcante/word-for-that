@@ -1,0 +1,28 @@
+name: Vignette
+kind: noun
+aliases: [vignetting]
+definition: The corners of the picture get darker.
+says:
+  - My eye goes to the edges instead of the middle.
+  - I want dark edges like in an old photo.
+  - The whole picture is equally bright, and nothing stands out.
+search: [darker edges, shadow around the picture, black fading in from the sides, dark border that leads the eyes to the center]
+prompt: >-
+  Add a **vignette** to the picture: darken it little by little toward the
+  edges, by **{value}** in the corners. Keep the middle as it is, with no
+  visible ring. Keep menus and text on top of it, so they stay bright.
+control: { label: Vignette, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: vignette
+adjust:
+  - Things in the corners are hard to see? Ask for less vignette, like 20%.
+  - The eye still wanders to the edges? Ask for more vignette, like 70%.
+watch:
+  - { title: Black corners, text: "If it is too strong, the picture looks like the view through a pipe. Someone should feel it, not notice it." }
+  - { title: A visible ring, text: "If the dark part starts too suddenly, you see an oval. Ask for a softer start." }
+origin: "In books, a vignette was first a decorated border. Later it was a portrait that fades toward its edges."
+related:
+  - { name: Ambient occlusion }
+  - { name: Bloom }
+sources:
+  - https://en.wikipedia.org/wiki/Vignetting
+  - https://docs.unity.com/en-us/engine/6000.0/manual/post-processing-and-full-screen-effects/urp/effect-list/vignette

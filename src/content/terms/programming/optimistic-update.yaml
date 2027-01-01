@@ -1,0 +1,28 @@
+name: Optimistic update
+kind: noun
+aliases: [optimistic UI]
+definition: "The screen changes at once, before the server answers."
+says:
+  - I click like, and the heart fills a moment later.
+  - Every small click has to wait for the server.
+  - It feels slow, but it almost never fails.
+search: [show the change right away, do not wait for the server, instant like button]
+prompt: >-
+  Make this button an **optimistic update**: show the result at the click, even
+  if the server needs **{value}** to answer. If the server says no, put the old
+  state back and say why in a short message.
+control: { label: Server time, min: 100, max: 800, step: 100, default: 400, unit: ms }
+demo: optimistic-update
+adjust:
+  - The change goes back and nobody knows why? Ask for a short message when the server says no.
+  - Nobody sees that it is still saving? Ask for a small sign until the server answers.
+watch:
+  - { title: No way back, text: "The server can still say no. Keep the old state, so that the screen can return to it." }
+  - { title: A late answer that wins, text: "An older answer can arrive after the click and bring the old state back. Ignore answers to requests from before the click." }
+related:
+  - { name: Skeleton screen }
+  - { name: Cache }
+  - { name: Race condition }
+sources:
+  - https://react.dev/reference/react/useOptimistic
+  - https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates

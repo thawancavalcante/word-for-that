@@ -1,0 +1,25 @@
+name: Establishing shot
+kind: noun
+definition: A wide view that shows where the scene happens.
+says:
+  - The scene starts and nobody knows where we are.
+  - Show the outside of the building before we go in.
+  - Wait, what room is this? Where are they?
+search: [show the place first, first picture of a scene, wide picture of a building or a city]
+prompt: >-
+  Start the scene with an **establishing shot**: a wide view of the place from
+  outside, long enough to recognize it. Then cut to the people inside. Show
+  one thing in both shots, like the same window.
+demo: establishing-shot
+adjust:
+  - The place is hard to recognize? Ask for a wider view, with more of what is around it.
+  - The two shots feel like two places? Ask for something that is in both, like the same window.
+watch:
+  - { title: Too close to show the place, text: "If the building fills the picture, nobody sees where it stands. Step back." }
+  - { title: Two shots that do not match, text: "After a small house, a huge office looks like another place." }
+related:
+  - { name: Close-up }
+  - { name: B-roll }
+sources:
+  - https://www.studiobinder.com/blog/what-is-an-establishing-shot/
+  - https://www.adobe.com/creativecloud/video/discover/establishing-shot.html

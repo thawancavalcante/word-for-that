@@ -1,0 +1,29 @@
+name: Toast
+kind: noun
+aliases: [snackbar]
+definition: A short message that appears over the page and leaves by itself.
+says:
+  - I saved and nothing happened.
+  - Did it work?
+  - Don’t stop me just to say it was saved.
+search: [show a small message when it is saved, a message that goes away alone, brief popup in the corner]
+prompt: >-
+  Show a **toast** when the file is saved: a small message in the corner that
+  says “Saved”, stays for **{value}** and leaves by itself. The page keeps
+  working under it, and screen readers read it aloud.
+control: { label: Toast, min: 2, max: 10, step: 1, default: 5, unit: s }
+demo: toast
+adjust:
+  - Gone before you can read it? Ask for more time, like 8 s.
+  - Covers something for too long? Ask for less time, like 3 s.
+watch:
+  - { title: Errors, text: "A message that leaves by itself can be missed. Keep errors on the page until someone reads them." }
+  - { title: Buttons inside it, text: "Some people need more time to reach them. Offer the same action somewhere else too." }
+related:
+  - { name: Modal }
+  - { name: Banner }
+  - { name: Screen reader, text: Software that reads the page aloud for people who cannot see it. }
+sources:
+  - https://primer.style/accessibility/toasts/
+  - https://www.canva.dev/docs/apps/design-guidelines/toasts/
+  - https://adrianroselli.com/2020/01/defining-toast-messages.html

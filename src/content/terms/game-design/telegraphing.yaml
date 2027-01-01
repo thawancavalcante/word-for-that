@@ -1,0 +1,28 @@
+name: Telegraphing
+kind: noun
+aliases: [telegraph, wind-up, attack signal]
+definition: The enemy shows the attack before it lands.
+says:
+  - The boss hits me out of nowhere.
+  - I never see the attack coming.
+  - There is no time to get out of the way.
+search: [warning before an enemy attack, red circle on the ground before the hit, attacks that feel unfair, time to dodge]
+prompt: >-
+  Add **telegraphing** to every enemy attack: **{value}** before the hit, the
+  enemy takes a clear pose and a mark shows where the hit will land. Each attack
+  has its own pose, always the same one. The hit never reaches outside the mark.
+control: { label: Telegraphing, min: 0, max: 900, step: 100, default: 600, unit: ms }
+demo: telegraphing
+adjust:
+  - Nobody gets away in time? Ask for a longer warning, like 800 ms.
+  - Too easy to get away? Ask for a shorter warning, like 400 ms.
+watch:
+  - { title: The same pose for two attacks, text: "If players cannot tell which attack comes next, the warning does not help them." }
+  - { title: Too late to be useful, text: "People need time to see the warning and time to move. If they have only one of the two, the hit still feels unfair." }
+related:
+  - { name: Anticipation }
+  - { name: Difficulty curve }
+sources:
+  - https://gamedeveloper.com/design/enemy-attacks-and-telegraphing
+  - https://www.gamedeveloper.com/game-platforms/anatomy-of-an-enemy-attack-in-dark-souls-3
+  - https://www.gamedeveloper.com/game-platforms/designing-for-difficulty-readability-in-arpgs

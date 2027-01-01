@@ -1,0 +1,27 @@
+name: Jump cut
+kind: noun
+definition: A cut inside the same shot that skips ahead in time.
+says:
+  - He takes too long to get to the point.
+  - The pauses make the video slow.
+  - Make it quick, like a YouTube video.
+search: [remove the silences, cut the ums and pauses]
+prompt: >-
+  Edit the talk with **jump cuts**: remove every pause longer than **{value}**
+  and join the pieces. Never cut in the middle of a word.
+control: { label: Longest pause kept, min: 0.2, max: 1, step: 0.2, default: 0.4, unit: s }
+demo: jump-cut
+adjust:
+  - Feels rushed? Ask to keep longer pauses, like 0.8 s.
+  - Still slow? Ask to keep only very short ones, like 0.2 s.
+watch:
+  - { title: No time to breathe, text: "A pause before an important line makes it stronger. Keep that one." }
+  - { title: The jump shows, text: "People see each cut. To hide one, show another picture over it." }
+origin: The 1960 film “Breathless” made it famous.
+related:
+  - { name: J-cut }
+  - { name: B-roll }
+sources:
+  - https://en.wikipedia.org/wiki/Jump_cut
+  - https://filmglossary.ccnmtl.columbia.edu/term/jump-cut
+  - https://www.adobe.com/uk/creativecloud/video/discover/jump-cut.html

@@ -1,0 +1,5 @@
+blank_issues_enabled: true # for figures, new topics and everything else
+contact_links:
+  - name: Fix or write a text yourself
+    url: https://github.com/thawancavalcante/word-for-that/blob/main/CONTRIBUTING.md
+    about: The guide goes step by step, also if you have never used GitHub.

@@ -1,0 +1,28 @@
+name: Noise gate
+kind: noun
+aliases: [gate]
+definition: Everything quieter than a set level is turned down or off.
+says:
+  - I hear hiss whenever nobody is talking.
+  - My fan fills every pause in the recording.
+  - It should be quiet between my sentences.
+search: [remove hiss between words, background noise in the pauses, silence when nobody speaks]
+prompt: >-
+  Put a **noise gate** on this voice recording: turn down everything quieter than
+  **{value}**, where 0 dB is the loudest possible. That must catch the noise in the
+  pauses, but no word. Let each word through from its first sound to its last.
+control: { label: Noise gate, min: -60, max: -20, step: 5, default: -40, unit: dB }
+demo: noise-gate
+adjust:
+  - You still hear noise in the pauses? Ask for a higher gate level, like −35 dB.
+  - The ends of words are missing? Ask for a lower gate level, like −45 dB.
+watch:
+  - { title: Counting on it to clean the words, text: "It works only in the pauses. While someone speaks, the noise under the voice stays." }
+  - { title: Total silence in the pauses, text: "If the noise goes fully off and on again, people notice it. Turning the noise far down often sounds more natural." }
+origin: "The name compares it to a gate: it opens for what is loud enough, and it stays closed for the rest."
+related:
+  - { name: Compression }
+  - { name: High-pass filter }
+sources:
+  - https://www.izotope.com/en/learn/noise-gates
+  - https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-gate

@@ -1,0 +1,29 @@
+name: Plosive
+kind: noun
+aliases: [p-pop, mic pop]
+definition: The burst of air of a P or a B that hits the microphone.
+says:
+  - There is a thump each time I say a P.
+  - My breath hits the microphone on some words.
+  - The word ‘birthday’ booms in my recording.
+search: [thump when I say P, boom on the letter B, air hitting the microphone]
+prompt: >-
+  Repair each **plosive** in this voice recording: the air of a P or a B makes a
+  low thump at the start of a word. Turn down only that low part, and only for
+  that moment. Do it in small steps, and leave the rest of the voice as it is.
+demo: plosive
+adjust:
+  - You still hear a thump? Ask to turn down the low part of that moment a little more.
+  - The voice got thin? Ask to change only the moments with a thump.
+watch:
+  - { title: Recording without a screen, text: "Each P and B then needs a repair. A thin screen in front of the microphone, called a pop filter, stops the air before that." }
+  - { title: One very strong repair, text: "It takes away part of the voice too. Several small repairs sound more natural." }
+origin: "In the study of speech, a plosive is a sound that stops the air in the mouth and then lets it out at once."
+related:
+  - { name: De-esser }
+  - { name: High-pass filter }
+  - { name: Clipping }
+sources:
+  - https://www.izotope.com/en/learn/removing-plosives-from-a-voice-recording
+  - https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-plosive/index.html
+  - https://www.soundonsound.com/techniques/how-remove-vocal-mic-pops

@@ -1,0 +1,28 @@
+name: Bottom sheet
+kind: noun
+definition: A panel that comes up from the bottom of the screen.
+says:
+  - When I tap a place, the map disappears.
+  - On the phone, I want to pull the details up over the map.
+  - Show a little first, and more when I drag it up.
+search: [a panel you drag up on a phone, details under the map, a card that slides up from below, share menu on a phone]
+prompt: >-
+  On a phone, show the details of what was tapped in a **bottom sheet**: a
+  panel that comes up from the bottom edge and covers **{value}** of the
+  screen. A small handle at its top lets people drag it up or down. The page
+  above it keeps working. Add a close button too.
+control: { label: Bottom sheet, min: 10, max: 90, step: 10, default: 50, unit: "%" }
+demo: bottom-sheet
+adjust:
+  - Hides what is behind? Ask for a lower panel, like 40%.
+  - Too little to read? Ask for a taller panel, like 60%.
+watch:
+  - { title: Only a swipe to close it, text: "Many people do not find the gesture. Add a close button that they can see." }
+  - { title: Long pages inside, text: "It is good for a short look. If there is a lot to read or many steps, open a full page." }
+related:
+  - { name: Drawer }
+  - { name: Modal }
+  - { name: Popover }
+sources:
+  - https://www.nngroup.com/articles/bottom-sheet/
+  - https://raw.githubusercontent.com/material-components/material-components-android/master/docs/components/BottomSheet.md

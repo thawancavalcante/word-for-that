@@ -1,0 +1,25 @@
+name: Edge case
+kind: noun
+definition: A rare or extreme situation that code easily forgets.
+says:
+  - It works for me but breaks for one customer.
+  - The page breaks when the list is empty.
+  - Nobody thought of a name that long.
+search: [boundary case, strange input breaks it, it works most of the time]
+prompt: >-
+  List every **edge case** of this feature: nothing at all, only one, the longest
+  text, the smallest and the largest number, a date like 29 February. Tell me what
+  should happen in each. Then make the code handle them, and add a test for each.
+demo: edge-case
+adjust:
+  - It still breaks for one person? Ask for a test with exactly what that person typed.
+  - Too many special rules in the code? Ask for one rule that covers several cases.
+watch:
+  - { title: Testing only normal values, text: "Then everything looks right. Also test the smallest and the largest value, and values that are wrong." }
+  - { title: Mixing it up with a corner case, text: "A corner case has several extremes at the same time, like the longest name on the smallest screen. Many people use both words for the same thing." }
+related:
+  - { name: Race condition }
+  - { name: Empty state }
+sources:
+  - https://en.wikipedia.org/wiki/Edge_case
+  - https://learn.microsoft.com/en-us/visualstudio/test/unit-test-basics

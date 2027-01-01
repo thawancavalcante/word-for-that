@@ -1,0 +1,30 @@
+name: Invincibility frames
+kind: noun
+aliases: [i-frames, invulnerability frames, immunity frames]
+definition: A moment, after a hit or in a dodge, when nothing can hurt you.
+says:
+  - The spikes take all my health at once.
+  - I get hurt again before I can escape.
+  - One mistake costs me four hearts.
+search: [blink after getting hurt, safe for a moment after damage, lose health too fast, dodge roll through an attack, no harm while rolling]
+prompt: >-
+  Add **invincibility frames**: after a hit, nothing can hurt the character for
+  **{value}**. Make it blink during that time, so the player can see it. After
+  that, hits count again.
+control: { label: Invincibility, min: 0, max: 1500, step: 100, default: 1000, unit: ms }
+demo: invincibility-frames
+adjust:
+  - One danger still hurts several times? Ask for longer invincibility, like 1,200 ms.
+  - Players run through danger on purpose? Ask for shorter invincibility, like 700 ms.
+watch:
+  - { title: No sign of it, text: "If the character looks the same as always, the player does not know when it is safe and when that ends." }
+  - { title: Exceptions, text: "In some games, a few kinds of damage still count during this time. Say which ones, if you want that." }
+origin: Frames are the still pictures that a game shows each second. The length of this moment is counted in them.
+related:
+  - { name: Hitbox }
+  - { name: Knockback }
+  - { name: Dash }
+sources:
+  - https://terraria.wiki.gg/wiki/Invincibility_frames
+  - https://dgmiwiki.wpi.edu/mechanic/invincibility
+  - https://dev.to/aleksandrhovhannisyan/invincibility-frames-in-unity-how-to-make-a-player-flash-when-taking-damage-4nkm

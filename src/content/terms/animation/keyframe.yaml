@@ -1,0 +1,27 @@
+name: Keyframe
+kind: noun
+aliases: [key frame]
+definition: A pose or value you set at one moment. The computer fills the rest.
+says:
+  - After two seconds it must be exactly at the top.
+  - I want to set where it starts and where it ends.
+  - The door should be fully open at the moment when the music starts.
+search: [set a position at a certain time, mark on the timeline, important poses]
+prompt: >-
+  Animate it with a **keyframe** for each important moment: the start, the end
+  and every point where it changes direction. At each one, set the time and the
+  place. Fill in the rest. Use as few as you can, and tell me their times.
+demo: keyframe
+adjust:
+  - One part is too fast? Ask for more time between those two keyframes.
+  - It takes the wrong way? Ask for one more keyframe in the middle.
+watch:
+  - { title: Only the start and the end, text: "If a jump has only those two, the thing slides along the ground. Set the highest point too." }
+  - { title: The same word in video files, text: "In a saved video, a keyframe is a picture that is stored whole. That is another thing." }
+related:
+  - { name: Tween }
+  - { name: Ease out }
+sources:
+  - https://docs.blender.org/manual/en/latest/animation/keyframes/introduction.html
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
+  - https://en.wikipedia.org/wiki/Key_frame

@@ -1,0 +1,26 @@
+name: Loop
+kind: noun
+aliases: [audio loop]
+definition: A sound that starts again so smoothly that you hear no seam.
+says:
+  - I hear a click each time the rain starts over.
+  - The background sound has a hole every few seconds.
+  - The engine should run forever from one short file.
+search: [sound that repeats without a gap, click when the music starts again, endless background sound]
+prompt: >-
+  Make this sound a **loop**: when it ends, start it again at once, with no
+  silence and no click between the end and the start. Both must be equally loud
+  and fit together. Stop the sound when the scene ends.
+demo: loop
+adjust:
+  - "You hear a click where it starts again? Ask to cut both ends where the sound wave crosses its middle line."
+  - "You hear a hole where it starts again? Ask to remove the silence at both ends of the file."
+watch:
+  - { title: Cutting at any place, text: "If the end and the start of the wave do not meet, the wave jumps there, and you hear a click." }
+  - { title: Saving it as MP3, text: "The ends may not fit together any more. Save the sound in a format that loses nothing, such as WAV." }
+related:
+  - { name: Echo }
+  - { name: Ambience }
+sources:
+  - https://support.audacityteam.org/audio-editing/making-audio-loops
+  - https://manual.audacityteam.org/man/select_menu_at_zero_crossings.html

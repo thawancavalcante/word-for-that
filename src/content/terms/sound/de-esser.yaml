@@ -1,0 +1,29 @@
+name: De-esser
+kind: noun
+aliases: [de-essing]
+definition: Turns down only the sharp S sounds.
+says:
+  - Every S in my recording cuts into my ears.
+  - She whistles when she says ‘yes’.
+  - The letter S is much louder than the rest.
+search: [harsh S in a voice, sharp S and SH sounds, soften the letter S, sibilance, piercing S in a voiceover]
+prompt: >-
+  Use a **de-esser** on the voice: turn down each sharp S and SH by **{value}**,
+  and only while it lasts. Leave every other sound as it is. An S must still be
+  easy to hear, or people will not understand the words.
+control: { label: De-esser, min: 0, max: 12, step: 2, default: 6, unit: dB }
+demo: de-esser
+adjust:
+  - An S still hurts? Ask to turn each S down more, like 8 dB.
+  - The words are hard to understand? Ask to turn each S down less, like 4 dB.
+watch:
+  - { title: Taking away too much, text: "Each S gets weak or broken, and the words are hard to understand." }
+  - { title: Turning down the high part everywhere, text: "Then the whole voice gets dull, all the time. A de-esser works only while an S lasts." }
+origin: "“Ess” is the name of the letter S. A de-esser takes some of it away."
+related:
+  - { name: EQ }
+  - { name: Plosive }
+  - { name: Compression }
+sources:
+  - https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-ess/index.html
+  - https://en.wikipedia.org/wiki/De-essing

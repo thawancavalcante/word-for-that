@@ -1,0 +1,29 @@
+name: Cross dissolve
+kind: noun
+aliases: [lap dissolve]
+definition: One shot melts into the next.
+says:
+  - Suddenly it is evening, and nobody feels that hours went by.
+  - The change from the sad face to the old photo is too hard.
+  - Let the first picture slowly turn into the second one.
+search: [fade from one picture to another, show that time passes, soft change between two shots, both pictures visible at once, two clips overlap softly, gentle transition between clips]
+prompt: >-
+  Join the two shots with a **cross dissolve** of **{value}**: the first picture
+  fades out while the second one fades in over it. Use it only where time passes
+  or the place changes. Everywhere else, use plain cuts.
+control: { label: Cross dissolve, min: 0.5, max: 3, step: 0.5, default: 1.5, unit: s }
+demo: cross-dissolve
+adjust:
+  - The change still feels sudden? Ask for a longer dissolve, like 2 s.
+  - The two pictures stay mixed for too long? Ask for a shorter dissolve, like 1 s.
+watch:
+  - { title: A dissolve at every change of shot, text: "It often tells people that time has passed. If no time passes between the two shots, use a plain cut." }
+  - { title: No spare video, text: "Both shots play during the dissolve, so film each one a little longer than you need. Without that, some pictures are repeated." }
+related:
+  - { name: Smash cut }
+  - { name: Crossfade }
+  - { name: Dissolve }
+sources:
+  - https://www.adobe.com/creativecloud/video/discover/video-cross-dissolve.html
+  - https://www.studiobinder.com/blog/what-is-a-dissolve-in-film/
+  - https://www.adobe.com/th_en/learn/premiere-pro/web/premiere-pro-add-transitions-cc

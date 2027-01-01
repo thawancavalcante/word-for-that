@@ -1,0 +1,25 @@
+name: Report a mistake
+description: A text that is wrong or hard to understand, or a page that does not work.
+title: "Mistake: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: On which page?
+      placeholder: https://wordforthat.dev/game-dev/coyote-time
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: If a fact is wrong, a link that shows the right one helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: If something does not work, which browser and device do you use?
+      placeholder: Safari on an iPhone
+    validations:
+      required: false

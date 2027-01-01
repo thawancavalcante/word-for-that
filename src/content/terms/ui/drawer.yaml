@@ -1,0 +1,28 @@
+name: Drawer
+kind: noun
+aliases: [side sheet]
+definition: A panel that slides in from the side.
+says:
+  - The filters take up space all the time.
+  - When I open the filters, I lose my place in the list.
+  - Keep the extra options hidden at the edge until I need them.
+search: [a panel that comes from the right, a menu that slides in from the left, a side panel over the page, hamburger menu, hidden navigation at the side]
+prompt: >-
+  Put extra options, like filters, in a **drawer**: a panel as tall as the
+  screen that slides in from the right edge and covers **{value}** of the
+  width. The page behind goes dark and keeps its place. A close button, a
+  click outside and Escape all close it.
+control: { label: Drawer, min: 20, max: 80, step: 5, default: 40, unit: "%" }
+demo: drawer
+adjust:
+  - Too narrow to read? Ask for a wider panel, like 55%.
+  - Hides too much of the page? Ask for a narrower panel, like 30%.
+watch:
+  - { title: A drawer that never closes on a phone, text: "A panel that stays beside the page leaves no room on a small screen. There, open it over the page and only when asked." }
+related:
+  - { name: Bottom sheet }
+  - { name: Popover }
+  - { name: Modal }
+sources:
+  - https://raw.githubusercontent.com/material-components/material-components-android/master/docs/components/SideSheet.md
+  - https://mui.com/material-ui/react-drawer.md

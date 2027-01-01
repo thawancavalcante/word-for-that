@@ -1,0 +1,26 @@
+name: Migration
+kind: noun
+aliases: [database migration]
+definition: A saved step that changes the shape of the database.
+says:
+  - I need a new column in a table full of data.
+  - The real app says a column is missing.
+  - Someone changed a table by hand, but how?
+search: [change a table without losing data, add a column to a table, schema migration]
+prompt: >-
+  Make this change to the database with a **migration**, a file saved with the
+  code. Keep all the data that is already there, also when a column gets a new
+  name. Show me the file before it runs, and tell me if the change can be undone.
+demo: migration
+adjust:
+  - The new column is empty in the old rows? Ask what value the old rows should get.
+  - The change was wrong? Ask for a new step that corrects it, not for a change by hand.
+watch:
+  - { title: Running a step without reading it, text: "A tool may rename a column by deleting it and adding an empty one, so the data in it is lost. Before you run a step on real data, read the file and ask if the step can be undone. Some steps cannot." }
+  - { title: Mixing it up with a move, text: "Moving data or a whole system to another server is also called a migration. Say which one you mean." }
+related:
+  - { name: Foreign key }
+  - { name: Rollback }
+sources:
+  - https://docs.djangoproject.com/en/stable/topics/migrations/
+  - https://www.prisma.io/dataguide/types/relational/what-are-database-migrations

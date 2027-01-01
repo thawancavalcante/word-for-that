@@ -1,0 +1,26 @@
+name: Rollback
+kind: noun
+definition: Going back to the last version that worked.
+says:
+  - Since the update this morning, nobody can log in.
+  - The new version is broken. I want the old one.
+  - Can I undo what I just put online?
+search: [instant rollback, undo an update, bring back the old version, the site broke after an update, undo a deploy, restore the previous release]
+prompt: >-
+  Do a **rollback**: bring back the last version that worked. First check what
+  changed in the database and the settings since then, and tell me if the old
+  version still works with that. Do not delete the broken version or any data.
+demo: rollback
+adjust:
+  - The old version fails too? Ask what else changed, like the database, a setting or another service.
+  - Going back takes too long? Ask for a way to do it in one step, with the last versions kept ready.
+watch:
+  - { title: Expecting the data to go back too, text: "Only the code goes back. The database, the settings and other services stay as they are now, and the old version has to work with them." }
+  - { title: Mixing up two rollbacks, text: "In a database, ROLLBACK cancels the changes of a transaction that is not finished. Here, an older version of the whole app comes back." }
+related:
+  - { name: Transaction }
+  - { name: Migration }
+sources:
+  - https://vercel.com/docs/instant-rollback
+  - https://docs.aws.amazon.com/codedeploy/latest/userguide/deployments-rollback-and-redeploy.html
+  - https://www.postgresql.org/docs/current/tutorial-transactions.html

@@ -1,0 +1,26 @@
+name: Delta time
+kind: noun
+aliases: [delta, dt, frame time]
+definition: Time since the last frame (one picture of the game). Multiply the speed by it to move the same on every computer.
+says:
+  - My game runs too fast on a new computer.
+  - On my old laptop, the character is slow.
+  - A better screen makes my game faster.
+search: [game speed depends on the computer, same speed on every computer, game too fast on a new computer, multiply movement by time, seconds since the last update]
+prompt: >-
+  Use **delta time** for every movement: multiply the speed once by the seconds
+  since the last frame. The character must be equally fast on every computer.
+demo: delta-time
+adjust:
+  - Jumps are still higher on some computers? Ask for jumps and falls that are calculated at a fixed rate, like 60 times per second.
+watch:
+  - { title: Multiplying twice, text: "Some tools already use delta time when they move a character. If you multiply by it again, the character hardly moves." }
+  - { title: One very long frame, text: "If the game stops for a moment, the next step is huge, and the character can land behind a wall. Ask for a limit on delta time." }
+related:
+  - { name: Acceleration }
+  - { name: Camera smoothing }
+  - { name: Frame rate }
+sources:
+  - https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html
+  - https://docs.godotengine.org/en/stable/tutorials/physics/kinematic_character_2d.html
+  - https://gafferongames.com/post/fix_your_timestep/

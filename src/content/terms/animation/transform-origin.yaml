@@ -1,0 +1,26 @@
+name: Transform origin
+kind: noun
+definition: The point that a thing grows or turns from.
+says:
+  - The menu grows from its middle, not the button.
+  - The clock hand spins around its middle.
+  - It should open from the corner I clicked.
+search: [grows from the wrong place, turns around the wrong point, opens from the corner]
+prompt: >-
+  When a menu opens, set its **transform origin** to the corner next to its
+  button. That corner stays still while the rest grows, so it seems to come out
+  of the button. Start close to the full size, not from zero.
+demo: transform-origin
+adjust:
+  - Seems to come from nowhere? Ask for the point that is closest to the button.
+  - Turns around the wrong place? Ask for a turn around one end, like a door.
+watch:
+  - { title: Nobody chose the point, text: "On a web page, most things grow from their middle if you say nothing. That is fine for a window in the middle of the screen, not for a menu." }
+  - { title: Growing from zero, text: "Then it seems to appear from nothing. Start at about 90% of the size. The figure starts smaller, so that you can see where it grows from." }
+related:
+  - { name: Morph }
+  - { name: Ease out }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin
+  - https://base-ui.com/react/handbook/animation
+  - https://emilkowal.ski/ui/7-practical-animation-tips

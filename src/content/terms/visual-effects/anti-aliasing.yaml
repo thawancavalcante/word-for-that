@@ -1,0 +1,28 @@
+name: Anti-aliasing
+kind: noun
+aliases: [AA, antialiasing]
+definition: Smoothing the stairs on slanted edges.
+says:
+  - The slanted lines in my game look like little steps.
+  - The edges of my 3D model look jagged.
+  - My round button looks as if it was cut out of small squares.
+search: [jagged edges, jaggies, steps on diagonal lines, MSAA or FXAA in the settings of a game]
+prompt: >-
+  Turn on **anti-aliasing**, so that slanted and round edges look smooth and
+  not like stairs. Only the small squares on an edge get a color between its
+  two sides. Keep text and small details sharp, and do not blur the whole
+  picture.
+demo: anti-aliasing
+adjust:
+  - You still see small steps on the edges? Ask for stronger anti-aliasing.
+watch:
+  - { title: A picture that gets blurry, text: "Some fast kinds of anti-aliasing blur small details too, and can leave a pale copy behind things that move. Ask for a kind that smooths only the edges of shapes." }
+  - { title: Pixel art that gets soft, text: "Hard squares are part of that style. Ask the tool to leave pixel art as it is." }
+origin: "The name means “against aliasing”. Aliasing is a word from signal processing."
+related:
+  - { name: Dithering }
+  - { name: Outline }
+sources:
+  - https://en.wikipedia.org/wiki/Spatial_anti-aliasing
+  - https://docs.godotengine.org/en/stable/tutorials/3d/3d_antialiasing.html
+  - https://defold.com/manuals/texture-filtering

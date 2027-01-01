@@ -1,0 +1,26 @@
+name: Skeleton screen
+kind: noun
+aliases: [skeleton loader]
+definition: Plain shapes that hold the place of the content while the page loads.
+says:
+  - The page is blank while it loads.
+  - Everything jumps when the pictures arrive.
+  - It feels slow to open.
+search: [show something while it loads, grey boxes before the content, shimmer while loading, fake layout before the real one]
+prompt: >-
+  Show a **skeleton screen** while the page loads: plain blocks in the place
+  and size of each picture and line of text. Replace each block when its
+  content arrives, and nothing on the page may move.
+demo: skeleton-screen
+adjust:
+  - Still jumps when it loads? Ask for blocks the same size as the content.
+  - Flashes on a fast page? Ask to show it only if loading takes longer than 1 s.
+watch:
+  - { title: Blocks that lie, text: "If they do not match the real page, it still jumps at the end." }
+  - { title: Using it for every wait, text: "Choose a skeleton screen when a page loads and you know its shape. For one small part, a spinner is enough. For a file upload or anything long, show a progress bar, which says how much is left." }
+related:
+  - { name: Spinner }
+  - { name: Progress bar }
+  - { name: Empty state }
+sources:
+  - https://www.nngroup.com/articles/skeleton-screens/

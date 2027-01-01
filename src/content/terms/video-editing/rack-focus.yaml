@@ -1,0 +1,26 @@
+name: Rack focus
+kind: noun
+aliases: [focus pull]
+definition: The focus moves from one thing to another in the same shot.
+says:
+  - First we look at the phone in her hand, then at the man behind her, without a cut.
+  - The man in the back starts to matter, but he stays blurry.
+  - Lead the eye from the front to the back while the camera stands still.
+search: [pulling focus, change what is sharp during the shot, blur goes from back to front, sharp first here and then there, shift the focus from one person to another, foreground gets blurry and background gets clear]
+prompt: >-
+  Use a **rack focus**, with no cut: start with the near thing sharp and the far
+  one blurred. When the far one starts to matter, move the focus smoothly to it.
+  The camera stays still.
+demo: rack-focus
+adjust:
+  - People look at the far thing too late? Ask for the focus to get there just before it moves or speaks.
+  - You hardly see the change? Ask for a stronger blur on the thing that is not in focus.
+watch:
+  - { title: A change of focus with no reason, text: "People notice the camera and not the story. Move the focus when something new matters, like a sound or a person who comes in." }
+  - { title: Leaving it to the automatic focus, text: "The camera can choose the wrong thing or the wrong moment. Set the focus by hand." }
+related:
+  - { name: Pan }
+  - { name: Tracking shot }
+  - { name: Depth of field }
+sources:
+  - https://www.studiobinder.com/blog/rack-focus-shot-camera-movement-angles/

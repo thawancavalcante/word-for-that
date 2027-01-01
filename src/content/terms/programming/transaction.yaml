@@ -1,0 +1,28 @@
+name: Transaction
+kind: noun
+aliases: [transaction block]
+definition: Several changes that all happen, or none does.
+says:
+  - Money left one account and never arrived.
+  - The order was saved, but not what is in it.
+  - It stopped halfway, so only half is saved.
+search: [all or nothing, save everything or nothing, an error in the middle of saving]
+prompt: >-
+  Put these changes in one **transaction**: if one of them fails, none of them
+  is saved, and I see an error message. Do not wait for a person or for another
+  service in the middle. Add a test that fails halfway and checks that nothing
+  changed.
+demo: transaction
+adjust:
+  - Still half saved after an error? Ask to find the change that is not in the transaction yet, and to add it.
+  - Other people wait while it runs? Ask for a shorter transaction, with only the changes that belong together.
+watch:
+  - { title: Mixing it up with a payment, text: "At a bank, a transaction is a payment. In a database it is any group of changes that belong together, like an order and the things in it." }
+  - { title: Leaving it open for a long time, text: "Until it ends, it can make others wait for the same rows. Collect everything that it needs first, and only then start it." }
+related:
+  - { name: Rollback }
+  - { name: Lock }
+  - { name: Idempotent }
+sources:
+  - https://www.postgresql.org/docs/current/tutorial-transactions.html
+  - https://www.postgresql.org/docs/current/explicit-locking.html

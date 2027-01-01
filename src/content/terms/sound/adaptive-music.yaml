@@ -1,0 +1,31 @@
+name: Adaptive music
+kind: noun
+aliases: [dynamic music]
+definition: Music that changes with what happens in the game.
+says:
+  - The same calm song plays in every fight.
+  - The music should get tense near an enemy.
+  - The music never calms down after a battle.
+search: [interactive music, music that reacts to the player, battle music when enemies appear, music gets tense in danger, soundtrack gets more intense in a fight]
+prompt: >-
+  Use **adaptive music**: a calm tune always plays, drums join when an enemy is
+  near, and a second tune joins when the enemy is very near. Start all three
+  together, so they stay in time, and change only how loud each is. When the
+  danger is over, fade the extra two out.
+demo: adaptive-music
+adjust:
+  - You notice each change too much? Ask for the drums and the second tune to fade in more slowly.
+  - The danger still feels small? Ask for louder drums when an enemy is near.
+watch:
+  - { title: A sudden new song, text: "If the calm song stops and a battle song starts, you hear a cut. Fade from one to the other, or add to the music that already plays." }
+  - { title: Drums that start at any moment, text: "They may not fit the beat of the tune. Let them run silently from the start, or let them wait for the next beat." }
+origin: "Often traced to the game Space Invaders from 1978, where the music speeds up as you play."
+related:
+  - { name: Stinger }
+  - { name: Layering }
+  - { name: Loop }
+sources:
+  - https://en.wikipedia.org/wiki/Adaptive_music
+  - https://docs.godotengine.org/en/stable/classes/class_audiostreaminteractive.html
+  - https://uhiyama-lab.com/en/notes/godot/adaptive-music-system/
+  - https://bugnet.io/blog/adaptive-music-a-beginners-guide

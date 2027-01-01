@@ -1,0 +1,26 @@
+name: Authorization
+kind: noun
+aliases: [access control]
+definition: Checking what someone is allowed to do.
+says:
+  - I changed the number in the link and saw a stranger’s invoice.
+  - Everyone who logs in can delete everything.
+  - Only the boss should be able to open this page.
+search: [who can see or change what, permissions, only admins can do this]
+prompt: >-
+  Add **authorization** to this app. Each time someone wants to see or change an
+  item, like a photo, the server must check that this person may do that with
+  this item, not only that they are logged in. If no rule allows it, say no.
+  Hiding a button is not enough.
+demo: authorization
+adjust:
+  - People see the items of others? Ask for a check, each time someone wants to see an item, that the item is theirs.
+  - Someone cannot open what they need? Ask for a rule that allows it, and keep the check.
+watch:
+  - { title: Mixing it up with authentication, text: "Authentication checks who you are, for example with a password. Authorization comes after that and checks what you are allowed to do." }
+  - { title: Checking only in the browser, text: "A hidden button does not stop anyone, because a request can be sent without the button. The server has to check." }
+related:
+  - { name: Row level security }
+  - { name: Rate limit }
+sources:
+  - https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html

@@ -1,0 +1,150 @@
+---
+import '../../styles/sheet.css';
+import '../../styles/term.css';
+import { REPO_URL, SITE_NAME } from '../../config';
+import Base from '../../layouts/Base.astro';
+import { longestValue, pageValue, pageValues, promptHtml } from '../../lib/prompt';
+import { demoMeta, loadSite } from '../../lib/site';
+import { joinName, joinUnits, lowerWords, wordWidth } from '../../lib/text';
+import { seeAlso, topicWords } from '../../lib/topic';
+import { unitNotes } from '../../lib/units';
+
+export async function getStaticPaths() {
+  const { terms } = await loadSite();
+  return terms.map((term) => ({ params: { topic: term.topic.id, slug: term.slug }, props: { term, terms } }));
+}
+const { term, terms } = Astro.props;
+const { data: t, topic } = term;
+const meta = t.demo ? demoMeta[t.demo] : undefined;
+const list = new Intl.ListFormat('en', { type: 'disjunction' });
+const { sections } = topicWords(terms, topic);
+const related = seeAlso(terms, term);
+const toggle = meta?.toggle ?? t.control?.label;
+const editUrl = REPO_URL && `${REPO_URL}/edit/main/src/content/terms/${term.id}.yaml`;
+const join = (text: string) => joinName(joinUnits(text), t.name);
+---
+<Base title={`${t.name} · ${SITE_NAME}`} description={t.definition} picture={`${t.name}: ${t.definition}`} {editUrl}>
+  <div class="sheet">
+    <main class="entry">
+      <div class="name">
+        <h1 style={`--word: ${wordWidth(lowerWords(t.name))}`}>{lowerWords(t.name)}</h1>
+        <p class="pos">{t.kind}, {lowerWords(topic.name)}.{t.aliases.length > 0 && join(` Also called ${list.format(t.aliases)}.`)}</p>
+        <p class="def">{join(t.definition)}</p>
+      </div>
+      <div class="rest">
+        <h2>You might say</h2>
+        <ul class="says">{t.says.map((s) => <li>“{join(s)}”</li>)}</ul>
+        <div class="prompt">
+          <h2>Ask for this instead</h2>
+          <div class="same">
+            <p id="prompt" set:html={joinName(promptHtml(t.prompt, t.control), t.name)} />
+            {t.control && <p class="room" aria-hidden="true" set:html={joinName(promptHtml(t.prompt, { ...t.control, default: longestValue(t.control) }), t.name)} />}
+          </div>
+          <button id="copy" class="needs-js">Copy prompt</button>
+          <p class="sr" id="copy-live" role="status"></p>
+        </div>
+        {t.adjust && <h2>To change it later</h2><ul class="adjust">{t.adjust.map((a) => <li>{join(a)}</li>)}</ul>}
+      </div>
+      {t.code && (
+        <figure class="fig"><div class="code"><b>Without</b><span>{t.code.without}</span><b>With</b><span>{t.code.with}</span></div></figure>
+      )}
+      {meta && (
+        <figure class="fig needs-js">
+          <div
+            class:list={['stage', { playable: meta.playable }]}
+            data-demo={t.demo}
+            data-control={t.control && JSON.stringify(t.control)}
+            role={meta.playable ? 'group' : 'img'}
+            tabindex={meta.playable ? 0 : undefined}
+            aria-label={meta.alt}
+          >
+            <canvas></canvas>
+            {meta.hint && <span class="hint">{meta.hint}</span>}
+          </div>
+          {/* The pads are for touch. With a keyboard, the figure itself takes the keys. */}
+          {meta.playable && (
+            <div class="pads" role="group" aria-label="Figure controls">
+              <button data-pad="l" tabindex="-1" aria-label="Run left">Left</button>
+              <button data-pad="r" tabindex="-1" aria-label="Run right">Right</button>
+              <button data-pad="j" tabindex="-1">Jump</button>
+            </div>
+          )}
+          {toggle && (
+            <div class="ctl">
+              <button class="switch" id="on" role="switch" aria-checked="true"><i></i>{toggle}</button>
+              {t.control && (
+                <input type="range" id="value" min={t.control.min} max={t.control.max} step={t.control.step} value={t.control.default} autocomplete="off" aria-label={t.control.label} />
+                <span class="n" data-values={pageValues(t.control).join('\n')}>{pageValue(t.control.default, t.control)}</span>
+              )}
+            </div>
+          )}
+          <figcaption>
+            <p class="status" id="status"></p>
+            <p class="sr" id="status-live" role="status"></p>
+            {meta.replay && <button class="replay" id="replay">{meta.replay}</button>}
+            {/* Before the first paint, so that the page does not get shorter when the figure comes. */}
+            {meta.stillWhenCalm && <script is:inline>document.getElementById('replay').hidden = matchMedia('(prefers-reduced-motion: reduce)').matches;</script>}
+            {unitNotes({ ...t, related }).map((note) => <p class="unit">{join(note)}</p>)}
+          </figcaption>
+        </figure>
+      )}
+      <section class="notes">
+        <div>
+          <h2>Watch out for</h2>
+          <dl>{t.watch.map((w) => <dt>{join(w.title)}</dt><dd>{join(w.text)}</dd>)}</dl>
+          {t.origin && <h2>Origin</h2><p>{join(t.origin)}</p>}
+        </div>
+        {related.length > 0 && (
+          <div>
+            <h2>See also</h2>
+            <dl>
+              {related.map(({ name, page, text }) => <dt>{page ? <a href={page.href}>{name}</a> : name}</dt><dd>{join(text)}</dd>)}
+            </dl>
+          </div>
+        )}
+      </section>
+    </main>
+    <nav class="index" aria-label={`${topic.name} terms`}>
+      <div class="menu">
+        <a class="up" href={`/${topic.id}`}>{topic.name}</a>
+        <ul class="words">
+          {sections.map((s) => (
+            <li>
+              {s.name}
+              <ul>{s.terms.map((x) => <li><a href={x.href} aria-current={x.id === term.id ? 'page' : undefined}>{x.data.name}</a></li>)}</ul>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {/* Before the first paint, when the font changes the lines, and when the list goes back beside the text. scrollIntoView would also move the page. */}
+      <script is:inline>
+        {
+          const list = document.querySelector('.words'), links = [...list.querySelectorAll('a')];
+          const here = list.querySelector('[aria-current]'), at = links.indexOf(here), before = links[at - 1] ?? here, after = links[at + 1] ?? here;
+          // The list may start at a label or at a word that is not the first of its section, with the space that is over it.
+          const lines = [...list.querySelectorAll(':scope > li, li li + li')];
+          const place = () => {
+            list.style.setProperty('--bar', `${list.offsetWidth - list.clientWidth}px`); // the space that a scroll bar takes, as on Windows
+            list.style.removeProperty('--rest');
+            list.scrollTop = 0;
+            const need = (a) => a.offsetTop + a.offsetHeight + 40 - list.clientHeight; // the scroll that shows it over the fade, which is 40px
+            if (need(after) <= 0) return;
+            const starts = lines.map((li) => li.offsetTop - (li.parentNode === list ? 22 : 6));
+            const startOf = (a) => starts.findLast((y) => y <= a.offsetTop);
+            let top = Math.min(startOf(before), starts.find((y) => y >= need(after)) ?? Infinity);
+            if (top < need(here)) top = startOf(here); // a window too low for both
+            if (top < need(here)) top = here.offsetTop - 6; // and too low for its label
+            list.style.setProperty('--rest', `${Math.max(0, top + list.clientHeight - list.scrollHeight)}px`); // near the end, there may be too little to scroll
+            list.scrollTop = top;
+          };
+          place();
+          const opened = list.scrollTop;
+          // Not when the person has scrolled. The browser also moves the scroll, when the font makes the list too short for it.
+          document.fonts.ready.then(() => { if (Math.abs(list.scrollTop - Math.min(opened, list.scrollHeight - list.clientHeight)) < 2) place(); });
+          matchMedia('(min-width: 900.02px)').addEventListener('change', place);
+        }
+      </script>
+    </nav>
+  </div>
+</Base>
+<script>import '../../scripts/term-page';</script>

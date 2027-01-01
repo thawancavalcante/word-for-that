@@ -1,0 +1,26 @@
+name: Color grading
+kind: noun
+aliases: [colour grading]
+definition: Changing the colors to set a mood.
+says:
+  - The sad part looks as bright and cheerful as the party.
+  - I want the whole video to feel like a warm summer evening.
+  - The picture looks flat, straight from the camera.
+search: [make a video look warm, film look, change the mood with color]
+prompt: >-
+  First make the colors of all shots match and look natural. Then add
+  **color grading** at **{value}** strength: warm colors for the happy part,
+  dark and dull ones for the sad part. Skin must still look real.
+control: { label: Color grading, min: 0, max: 100, step: 10, default: 50, unit: "%" }
+demo: color-grading
+adjust:
+  - You hardly feel the mood? Ask for stronger color grading, like 70%.
+  - The colors look fake? Ask for weaker color grading, like 30%.
+watch:
+  - { title: A mood before the colors match, text: "First correct the shots so that they look natural and alike. That step is called color correction." }
+  - { title: Things in the wrong color, text: "People know the color of skin or of a stop sign. If it changes too much, the video looks fake." }
+related:
+  - { name: Chroma key }
+  - { name: Smash cut }
+sources:
+  - https://www.studiobinder.com/blog/color-grading-vs-color-correction-process/

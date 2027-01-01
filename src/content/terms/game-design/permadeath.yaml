@@ -1,0 +1,28 @@
+name: Permadeath
+kind: noun
+aliases: [permanent death]
+definition: When a character dies, it is gone for good.
+says:
+  - When you die, you just load the game again.
+  - Losing a hero should really hurt.
+  - Nobody is afraid of dying in my game.
+search: [dead characters stay dead, only one life, start from zero when you die, hardcore mode]
+prompt: >-
+  Add **permadeath**: when a character dies, it is gone for good, with its level
+  and items. Save the game at that moment, so that an old save cannot bring it
+  back. Warn the player before the first game, and keep each game short.
+demo: permadeath
+adjust:
+  - Too cruel for your players? Ask to keep one thing after a death, like the coins.
+watch:
+  - { title: Too much time lost, text: "If one mistake takes away many hours, a lot of people stop playing." }
+  - { title: Players stop taking risks, text: "With so much to lose, they go slowly and repeat the safe parts." }
+origin: From “permanent” and “death”. The game Rogue deleted your saved game as soon as you loaded it.
+related:
+  - { name: Risk and reward }
+  - { name: Progression }
+  - { name: Checkpoint }
+sources:
+  - https://en.wikipedia.org/wiki/Permadeath
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+  - https://www.roguebasin.com/index.php/Berlin_Interpretation

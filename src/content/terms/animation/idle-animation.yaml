@@ -1,0 +1,26 @@
+name: Idle animation
+kind: noun
+definition: Small movement while nothing happens.
+says:
+  - The character turns into a statue when I let go of the keys.
+  - He looks dead while he waits for me.
+  - She should breathe and blink when she just stands there.
+search: [breathing while standing, character waits for the player, standing still looks frozen]
+prompt: >-
+  Give the character an **idle animation** for when the player does nothing: the
+  chest and the head go up and down by **{value}**, slowly, again and again. Add
+  a blink now and then. Stop it as soon as the player presses a key.
+control: { label: Breathing, min: 2, max: 20, step: 2, default: 8, unit: px }
+demo: idle-animation
+adjust:
+  - Looks out of breath? Ask for a smaller movement, like 4 px.
+  - Still looks like a photo? Ask for a bigger movement, like 12 px.
+watch:
+  - { title: A jerk between two breaths, text: "The last picture of a breath must fit the first picture of the next one. If not, the character jerks each time." }
+  - { title: Not a secondary action, text: "A secondary action goes with a main movement, like a walk. An idle animation is for when there is no main movement." }
+related:
+  - { name: Secondary action }
+  - { name: Follow-through }
+sources:
+  - https://en.wikipedia.org/wiki/Idle_animation
+  - https://blog.animschool.edu/2024/06/14/breathing-life-into-idle-animations

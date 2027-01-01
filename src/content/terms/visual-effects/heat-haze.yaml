@@ -1,0 +1,30 @@
+name: Heat haze
+kind: noun
+aliases: [distortion, heat shimmer]
+definition: Hot air that bends what is behind it.
+says:
+  - My fire looks cold.
+  - The desert road in my game does not look hot.
+  - I want the air over the lava to tremble, like on a very hot day.
+search: [wavy air above fire, hot road effect, air that trembles]
+prompt: >-
+  Add **heat haze** above hot things, like fire: bend the picture behind the hot
+  air in small waves that rise, by up to **{value}**. Keep the fire itself and
+  everything in front of it sharp. Let the waves get weaker toward the edges of
+  the hot air.
+control: { label: Heat haze, min: 0, max: 20, step: 2, default: 6, unit: px }
+demo: heat-haze
+adjust:
+  - It looks like water instead of hot air? Ask for less heat haze, like 4 px.
+  - Nobody notices the hot air? Ask for more heat haze, like 10 px.
+watch:
+  - { title: Smoke or glass that disappears, text: "The bent picture often leaves out things that you can see through. Look at smoke and glass behind the hot air, and ask for them if they are missing." }
+  - { title: Broken waves at the edge of the screen, text: "There, the effect needs a part of the picture that is not on the screen. Ask for weaker waves near the edge." }
+related:
+  - { name: Particles }
+  - { name: Depth of field }
+sources:
+  - https://en.wikipedia.org/wiki/Heat_haze
+  - https://godotshaders.com/shader/yoshis-island-shimmer-heat-haze-distortion/
+  - https://docs.godotengine.org/en/stable/tutorials/shaders/screen-reading_shaders.html
+  - https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html

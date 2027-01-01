@@ -1,0 +1,27 @@
+name: Debounce
+kind: verb
+definition: Wait until the typing or clicking stops, then act once.
+says:
+  - It searches on every letter I type.
+  - It calls the API too many times.
+  - The page lags while I type.
+search: [search only after I stop typing, wait for a pause before sending, run once when the window stops resizing]
+prompt: >-
+  **Debounce** the search field: wait **{value}** after the last key, then
+  search once. If another key comes first, start the wait again.
+control: { label: Debounce, min: 100, max: 800, step: 50, default: 300, unit: ms }
+demo: debounce
+adjust:
+  - Feels slow to react? Ask for a shorter debounce, like 250 ms.
+  - Still searches too often? Ask for a longer debounce, like 500 ms.
+watch:
+  - { title: Waiting too long, text: "The page looks stuck if nothing happens after typing. If it must update while the typing goes on, use throttle." }
+  - { title: Old answers, text: The answer to an old search can arrive last and replace the new one. }
+related:
+  - { name: Throttle }
+  - { name: Race condition }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Glossary/Debounce
+  - https://www.algolia.com/doc/ui-libraries/autocomplete/guides/debouncing-sources
+  - https://www.freecodecamp.org/news/optimize-search-in-javascript-with-debouncing/
+  - https://react.dev/learn/you-might-not-need-an-effect

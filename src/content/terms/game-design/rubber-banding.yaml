@@ -1,0 +1,30 @@
+name: Rubber banding
+kind: noun
+aliases: [catch-up, rubber-band AI]
+definition: Whoever is behind gets help to catch up.
+says:
+  - One mistake at the start, and the race is lost.
+  - One car is so far ahead that the race gets boring.
+  - I want the last player to still have a chance.
+search: [keep the race close, help for the player in last place, slow cars get a boost, computer cars that are always right behind me, cpu cars go too fast when they are behind]
+prompt: >-
+  Add **rubber banding**: whoever is behind gets help that closes about
+  **{value}** of the gap in each lap or round. The help gets smaller as the gap
+  closes, and it never takes first place for them. Avoid sudden jumps in speed.
+control: { label: Gap closed per lap, min: 0, max: 100, step: 10, default: 40, unit: "%" }
+demo: rubber-banding
+adjust:
+  - One mistake still decides the race? Ask for more help, like 60%.
+  - It feels useless to be in front? Ask for less help, like 20%.
+watch:
+  - { title: A lead that is worth nothing, text: "If good players always lose their lead, they feel cheated. Some even stay in second place on purpose, to get the help." }
+  - { title: Mixing it up with a slow connection, text: "In online games, people also say rubber banding when a bad connection pulls a character back to an earlier place." }
+origin: From the picture of a rubber band that ties two cars together.
+related:
+  - { name: Snowballing }
+  - { name: Dynamic difficulty }
+sources:
+  - https://en.wikipedia.org/wiki/Dynamic_game_difficulty_balancing
+  - https://gamedeveloper.com/design/rubber-banding-as-a-design-requirement
+  - https://sirlin.net/articles/slippery-slope-and-perpetual-comeback
+  - https://en.wikipedia.org/wiki/Glossary_of_video_game_terms

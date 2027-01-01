@@ -1,0 +1,30 @@
+name: High-pass filter
+kind: noun
+aliases: [HPF, low cut]
+definition: Keeps the high part of a sound and removes the low part.
+says:
+  - There is a deep rumble under my voice.
+  - You can hear trucks outside while she talks.
+  - The wind growls in my recording.
+search: [remove low rumble, traffic noise under a voice, wind noise in a recording, cut the low frequencies, remove everything below a frequency]
+prompt: >-
+  Put a **high-pass filter** on the voice to remove the deep rumble under it,
+  like traffic or wind. Start with the lowest sounds, remove a little more at a
+  time, and stop before the voice gets thin. Leave it off sounds that need their deep part, like a
+  drum.
+demo: high-pass-filter
+adjust:
+  - You still hear the rumble? Ask to remove a little more of the low part.
+  - The voice got thin? Ask to remove less of the low part.
+watch:
+  - { title: Taking away too much, text: "A voice has a low part too. Take that away, and the voice sounds thin." }
+  - { title: The same setting everywhere, text: "Each sound starts at a different depth. Set the filter for each one by ear." }
+origin: "The name says what gets through: the high part passes, the low part does not."
+related:
+  - { name: Low-pass filter }
+  - { name: EQ }
+  - { name: Noise gate }
+sources:
+  - https://www.izotope.com/en/learn/6-ways-to-use-a-high-pass-filter-when-mixing
+  - https://developer.mozilla.org/en-US/docs/Web/API/BiquadFilterNode/type
+  - https://www.izotope.com/en/learn/removing-plosives-from-a-voice-recording

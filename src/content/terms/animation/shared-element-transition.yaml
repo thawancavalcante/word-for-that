@@ -1,0 +1,27 @@
+name: Shared element transition
+kind: noun
+aliases: [hero transition]
+definition: The same thing travels from one screen to the next.
+says:
+  - The big photo just pops up after I tap.
+  - The photo should fly from the list to its page.
+  - I lose track of which item I opened.
+search: [photo grows into the page, picture moves between two pages, connect two screens, same image moves from the list to the detail view]
+prompt: >-
+  When an item opens, use a **shared element transition**: its picture moves and
+  grows into its place on the next screen. The rest only fades.
+demo: shared-element-transition
+adjust:
+  - The picture jumps on the way? Ask for a picture of the same shape on both screens.
+  - Hard to follow? Ask for a slower move.
+watch:
+  - { title: Too many things travel, text: "If five pictures fly at once and their ways cross, nobody can follow them. Let one thing travel." }
+  - { title: Not a morph, text: "In a morph, a shape turns into another shape. Here the picture stays the same picture. Only its place and its size change." }
+related:
+  - { name: Morph }
+  - { name: Transform origin }
+  - { name: Ease out }
+sources:
+  - https://developer.android.com/develop/ui/compose/animation/shared-elements
+  - https://m1.material.io/motion/choreography.html
+  - https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API

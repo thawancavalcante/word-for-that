@@ -1,0 +1,28 @@
+name: Retry
+kind: noun
+definition: Trying again after an error.
+says:
+  - It fails once, but works when I press the button a second time.
+  - One small network problem and the whole task stops.
+  - The server was down for a moment and my message was lost.
+search: [exponential backoff, wait longer after each error, send it again when it fails]
+prompt: >-
+  When a request fails because of the network or a busy server, **retry** it: up
+  to **{value}** tries in total. Wait 1 s before the second try, then twice as
+  long each time. If the last try fails, stop and show an error message.
+control: { label: Tries, min: 2, max: 5, step: 1, default: 4, unit: none }
+demo: retry
+adjust:
+  - Gives up too soon? Ask for more tries, like 5.
+  - The error message comes too late? Ask for shorter waits between the tries.
+watch:
+  - { title: Trying what can never work, text: "A wrong password fails every time. Retry only when the problem can pass, like a busy server." }
+  - { title: Doing it twice, text: "The first try may have worked even if no answer came. Make sure that a second payment request does not charge again." }
+related:
+  - { name: Timeout }
+  - { name: Idempotent }
+  - { name: Rate limit }
+sources:
+  - https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter
+  - https://docs.stripe.com/rate-limits
+  - https://docs.stripe.com/webhooks

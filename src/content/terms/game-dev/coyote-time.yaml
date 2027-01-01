@@ -1,0 +1,27 @@
+name: Coyote time
+kind: noun
+aliases: [grace period]
+definition: A short window after walking off a ledge when the jump still counts.
+says:
+  - I press jump at the edge and he just falls.
+  - The jump feels unfair.
+  - It ignores my jump near ledges.
+search: [jump at the edge does not work, he falls when I press jump, jump does not register near the ledge, pressed jump a bit late after leaving the platform, still jump just after the cliff edge]
+prompt: >-
+  Add **coyote time** to the jump: the player can still jump for **{value}**
+  after walking off a ledge. Allow it once per fall, and never after a jump.
+control: { label: Coyote time, min: 20, max: 250, step: 10, default: 120, unit: ms }
+demo: coyote-time
+adjust:
+  - Jumps from thin air? Ask for a shorter coyote time, like 100 ms.
+  - Still misses jumps at the edge? Ask for a longer coyote time, like 150 ms.
+watch:
+  - { title: Free double jump, text: "If the window also opens after a jump, players get a second jump in the air." }
+  - { title: Walking on air, text: Set it too long and the character visibly jumps from nothing. Values of 100 to 200 ms are typical. }
+origin: Named after the cartoon coyote that runs off a cliff and hangs there for a moment before it drops.
+related:
+  - { name: Jump buffering }
+  - { name: Variable jump height }
+  - { name: Corner correction }
+sources:
+  - https://school.gdquest.com/glossary/coyote_time

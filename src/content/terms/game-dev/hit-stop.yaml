@@ -1,0 +1,27 @@
+name: Hit stop
+kind: noun
+aliases: [hit pause]
+definition: A very short freeze at the moment a hit lands.
+says:
+  - Hits feel weak.
+  - The sword goes through him like air.
+  - There is no impact.
+search: [punch has no impact, attacks feel soft, freeze when hit]
+prompt: >-
+  Add **hit stop** to the attack: when the hit lands, freeze the attacker and
+  the target for **{value}**, then continue. Keep the music and the interface
+  running.
+control: { label: Hit stop, min: 0, max: 200, step: 10, default: 80, unit: ms }
+demo: hit-stop
+adjust:
+  - Fights feel sticky? Ask for a shorter hit stop, like 50 ms.
+  - Still no weight? Ask for a longer hit stop, like 120 ms.
+watch:
+  - { title: Freezing everything, text: "If the menus and the music stop too, it looks like the game crashed." }
+  - { title: Fast attacks, text: A long freeze on every small hit makes a combo feel slow. }
+related:
+  - { name: Screen shake }
+  - { name: Knockback }
+  - { name: Hit flash }
+sources:
+  - https://freegamesprites.com/es/news/game-feel-2d-combat-juice-tricks

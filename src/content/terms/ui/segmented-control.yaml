@@ -1,0 +1,26 @@
+name: Segmented control
+kind: noun
+aliases: [segmented button]
+definition: Buttons joined together, where usually only one is on.
+says:
+  - I can’t tell which of these buttons is on.
+  - I open a menu just to pick one of three.
+  - Put the three options side by side and mark mine.
+search: [toggle button group, buttons stuck together in one bar, switch between day week and month, a row of options with one marked]
+prompt: >-
+  Put these options in a **segmented control**: two to five buttons joined in
+  one bar, with one always on. A click moves the highlight and changes the
+  result at once, with no Save button. Write one or two words on each.
+demo: segmented-control
+adjust:
+  - Hard to see which one is on? Ask for a highlight that fills the whole button.
+  - The words do not fit on a phone? Ask for shorter words, or for an icon on each button.
+watch:
+  - { title: Using it in place of tabs, text: "Choose a segmented control to change one setting or see the same thing in another way. Choose tabs to open a different part of the page." }
+  - { title: Too many buttons in the bar, text: "With more than five, the words get small or cut. Put a long list of options in a menu." }
+related:
+  - { name: Tabs }
+  - { name: Chip }
+sources:
+  - https://primer.style/product/components/segmented-control/guidelines
+  - https://raw.githubusercontent.com/material-components/material-components-android/master/docs/components/ToggleButtonGroup.md

@@ -1,0 +1,26 @@
+name: Race condition
+kind: noun
+definition: A bug where the result depends on the exact timing of two tasks.
+says:
+  - Two people bought the last ticket.
+  - It only breaks when many people use it.
+  - Sometimes it works, sometimes it doesn’t.
+search: [it breaks when two users click at the same time, sold more than we had]
+prompt: >-
+  Fix the **race condition** in the ticket sale: check that there is a ticket
+  and take it in one single step, locked in the database, so that nobody can get
+  in between. Add a test with two buyers at the same moment.
+demo: race-condition
+adjust:
+  - Still sells too many? Ask for a test with 100 buyers at once.
+  - Sales got slow? Ask to lock only the ticket, not the whole list.
+watch:
+  - { title: It works for me, text: "Alone on your computer, you almost never see it. It shows up with many users." }
+  - { title: Adding a short wait, text: "That makes the problem rarer and harder to find. It does not fix it." }
+related:
+  - { name: Idempotent }
+  - { name: Lock }
+sources:
+  - https://www.techtarget.com/searchstorage/definition/race-condition
+  - https://www.baeldung.com/cs/race-conditions
+  - https://tacnode.io/glossary/race-condition

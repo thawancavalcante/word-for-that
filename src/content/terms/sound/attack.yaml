@@ -1,0 +1,28 @@
+name: Attack
+kind: noun
+aliases: [attack time]
+definition: How long a sound or an effect takes to reach full level.
+says:
+  - The note hits too hard right at the start.
+  - I want the violins to swell in slowly.
+  - The button sound starts soft, it should snap.
+search: [note that starts softly, how fast a sound gets loud, sound starts too hard]
+prompt: >-
+  Give this sound an **attack** of **{value}**: it starts at once, but very
+  quiet, and rises evenly to full level in that time. After that, it stays at
+  full level. Do not put silence before it.
+control: { label: Attack, min: 0, max: 1000, step: 50, default: 300, unit: ms }
+demo: attack
+adjust:
+  - The start still sounds hard? Ask for a longer attack, like 500 ms.
+  - The sound gets loud too late? Ask for a shorter attack, like 100 ms.
+watch:
+  - { title: Adding silence before the sound, text: "Attack is not a wait. The sound starts at once, but quiet, and then gets louder." }
+  - { title: Losing the sharp start of a hit, text: "In compression, attack is how fast loud parts are turned down. If that is too fast, drums and other hits get dull." }
+related:
+  - { name: Fade out }
+  - { name: Compression }
+  - { name: Echo }
+sources:
+  - https://www.soundonsound.com/glossary/adsr-attack-decay-sustain-release
+  - https://www.izotope.com/en/learn/what-is-audio-compression

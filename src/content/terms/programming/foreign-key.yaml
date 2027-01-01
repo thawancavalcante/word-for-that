@@ -1,0 +1,26 @@
+name: Foreign key
+kind: noun
+aliases: [foreign key constraint]
+definition: A column that points to a row in another table.
+says:
+  - This order has a customer who does not exist.
+  - I deleted a user. Whose comments are these?
+  - The link between two tables keeps breaking.
+search: [link two tables, connect rows of two tables, rows that point to nothing, reference to the id of another table]
+prompt: >-
+  Link these two tables with a **foreign key**. The database must refuse a value
+  that matches no row in the other table. If someone deletes a row that other
+  rows still point to, refuse that too. First show me the old rows that point to
+  nothing.
+demo: foreign-key
+adjust:
+  - Some rows have nothing to point to yet? Ask to allow an empty value in this column.
+  - A row cannot be deleted? Ask which rows still point to it, and decide what happens to them.
+watch:
+  - { title: Deleting more than you wanted, text: "When someone deletes a row, a rule of the link can also delete all the rows that point to it. Do not use that rule for things that make sense on their own." }
+  - { title: Expecting a fast search too, text: "Some databases do not add an index to this column. If a search that uses it is slow, ask for one." }
+related:
+  - { name: Database index }
+  - { name: Migration }
+sources:
+  - https://www.postgresql.org/docs/current/ddl-constraints.html

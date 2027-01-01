@@ -1,0 +1,27 @@
+name: Risk and reward
+kind: noun
+definition: A bigger prize for a more dangerous choice.
+says:
+  - Everybody plays it safe.
+  - Nobody takes the hard path.
+  - My choices don’t matter.
+search: [give players a reason to try the dangerous way, choice between safe and dangerous, gamble what I have for more, keep going or cash out]
+prompt: >-
+  Add **risk and reward** to the level: above the safe path, make a dangerous
+  one with **{value}** more coins. Show the danger and the coins before the
+  player has to choose.
+control: { label: Risk and reward, min: 0, max: 200, step: 50, default: 100, unit: "%" }
+demo: risk-and-reward
+adjust:
+  - Everybody still plays it safe? Ask for a bigger prize, like 150% more.
+  - Everybody takes the dangerous path? Ask for a smaller prize, like 50% more.
+watch:
+  - { title: Hidden danger, text: "If players cannot see it before they choose, it is bad luck, not a choice." }
+  - { title: Losing everything, text: "If one mistake costs the whole game, few people will try." }
+related:
+  - { name: Difficulty curve }
+  - { name: Core loop }
+sources:
+  - https://www.gamedeveloper.com/design/the-importance-of-risk-in-basic-game-design
+  - https://www.gamedeveloper.com/design/informed-decisions-and-their-role-on-game-design
+  - https://www.gamedeveloper.com/game-platforms/analysis-mcmillen-on-risk-reward-in-video-games

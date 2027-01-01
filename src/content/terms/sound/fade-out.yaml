@@ -1,0 +1,27 @@
+name: Fade out
+kind: noun
+aliases: [fade]
+definition: The sound gets quieter until it is gone.
+says:
+  - The song just stops dead at the end of the video.
+  - I want the music to slowly go away at the end.
+  - The last note is cut off.
+search: [end the music softly, lower the music until silence, song ends too abruptly]
+prompt: >-
+  End the music with a **fade out**: over the last **{value}**, turn it down
+  little by little, all the way to silence. Make the silence arrive together
+  with the end of the scene, and keep the music at its normal volume until the
+  fade starts.
+control: { label: Fade out, min: 0.5, max: 4.5, step: 0.5, default: 2, unit: s }
+demo: fade-out
+adjust:
+  - The end still feels cut? Ask for a longer fade out, like 3 s.
+  - The music starts to leave too early? Ask for a shorter fade out, like 1 s.
+watch:
+  - { title: Using it between two songs, text: "A fade out ends in silence. If the next song should start without a gap, ask for a crossfade." }
+  - { title: Using it under a voice, text: "After a fade out, the music does not come back. To make room for someone who speaks, ask for ducking." }
+related:
+  - { name: Crossfade }
+  - { name: Ducking }
+sources:
+  - https://manual.audacityteam.org/man/fades.html

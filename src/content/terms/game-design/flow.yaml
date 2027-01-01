@@ -1,0 +1,29 @@
+name: Flow
+kind: noun
+aliases: [flow state]
+definition: Being so absorbed that you forget the time.
+says:
+  - I want players to lose track of the hours.
+  - People look at their phones while they play my game.
+  - It never pulls you in.
+search: [in the zone, fully focused on the game, not too easy and not too hard, one more try until late at night]
+prompt: >-
+  Help players reach **flow**: keep each challenge a little above what they can
+  already do. Show one clear goal, and respond immediately to every action. Tell
+  me where the game is too easy, too hard, or stops the player with menus and
+  long texts.
+demo: flow
+adjust:
+  - Players get bored? Ask for a harder challenge as soon as they do one well.
+  - Players get stuck? Ask for an easier step before the hard part.
+watch:
+  - { title: The same challenge for everyone, text: "What is just right for one player is too hard for another. Let people choose, or let the game change with them." }
+  - { title: No clear goal, text: "A player who has to stop and ask what to do next is no longer absorbed." }
+origin: From interviews in the 1970s, where people said that it felt like being carried by a current of water.
+related:
+  - { name: Difficulty curve }
+  - { name: Dynamic difficulty }
+sources:
+  - https://en.wikipedia.org/wiki/Flow_(psychology)
+  - https://www.jenovachen.com/flowingames/Flow_in_games_final.pdf
+  - https://users.cs.northwestern.edu/~hunicke/pubs/Hamlet.pdf

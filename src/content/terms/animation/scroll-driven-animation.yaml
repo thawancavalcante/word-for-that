@@ -1,0 +1,28 @@
+name: Scroll-driven animation
+kind: noun
+definition: "Movement tied to scrolling: it moves, stops and goes back with the page."
+says:
+  - The drawing should move only while I scroll.
+  - When I go back up, the scene should rewind.
+  - The bar should fill up while people read.
+search: [moves when I scroll, story that plays while you scroll, reading progress bar]
+prompt: >-
+  Make this a **scroll-driven animation**: when people have scrolled **{value}**
+  of the page, **{value}** of the movement is done. When they stop, it stops.
+  When they scroll back up, it goes back. It never runs by itself.
+control: { label: Page scrolled, min: 10, max: 100, step: 10, default: 60, unit: "%" }
+demo: scroll-driven-animation
+adjust:
+  - Too quick to follow? Ask to spread the movement over a longer part of the page.
+  - Over before people see it? Ask for it to start when the drawing comes into view.
+watch:
+  - { title: Scrolling that only starts it, text: "If the movement starts at some point of the page and then runs on by itself, it is not tied to the scrolling. Say that it has to stop and go back with the page." }
+  - { title: No way to turn it off, text: "Big movements while people scroll can make some of them dizzy. Show a still picture to people who ask for less motion." }
+related:
+  - { name: Line drawing }
+  - { name: Reveal }
+  - { name: Linear }
+sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations
+  - https://developer.chrome.com/docs/css-ui/scroll-driven-animations
+  - https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html

@@ -1,0 +1,92 @@
+# The topics of the site, in this order. `first` lists the three names on the entry page.
+# `sections` lists every name of the topic, in the order of its page. A name without a term file shows there as "Not written yet".
+# A term file whose name is in no section still appears, at the end of its topic page, under "More".
+- id: game-dev
+  name: Game dev
+  line: How it feels to play
+  drawing: game-dev.svg
+  first: [Coyote time, Hit stop, Screen shake]
+  sections:
+    - { name: Movement, terms: [Coyote time, Jump buffering, Variable jump height, Dash, Acceleration, Corner correction] }
+    - { name: Hits, terms: [Hit stop, Screen shake, Hitbox, Knockback, Invincibility frames] }
+    - { name: Camera, terms: [Camera smoothing, Field of view] }
+    - { name: World, terms: [Checkpoint, Tilemap, Procedural generation, Grayboxing] }
+    - { name: Behind the scenes, terms: [Raycast, Pathfinding, State machine, Vision cone, Delta time] }
+- id: game-design
+  name: Game design
+  line: What keeps people playing
+  drawing: game-design.svg
+  first: [Difficulty curve, Core loop, Risk and reward]
+  sections:
+    - { name: Rules, terms: [Cooldown, Buff, Permadeath, Emergent gameplay, Turn-based combat] }
+    - { name: Progress, terms: [Core loop, Progression, Skill tree, Gating] }
+    - { name: Rewards, terms: [Drop rate, Pity system, Currency sink] }
+    - { name: Challenge, terms: [Difficulty curve, Risk and reward, Telegraphing, Flow, Dynamic difficulty, Rubber banding, Snowballing] }
+    - { name: Choices, terms: [Dominant strategy, Branching dialogue] }
+- id: ui
+  name: UI
+  line: What people see and tap
+  drawing: ui.svg
+  first: [Toast, Skeleton screen, Empty state]
+  sections:
+    - { name: Messages, terms: [Toast, Banner, Tooltip, Badge] }
+    - { name: Panels, terms: [Modal, Popover, Drawer, Bottom sheet, Accordion] }
+    - { name: Navigation, terms: [Sticky header, Tabs, Breadcrumbs, Infinite scroll] }
+    - { name: Waiting, terms: [Skeleton screen, Empty state, Spinner, Progress bar] }
+    - { name: Input, terms: [Inline validation, Segmented control, Chip, Combobox, Focus ring] }
+    - { name: Layout and style, terms: [Breakpoint, Bento grid, Glassmorphism] }
+- id: animation
+  name: Animation
+  line: How things move
+  drawing: animation.svg
+  first: [Squash and stretch, Ease out, Anticipation]
+  sections:
+    - { name: Weight, terms: [Squash and stretch, Anticipation, Follow-through, Overshoot, Arc, Secondary action] }
+    - { name: Speed, terms: [Ease out, Ease in, Linear, Spring] }
+    - { name: Timing, terms: [Keyframe, Tween, Stagger, Jank, Onion skinning] }
+    - { name: Transitions, terms: [Transform origin, Morph, Shared element transition, Reveal] }
+    - { name: On its own, terms: [Idle animation, Marquee, Line drawing, Number ticker, Scroll-driven animation] }
+- id: visual-effects
+  name: Visual effects
+  line: "Fire, light and smoke"
+  drawing: visual-effects.svg
+  first: [Particles, Bloom, Motion blur]
+  sections:
+    - { name: Light, terms: [Bloom, Rim light, God rays, Lens flare, Additive blending, Ambient occlusion] }
+    - { name: Hits and magic, terms: [Particles, Trail, Hit flash, Dissolve, Outline, Heat haze] }
+    - { name: Lens, terms: [Motion blur, Vignette, Chromatic aberration, Film grain] }
+    - { name: Depth, terms: [Depth of field, Fog, Parallax] }
+    - { name: Surface, terms: [Dithering, Anti-aliasing, Normal map, Sprite sheet] }
+- id: video-editing
+  name: Video editing
+  line: How shots join
+  drawing: video-editing.svg
+  first: [J-cut, Jump cut, Match cut]
+  sections:
+    - { name: Cuts, terms: [J-cut, Jump cut, Match cut, L-cut, B-roll, Cross-cut, Smash cut, Cut on action, Cross dissolve] }
+    - { name: Shots, terms: [Rule of thirds, Establishing shot, Close-up, Dutch angle] }
+    - { name: Camera moves, terms: [Pan, Tracking shot, Rack focus] }
+    - { name: Time, terms: [Frame rate, Speed ramp] }
+    - { name: Color and text, terms: [Color grading, Lower third, Aspect ratio, Safe area, Chroma key] }
+- id: programming
+  name: Programming
+  line: How code behaves
+  drawing: programming.svg
+  first: [Idempotent, Debounce, Race condition]
+  sections:
+    - { name: Timing, terms: [Debounce, Race condition, Throttle, Timeout, Retry, Lock] }
+    - { name: Requests, terms: [Idempotent, API, Webhook, Rate limit, Cache, Queue, Optimistic update, Pagination] }
+    - { name: Data, terms: [Database index, Foreign key, Migration, Transaction] }
+    - { name: Safety, terms: [Environment variable, Authorization, SQL injection, Row level security] }
+    - { name: Changing code, terms: [Edge case, Refactor, Rollback] }
+- id: sound
+  name: Sound
+  line: What people hear
+  drawing: sound.svg
+  first: [Ducking, Crossfade, Reverb]
+  sections:
+    - { name: Space, terms: [Reverb, Echo, Panning, Ambience] }
+    - { name: Volume, terms: [Ducking, Crossfade, Fade out, Normalization, Compression, Clipping, Noise gate] }
+    - { name: Tone, terms: [Low-pass filter, High-pass filter, EQ] }
+    - { name: Voice, terms: [Plosive, De-esser] }
+    - { name: Building effects, terms: [Attack, Layering, Pitch variation, Loop, Riser, Stinger, Adaptive music] }

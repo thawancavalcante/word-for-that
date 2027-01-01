@@ -1,0 +1,26 @@
+name: Grayboxing
+kind: noun
+aliases: [greyboxing, blockout, blockmesh]
+definition: Testing a level with plain blocks before making the art.
+says:
+  - The art is done, and the jump is too wide.
+  - After each change, we draw the level again.
+  - I want to try the level before we draw it.
+search: [test a level before drawing it, level made of simple boxes, rough version of a level]
+prompt: >-
+  Start with **grayboxing**: build the level from plain gray blocks in
+  their final size, and let me play it with the real movement of the character.
+  No art yet. Keep every block easy to move.
+demo: grayboxing
+adjust:
+  - Doors feel too narrow? Ask for doors at least two characters wide.
+  - Walls feel too low? Ask for walls twice as high as the character.
+watch:
+  - { title: Blocks in the wrong size, text: "If the blocks do not have their final size, a jump that works in the test can fail in the finished level." }
+  - { title: Being afraid to delete, text: "Plain blocks are quick to make. If a part of the level does not work, throw it away and try another one." }
+related:
+  - { name: Tilemap }
+  - { name: Procedural generation }
+sources:
+  - https://book.leveldesignbook.com/process/blockout
+  - https://dev.epicgames.com/documentation/en-us/fortnite/greyboxing-in-unreal-editor-for-fortnite

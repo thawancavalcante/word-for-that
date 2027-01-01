@@ -1,0 +1,28 @@
+name: Echo
+kind: noun
+aliases: [delay]
+definition: A copy of the sound that comes back late enough to be heard on its own.
+says:
+  - He shouts into the canyon and nothing comes back.
+  - I want the last word to repeat and get quieter.
+  - The mountains should answer when she calls.
+search: [sound that repeats, voice coming back from a mountain, shout in a canyon]
+prompt: >-
+  Add an **echo** to this sound: play a copy of it after **{value}**, then two
+  more with the same wait between them, each half as loud as the one before.
+  Keep the first sound clear, and leave silence between the copies.
+control: { label: Echo, min: 50, max: 800, step: 50, default: 400, unit: ms }
+demo: echo
+adjust:
+  - The copies melt together? Ask for a longer wait between them, like 500 ms.
+  - The copies come too late? Ask for a shorter wait between them, like 250 ms.
+watch:
+  - { title: Copies that come too soon, text: "Under about 100 ms, people do not hear a copy, only a longer sound." }
+  - { title: Using it for a room, text: "An echo is a copy that you can count. For the soft blur of sound in a room, ask for reverb." }
+origin: "In a Greek myth, Echo is a nymph who can only repeat the last words of others."
+related:
+  - { name: Reverb }
+  - { name: Loop }
+sources:
+  - https://en.wikipedia.org/wiki/Echo
+  - https://docs.godotengine.org/en/stable/classes/class_audioeffectdelay.html

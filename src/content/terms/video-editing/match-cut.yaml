@@ -1,0 +1,27 @@
+name: Match cut
+kind: noun
+definition: A cut between two shots where something matches, like the shape or the movement.
+says:
+  - The two scenes don’t connect.
+  - I want the ball to turn into the moon.
+  - The change of place feels random.
+search: [graphic match, one round thing becomes another, same shape in both shots, transition between two similar objects, line up the shapes of two scenes]
+prompt: >-
+  Make a **match cut** from the ball to the moon: in the first frame of the
+  second shot, put the moon in the same place and at the same size as the ball.
+  Cut with no fade.
+demo: match-cut
+adjust:
+  - Nobody notices it? Ask for the same place and the same size in both shots.
+  - Feels forced? Ask to match the movement instead of the shape.
+watch:
+  - { title: Almost the same, text: "If the place or the size is a little off, it looks like a mistake." }
+  - { title: No reason for it, text: The two things should also be linked in the story. }
+origin: "A famous one is in the film “2001: A Space Odyssey”: a bone thrown in the air becomes a spacecraft."
+related:
+  - { name: Jump cut }
+  - { name: J-cut }
+sources:
+  - https://en.wikipedia.org/wiki/Match_cut
+  - https://www.studiobinder.com/blog/match-cuts-types-of-cuts/
+  - https://www.davidbordwell.net/blog/2011/05/25/graphic-content-ahead/

@@ -1,0 +1,27 @@
+name: Ease out
+kind: noun
+definition: A move that starts fast and slows down before it stops.
+says:
+  - The menu moves like a robot.
+  - It stops too suddenly.
+  - The panel feels slow to open.
+search: [make the movement smoother, it slides at the same speed all the way, soft landing, brake softly at the end]
+prompt: >-
+  Open the panel with **ease out**: start fast and slow down until it stops, in
+  **{value}** in total. Use the same movement for everything that enters the
+  screen.
+control: { label: Ease out, min: 100, max: 800, step: 50, default: 300, unit: ms }
+demo: ease-out
+adjust:
+  - Feels slow? Ask for a shorter time, like 200 ms.
+  - Too quick to follow? Ask for a longer time, like 500 ms.
+watch:
+  - { title: Long moves, text: "The slow ending makes a long move feel late. Keep it short for things people open often." }
+  - { title: Things that never stop, text: "A loading circle should turn at the same speed all the time." }
+related:
+  - { name: Ease in }
+  - { name: Linear }
+  - { name: Anticipation }
+sources:
+  - https://web.dev/articles/the-basics-of-easing
+  - https://web.dev/articles/choosing-the-right-easing

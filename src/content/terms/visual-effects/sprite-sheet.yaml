@@ -1,0 +1,32 @@
+name: Sprite sheet
+kind: noun
+aliases: [spritesheet, flipbook, texture atlas]
+definition: One picture with all the frames of an animation.
+says:
+  - My character slides with stiff legs.
+  - I drew a walk in one image, but it won’t move.
+  - All steps of my explosion show at once.
+search: [all drawings of a character in one image, image with rows of small drawings, play drawings one after the other, grid of walking poses]
+prompt: >-
+  Cut this **sprite sheet** into equal frames. Ask me how many rows and columns
+  it has. Show one frame at a time, in order, at **{value}** frames per second,
+  and start again after the last one. Do not let the character shift between
+  frames.
+control: { label: Frames per second, min: 2, max: 30, step: 2, default: 10, unit: none }
+demo: sprite-sheet
+adjust:
+  - The movement looks jerky? Ask for more frames per second, like 14.
+  - The movement is too fast? Ask for fewer frames per second, like 6.
+watch:
+  - { title: A wrong number of rows or columns, text: "The picture is cut in the wrong places, and you see parts of two drawings at once. Count the rows and columns, and tell the tool both numbers." }
+  - { title: Thin lines at the sides of a frame, text: "They are bits of the frame beside it in the sprite sheet. Ask for a little empty space around each frame." }
+related:
+  - { name: Particles }
+  - { name: Normal map }
+  - { name: Tilemap }
+sources:
+  - https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html
+  - https://en.wikipedia.org/wiki/Texture_atlas
+  - https://www.codeandweb.com/what-is-a-sprite-sheet
+  - https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html
+  - https://forums.solar2d.com/t/non-clamping-texture-uvs-on-sprites-edges-of-sprites-bleed-into-other-frames-with-interpolation/289095

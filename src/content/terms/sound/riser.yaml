@@ -1,0 +1,26 @@
+name: Riser
+kind: noun
+definition: A sound that climbs until something happens.
+says:
+  - The big reveal comes out of nowhere.
+  - People should feel that something is about to happen.
+  - The trailer needs tension just before the title.
+search: [sound that builds tension, sound that gets higher before a hit, build-up before the drop]
+prompt: >-
+  Add a **riser** before the big moment: one sound that gets higher and louder
+  for **{value}**. End it exactly when the moment comes, with one strong hit. Do
+  not let it get so high that it hurts. Only the few biggest events get a riser.
+control: { label: Riser, min: 0.5, max: 5, step: 0.5, default: 3, unit: s }
+demo: riser
+adjust:
+  - You feel no tension yet? Ask for a longer riser, like 4 s.
+  - The wait feels too long? Ask for a shorter riser, like 2 s.
+watch:
+  - { title: Using it for everything, text: "If every small event has one, it stops feeling special. Keep it for the biggest moments." }
+  - { title: Going too high, text: "A very high, loud sound hurts the ears. Stop the climb before that." }
+related:
+  - { name: Stinger }
+  - { name: Attack }
+sources:
+  - https://www.ableton.com/en/blog/learn-how-to-make-high-impact-sounds-for-movies-and-trailers/
+  - https://www.edmprod.com/ultimate-guide-build-ups/

@@ -1,0 +1,27 @@
+name: Tabs
+kind: noun
+aliases: [tabbed interface, tab bar]
+definition: Labels that swap what one area shows.
+says:
+  - Photos, details and reviews fight for space.
+  - Let me switch parts without leaving the page.
+  - Change only this part and keep the rest.
+search: [labels on top like paper folders, switch between parts of a page, buttons that change what is under them, sections of a profile page, row of labels that switch a panel]
+prompt: >-
+  Split this part of the page into **tabs**: one row of short labels above one
+  area. A click on a label changes only that area, and the rest of the page
+  stays. Mark the chosen label in two ways, like a color and a line, so that
+  it is clear which one is open.
+demo: tabs
+adjust:
+  - Hard to see which one is open? Ask for two signs, like a color and a line under the label.
+  - Labels do not fit? Ask for one or two words on each.
+watch:
+  - { title: Too many labels in two rows, text: "With one row on top of another, people lose track of which label is open. Keep one row and use fewer labels." }
+  - { title: Splitting what people compare, text: "Only one part shows at a time. If people must compare two, put them side by side." }
+related:
+  - { name: Accordion }
+  - { name: Segmented control }
+sources:
+  - https://www.nngroup.com/articles/tabs-used-right/
+  - https://www.w3.org/WAI/ARIA/apg/patterns/tabs/

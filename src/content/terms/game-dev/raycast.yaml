@@ -1,0 +1,31 @@
+name: Raycast
+kind: noun
+aliases: [ray casting]
+definition: An invisible line that reports the first thing it hits.
+says:
+  - The laser goes straight through the wall.
+  - The game has to know what is right in front of the player.
+  - Enemies shoot at me from behind a wall.
+search: [find what the gun points at, check if something is in the way, line of sight, how far away is the wall]
+prompt: >-
+  Use a **raycast**: send an invisible straight line from the character,
+  **{value}** up from straight ahead. Report the first thing it hits and
+  how far away it is. Ignore the character itself, and set how far the line can
+  reach.
+control: { label: Angle, min: 5, max: 60, step: 5, default: 15, unit: ° }
+demo: raycast
+adjust:
+  - The line stops at a low wall? Ask for a bigger angle, like 30°.
+  - The line goes over the thing you want to hit? Ask for a smaller angle, like 10°.
+watch:
+  - { title: Hitting yourself, text: "If the line starts inside the character, it can report the character as the first thing." }
+  - { title: A list in no order, text: "Some tools can report everything on the line, but not from near to far. If you need the first thing, ask for the closest one." }
+related:
+  - { name: Vision cone }
+  - { name: Hitbox }
+  - { name: Pathfinding }
+sources:
+  - https://docs.godotengine.org/en/stable/classes/class_raycast2d.html
+  - https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html
+  - https://docs.unity.com/en-us/engine/current/script-reference/unityengine/physics/raycast
+  - https://docs.unity.com/en-us/engine/current/script-reference/unityengine/physics/raycastall

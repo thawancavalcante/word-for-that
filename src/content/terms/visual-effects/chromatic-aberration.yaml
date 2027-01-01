@@ -1,0 +1,28 @@
+name: Chromatic aberration
+kind: noun
+aliases: [RGB split]
+definition: "Colors slide apart at sharp edges, most of all near the corners."
+says:
+  - I want red and blue edges around things.
+  - The colors don’t line up, like on a broken TV.
+  - My photo has thin colored lines along edges.
+search: [color fringing, red and blue ghost edges, glitch look]
+prompt: >-
+  Add **chromatic aberration**: slide the red, green and blue of the picture
+  apart, by **{value}** in the corners and less and less toward the middle. Keep
+  menus and text on top of it, so they stay clean.
+control: { label: Chromatic aberration, min: 0, max: 20, step: 1, default: 6, unit: px }
+demo: chromatic-aberration
+adjust:
+  - Things near the corners of the picture look doubled? Ask for less chromatic aberration, like 3 px.
+  - Nobody sees it? Ask for more chromatic aberration, like 9 px.
+watch:
+  - { title: Colors out of place in the middle, text: "If the colors slide apart by the same amount across the whole picture, faces and small things look out of focus. Ask for none in the middle." }
+  - { title: On all the time, text: "A strong one tires the eye. Use it for a short moment, like a hit, or keep it weak." }
+related:
+  - { name: Lens flare }
+  - { name: Vignette }
+sources:
+  - https://en.wikipedia.org/wiki/Chromatic_aberration
+  - https://image-engineering.de/en/resources/image-quality-factors/chromatic-aberration
+  - https://docs.unity.com/en-us/engine/6000.0/manual/post-processing-and-full-screen-effects/urp/effect-list/chromatic-aberration

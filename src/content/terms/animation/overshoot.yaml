@@ -1,0 +1,28 @@
+name: Overshoot
+kind: noun
+definition: Going a little past the end, then settling back.
+says:
+  - The menu arrives and just stops, with no life in it.
+  - It should slide a bit too far and come back.
+  - The badge lands in its corner so stiffly.
+search: [goes too far and returns, slides past the target, passes its final position]
+prompt: >-
+  Give the move a small **overshoot**: when it arrives, let it go past its end
+  point by **{value}** of the distance, then settle back, only once. Keep the
+  way back soft. Use it for playful things, not for every panel.
+control: { label: Overshoot, min: 10, max: 40, step: 5, default: 15, unit: '%' }
+demo: overshoot
+adjust:
+  - Looks like a mistake? Ask for less, like 10%.
+  - Can’t see it? Ask for more, like 20%.
+watch:
+  - { title: Serious moments, text: "An error or a payment message that slides too far feels like a joke. Keep it for things that are allowed to be fun." }
+  - { title: No time to settle, text: "The way back needs time too. If the whole move is very short, it looks like a shake." }
+related:
+  - { name: Spring }
+  - { name: Follow-through }
+  - { name: Ease out }
+sources:
+  - https://support.apple.com/guide/motion/overshoot-behavior-motn0c60c821/mac
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function
+  - https://web.dev/articles/choosing-the-right-easing
