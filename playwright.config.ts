@@ -1,12 +1,13 @@
 import { defineConfig } from '@playwright/test';
 
 const port = Number(process.env.PORT) || 4391; // set PORT to run copies of the project at the same time
+const ci = !!process.env.CI; // the computers of GitHub have few processors and no graphics card, so a figure draws much slower there
 export default defineConfig({
   testDir: 'tests/browser',
   fullyParallel: true,
-  workers: 4,
-  timeout: 15_000,
-  reporter: 'line',
+  workers: ci ? 2 : 4,
+  timeout: ci ? 60_000 : 15_000,
+  reporter: ci ? 'list' : 'line', // the list says how long each test took
   use: { baseURL: `http://127.0.0.1:${port}`, headless: true },
   projects: [
     { name: 'computer', use: { viewport: { width: 1280, height: 800 }, permissions: ['clipboard-read', 'clipboard-write'] } },
