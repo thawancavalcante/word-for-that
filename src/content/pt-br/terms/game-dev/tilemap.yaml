@@ -3,7 +3,7 @@ aliases: [tile map]
 definition: Uma fase montada com peças quadradas que se repetem.
 says:
   - Cada fase é uma imagem só, e mudar leva horas.
-  - Quero montar a fase como blocos de brinquedo.
+  - Quero montar a fase com blocos, como Lego.
   - Desenho o mesmo pedaço de chão toda hora.
 search: [fase em uma grade de quadrados, repetir os mesmos pedaços de chão, pintar a fase quadrado por quadrado, mundo 2d feito de blocos, mapa de quadradinhos, montar cenário com peças, tileset]
 prompt: >-

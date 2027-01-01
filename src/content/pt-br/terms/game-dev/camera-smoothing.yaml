@@ -1,20 +1,18 @@
 from: "fbba6f6d"
 aliases: [camera lag, lerp smoothing]
-definition: A câmera desliza atrás do jogador, em vez de ficar grudada nele.
+definition: A câmera desliza atrás do personagem, em vez de ficar grudada nele.
 says:
   - A tela inteira pula junto com ele.
   - A imagem parece colada no meu personagem.
   - Ele vira para o outro lado e a tela dá um tranco.
 search: [câmera muito dura, câmera seguir o personagem com suavidade, tela sobe e desce a cada pulo, câmera com atraso, suavizar a câmera, câmera travada no jogador]
 prompt: >-
-  Adicione **camera smoothing**: a câmera segue o jogador com cerca de
-  **{value}** de atraso, rápida quando está longe e mais lenta quando chega
-  perto. O jogador nunca pode sair da tela.
+  Adicione **camera smoothing**: a câmera segue o personagem com uns **{value}** de atraso, rápida de longe e lenta de perto. Ele nunca pode sair da tela.
 control: Camera smoothing
 adjust:
   - A tela ainda dá um tranco a cada pulo? Peça mais camera smoothing, como 400 ms.
-  - O jogador chega perto demais da borda da tela? Peça menos camera smoothing, como 150 ms.
+  - O personagem chega perto demais da borda da tela? Peça menos camera smoothing, como 150 ms.
 watch:
   - { title: Esconder o que vem pela frente, text: "Quando um personagem grande anda rápido, a câmera fica para trás, e o jogador não vê o que está por vir." }
   - { title: Enjoo, text: "Uma câmera que se mexe sozinha faz algumas pessoas passarem mal. Deixe o jogador desligar o efeito." }
-origin: “Lerp”, em “lerp smoothing”, é a forma curta de “linear interpolation”, ou interpolação linear.
+origin: “Lerp”, em “lerp smoothing”, é a forma curta de “linear interpolation”, que é calcular os pontos entre um lugar e outro.

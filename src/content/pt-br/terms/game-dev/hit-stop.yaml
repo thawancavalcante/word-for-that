@@ -8,8 +8,7 @@ says:
 search: [soco sem impacto, ataque parece mole, congelar quando acerta, pausa no golpe, jogo para um instante quando bate, golpe sem peso]
 prompt: >-
   Adicione **hit stop** ao ataque: quando o golpe acertar, congele quem atacou e
-  quem foi atingido por **{value}**, e depois continue. A música e a interface
-  não param.
+  quem foi atingido por **{value}**, e depois continue. A música e os menus não param.
 control: Hit stop
 adjust:
   - A luta parece travada? Peça um hit stop mais curto, como 50 ms.

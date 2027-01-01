@@ -1,6 +1,6 @@
 from: "82427acc"
 aliases: [camera shake]
-definition: Um tranco rápido da câmera que faz o impacto parecer mais forte.
+definition: Um tremor rápido da câmera que faz o impacto parecer mais forte.
 says:
   - A explosão parece fraca.
   - Ele cai no chão e não tem peso nenhum.
@@ -15,5 +15,5 @@ adjust:
   - Dá tontura? Peça menos screen shake, como 4 px.
   - Quase não dá para notar? Peça mais, como 14 px.
 watch:
-  - { title: Tremer por tudo, text: "Se a tela também treme com coisas pequenas, a grande deixa de parecer grande." }
+  - { title: Tremer por tudo, text: "Se a tela também treme com coisas pequenas, a explosão deixa de parecer forte." }
   - { title: Enjoo, text: "Algumas pessoas passam mal, então deixe o jogador diminuir ou desligar o tremor." }

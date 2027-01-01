@@ -15,4 +15,4 @@ adjust:
   - O jogador passa direto por partes da fase? Peça um dash mais curto, como 80 px.
 watch:
   - { title: Voar, text: "Se o personagem puder repetir o dash no ar quantas vezes quiser, nenhum buraco vai ser um problema para ele." }
-  - { title: O tamanho do personagem, text: "100 px é longe para um personagem pequeno e perto para um grande. Teste a distância no seu jogo." }
+  - { title: O tamanho do personagem, text: "100 px é muito para um personagem pequeno e pouco para um grande. Teste a distância no seu jogo." }

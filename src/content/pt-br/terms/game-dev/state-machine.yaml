@@ -11,7 +11,7 @@ prompt: >-
   um modo, como ronda ou caça ao jogador. Para cada modo, liste o que faz o inimigo
   passar para outro. Enquanto eu testo, mostre o modo em cima da cabeça dele.
 adjust:
-  - O inimigo nunca para de perseguir? Peça uma regra que encerre a perseguição, como perder o jogador de vista.
+  - O inimigo nunca sai da caça? Peça uma regra que encerre a caça, como perder o jogador de vista.
   - O inimigo troca de modo toda hora? Peça que ele fique em cada modo por pelo menos meio segundo.
 watch:
   - { title: Um liga e desliga para cada modo, text: "Se “está pulando” e “está escalando” são dois valores separados, os dois podem ficar ligados. Guarde um valor só: o nome do modo atual." }

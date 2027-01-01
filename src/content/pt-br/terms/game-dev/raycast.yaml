@@ -3,7 +3,7 @@ aliases: [ray casting]
 definition: Uma linha invisível que avisa qual é a primeira coisa em que ela bate.
 says:
   - O laser atravessa a parede.
-  - O jogo precisa saber o que há na frente dele.
+  - O jogo tem que saber o que está na minha frente.
   - O inimigo atira em mim de trás da parede.
 search: [tiro atravessa a parede, saber para onde a arma aponta, ver se tem algo no caminho, linha de visão, distância até a parede, mira a laser, detectar o que está na frente]
 prompt: >-
@@ -13,7 +13,7 @@ prompt: >-
   linha.
 control: Ângulo
 adjust:
-  - A linha para em um muro baixo? Peça um ângulo maior, como 30°.
+  - A linha para em uma parede baixa? Peça um ângulo maior, como 30°.
   - A linha passa por cima do que você quer acertar? Peça um ângulo menor, como 10°.
 watch:
   - { title: Bater em si mesmo, text: "Se a linha começa dentro do personagem, a primeira coisa que ela encontra pode ser ele mesmo." }

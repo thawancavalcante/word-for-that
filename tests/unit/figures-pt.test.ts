@@ -104,4 +104,4 @@ test('a figure draws and measures its labels in Portuguese', async () => {
     for (const text of portuguese.drawn) expect(all(english.drawn), demo).toContain(text);
     expect(portuguese.said, 'the page translates what a figure says').toEqual(english.said);
   }
-});
+}, 60_000); // four whole figures, twice

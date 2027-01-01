@@ -1,6 +1,6 @@
 from: "9e2959eb"
 aliases: [grace period]
-definition: Um instante depois de sair da beirada em que o pulo ainda vale.
+definition: Por um instante depois de sair da beirada, o pulo ainda vale.
 says:
   - Eu aperto pular na beirada e ele cai.
   - O pulo parece injusto.
@@ -17,4 +17,4 @@ adjust:
 watch:
   - { title: Pulo duplo de graça, text: "Se esse tempo também contar depois de um pulo, o jogador ganha um segundo pulo no ar." }
   - { title: Andar no ar, text: "Com um tempo longo demais, dá para ver o personagem pulando do nada. O comum é entre 100 e 200 ms." }
-origin: O nome vem do coiote do desenho animado, que passa correndo do penhasco e fica um instante parado no ar antes de cair.
+origin: O nome vem do coiote do desenho animado, que corre para além da beira do penhasco e fica um instante parado no ar antes de cair.

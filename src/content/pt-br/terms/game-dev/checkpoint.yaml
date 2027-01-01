@@ -15,7 +15,7 @@ adjust:
   - Perder não faz diferença nenhuma? Peça menos checkpoints.
 watch:
   - { title: Nenhum sinal, text: "Se nada muda quando o jogador passa por um checkpoint, ele não sabe de onde vai recomeçar." }
-  - { title: Confundir com salvar o jogo, text: "O checkpoint pode sumir quando você fecha o jogo. Se o jogador precisa continuar outro dia, peça também para salvar." }
+  - { title: Confundir com salvar o jogo, text: "O checkpoint pode sumir quando o jogo é fechado. Se o jogador precisa continuar outro dia, peça também para salvar." }
 related:
   Difficulty curve: Como o desafio cresce enquanto o jogador melhora.
   Risk and reward: Um prêmio maior para uma escolha mais perigosa.

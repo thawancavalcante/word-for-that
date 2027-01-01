@@ -1,8 +1,8 @@
 from: "e31aef3e"
 aliases: [delta, dt, frame time]
-definition: O tempo entre duas imagens do jogo, para a velocidade ser igual em todo PC.
+definition: O tempo entre duas imagens do jogo, usado para manter a velocidade igual.
 says:
-  - Meu jogo ficou rápido demais no PC novo.
+  - Meu jogo ficou rápido demais no computador novo.
   - No meu notebook velho, ele anda devagar.
   - Troquei de monitor e o jogo ficou mais rápido.
 search: [velocidade muda de um computador para outro, mesma velocidade em todo pc, jogo acelerado no pc novo, jogo lento no pc fraco, multiplicar movimento pelo tempo, fps muda a velocidade do jogo, segundos desde o último quadro]

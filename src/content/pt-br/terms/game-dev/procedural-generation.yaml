@@ -7,11 +7,10 @@ says:
   - Não tenho tempo de fazer cem mapas na mão.
 search: [fases aleatórias, mapa infinito, jogo que cria as próprias fases, masmorra diferente a cada partida, mundo gerado por código, mapa aleatório, gerador de fases]
 prompt: >-
-  Crie fases com **procedural generation**: por regras, não à mão. Cada partida
-  ganha uma nova, que dá para terminar. Mostre a seed, o número que a repete.
+  Crie fases com **procedural generation**: por regras, não à mão. Toda partida ganha uma fase nova, que dá para vencer. Mostre a seed, o número dela.
 adjust:
   - O jogador fica preso em algumas fases? Peça uma checagem de que toda fase pode ser terminada.
-  - Depois de um tempo, as fases parecem iguais? Peça mais tipos de peças e de salas.
+  - Depois de um tempo, as fases parecem iguais? Peça salas e peças mais variadas.
 watch:
   - { title: Deixar tudo na sorte, text: "Só na sorte, um buraco pode sair largo demais para pular. As regras dizem o que pode, e a sorte só escolhe entre essas opções." }
   - { title: Nenhum lugar marcante, text: "Regras não sabem o que torna um lugar especial. Monte à mão os lugares mais importantes." }

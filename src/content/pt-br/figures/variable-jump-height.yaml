@@ -1,7 +1,7 @@
 "Two jumps side by side. On the left the jump button is tapped, on the right it is held. With variable jump height the tap gives a small hop and the hold a high jump. Without it, both jumps are equally high.": "Dois pulos lado a lado. À esquerda, o botão de pular recebe um toque rápido. À direita, ele fica apertado. Com variable jump height, o toque dá um pulinho, e segurar o botão dá um pulo alto. Sem isso, os dois pulos têm a mesma altura."
 "Variable jump height": "Variable jump height"
 "At # ms, holding the button adds nothing: both jumps are the same small hop.": "Com # ms, segurar o botão não muda nada: os dois pulos são o mesmo pulinho."
-"When the button is held for # ms, the coyote jumps # times as high as with a tap.": "Com o botão apertado por # ms, o pulo tem #× a altura de um toque rápido."
+"When the button is held for # ms, the coyote jumps # times as high as with a tap.": "Com o botão apertado por # ms, o pulo tem #× a altura do pulinho de um toque rápido."
 "That looks more like flying.": "Já parece que ele está voando."
 "Without it, every jump has the same height, even with a quick tap.": "Sem isso, todo pulo tem a mesma altura, mesmo com um toque rápido."
 "tap": "toque"

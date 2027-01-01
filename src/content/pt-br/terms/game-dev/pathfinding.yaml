@@ -3,7 +3,7 @@ aliases: [path finding]
 definition: Achar um caminho que desvia do que está na frente.
 says:
   - O inimigo anda contra a parede e fica preso.
-  - Ele não consegue dar a volta no muro sozinho.
+  - Ele não consegue dar a volta na parede sozinho.
   - Eu clico em um lugar e eles não sabem chegar lá.
 search: [inimigo preso na parede, desviar de obstáculos, caminho mais curto até o alvo, busca de caminho, achar a saída do labirinto, inimigo não consegue me alcançar, fazer o inimigo contornar o muro]
 prompt: >-

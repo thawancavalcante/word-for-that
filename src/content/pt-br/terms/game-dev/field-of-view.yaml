@@ -16,4 +16,4 @@ adjust:
   - As coisas perto das bordas parecem esticadas? Peça um field of view menor, como 60°.
 watch:
   - { title: "Mesmo número, imagem diferente", text: "Algumas ferramentas medem o ângulo da esquerda para a direita, outras de cima para baixo. Diga qual dos dois você quer." }
-  - { title: Sem opção para o jogador, text: "Se o ângulo não combina com a distância entre a pessoa e a tela, ela pode passar mal. Deixe o jogador mudar." }
+  - { title: Sem opção para o jogador, text: "Se o ângulo não combina com a distância entre a pessoa e a tela, essa pessoa pode passar mal. Deixe o jogador mudar o ângulo." }

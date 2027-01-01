@@ -1,6 +1,6 @@
 from: "dca12bb5"
 aliases: [input buffering]
-definition: O pulo apertado pouco antes de tocar o chão ainda vale.
+definition: Apertar pular pouco antes de o personagem chegar ao chão ainda vale.
 says:
   - Aperto pular quase no chão e ele não pula.
   - Preciso esperar o pé tocar o chão para subir.
