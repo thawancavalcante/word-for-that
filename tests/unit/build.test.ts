@@ -1,6 +1,6 @@
 import { spawnSync } from 'node:child_process';
 import { copyFileSync, cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { expect, test } from 'vitest';
 
 const GOOD = readFileSync('src/content/terms/programming/idempotent.yaml', 'utf8').replace(/^related:[^]*?(?=^\S)/m, '');
@@ -13,7 +13,7 @@ function build(files: Record<string, string>) {
     for (const file of ['astro.config.mjs', 'package.json', 'tsconfig.json']) copyFileSync(file, `${root}/${file}`);
     cpSync('src', `${root}/src`, { recursive: true, filter: (path) => !path.replaceAll('\\', '/').endsWith('src/content/terms') });
     for (const [file, text] of Object.entries({ 'terms/programming/idempotent.yaml': GOOD, ...files })) {
-      mkdirSync(`${root}/src/content/${file}/..`, { recursive: true });
+      mkdirSync(dirname(`${root}/src/content/${file}`), { recursive: true });
       writeFileSync(`${root}/src/content/${file}`, text);
     }
     const { status, stdout, stderr } = spawnSync(process.execPath, [resolve('node_modules/astro/bin/astro.mjs'), 'build'], { cwd: root, encoding: 'utf8', env: { ...process.env, NODE_ENV: 'production', ASTRO_TELEMETRY_DISABLED: '1' } });

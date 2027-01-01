@@ -34,6 +34,8 @@
 .cover::after { content: ""; position: absolute; z-index: 1; inset: 0; }
 .cover:focus-visible { outline: none; }
 .cover:focus-visible::after { outline: 3px solid; outline-offset: -3px; }
+/* Without this, Linux rounds the width of each letter, so a line can break earlier and push the Copy button below the first screen. */
+html { text-rendering: geometricPrecision; }
 html:not(.js) .needs-js { display: none; }
 [hidden] { display: none !important; }
 
