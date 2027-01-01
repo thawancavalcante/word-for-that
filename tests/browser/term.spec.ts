@@ -475,6 +475,7 @@ for (const term of chosenTerms) {
         } else await press(page, '#on', info.project.name);
         await expect(on).toHaveAttribute('aria-checked', 'true');
         await expect(page.locator('.ctl')).not.toHaveAttribute('data-off');
+        await expect.poll(() => on.evaluate((el) => el.matches(':active')), 'the tap is over').toBe(false); // the browser drops a Space that comes within 0.15 s of a tap
         await on.focus();
         await page.keyboard.press('Space');
         await expect(on).toHaveAttribute('aria-checked', 'false');
