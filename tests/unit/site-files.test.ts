@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import config from '../../astro.config.mjs';
-import { SITE_URL } from '../../src/config';
+import { REPO_URL, SITE_URL } from '../../src/config';
 
 const read = (file: string) => readFileSync(file, 'utf8');
 
@@ -32,4 +32,11 @@ test('every link in the README goes to a page or a file that is there, and the w
   const topics = links.filter(({ to }) => to.startsWith(`${SITE_URL}/`) && to.split('/').length === 4).map(({ to }) => to.split('/')[3]);
   expect(topics).toEqual([...read('src/content/topics.yaml').matchAll(/^- id: (\S+)/gm)].map(([, id]) => id));
   for (const { to } of links.filter(({ to }) => !/^https?:/.test(to))) expect(existsSync(to), to).toBe(true);
+});
+
+test('the guides send people to the same repo as the site', () => {
+  for (const file of ['CONTRIBUTING.md', '.github/ISSUE_TEMPLATE/config.yml']) {
+    const repos = [...read(file).matchAll(/https:\/\/github\.com\/[\w-]+\/word-for-that/g)].map(([repo]) => repo);
+    expect(new Set(repos.filter((repo) => !repo.includes('/YOUR-NAME/'))), file).toEqual(new Set([REPO_URL]));
+  }
 });
