@@ -13,13 +13,13 @@ prompt: >-
   deles para mim.
 code:
   without: |-
-    // a regra do imposto aparece duas vezes
+    // a regra do imposto se repete
     mug = 10 + 10 * 0.2
     hat = 20 + 20 * 0.2
     show(mug, hat)
     // resultado: $12 e $24
   with: |-
-    // a regra do imposto fica em um lugar só
+    // a regra do imposto, uma vez só
     tax(price) = price * 0.2
     mug = 10 + tax(10)
     hat = 20 + tax(20)
