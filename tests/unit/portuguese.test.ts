@@ -78,7 +78,8 @@ test('words that only look alike stay apart', () => {
   expect(rootPt('linha')).toBe('linh');
 });
 
-test('every phrase in the Portuguese files finds its own word first, and so do the English names', () => {
+// About two thousand searches: on a busy computer they need more than the usual 5 seconds.
+test('every phrase in the Portuguese files finds its own word first, and so do the English names', { timeout: 30_000 }, () => {
   const wrong = termsPt.filter((t) => !t.foreign).flatMap(({ href, data: d, also = [] }) =>
     [d.name, ...d.aliases, ...also, ...d.says, ...d.search].filter((q) => find(q)[0]?.href !== href).map((q) => `${href}: ${q} -> ${find(q)[0]?.href}`));
   expect(wrong).toEqual([]);

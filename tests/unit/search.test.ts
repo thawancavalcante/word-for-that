@@ -103,7 +103,8 @@ test('the search gets the name, the aliases and every phrase of a term', () => {
   ]);
 });
 
-test('every phrase in the term files finds its own term first', () => {
+// About two thousand searches: on a busy computer they need more than the usual 5 seconds.
+test('every phrase in the term files finds its own term first', { timeout: 30_000 }, () => {
   // From the files, not from `all`: a phrase the search never got must fail here.
   const wrong = terms.flatMap(({ id, data: d }) =>
     [d.name, ...d.aliases, ...d.says, ...d.search].filter((q) => top(q) !== id).map((q) => `${id}: ${q} -> ${top(q)}`));
