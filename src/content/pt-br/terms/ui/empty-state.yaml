@@ -1,0 +1,20 @@
+from: "6715db4f"
+aliases: [estado vazio]
+definition: O que a página mostra quando ainda não há nada nela.
+says:
+  - Quem entra pela primeira vez vê uma página em branco.
+  - As pessoas criam a conta e não sabem o que fazer.
+  - Sem nenhum item, parece que quebrou.
+search: [lista sem nada dentro, o que mostrar antes do primeiro item, caixa de entrada vazia, tela de nenhum resultado, página vazia para usuário novo, mensagem quando não tem nada]
+prompt: >-
+  Crie o **empty state** da lista de projetos: diga o que vai aparecer ali e coloque
+  um botão para criar o primeiro projeto. Escreva outra mensagem para a busca que
+  não encontra nada.
+adjust:
+  - As pessoas ainda não sabem o que fazer? Peça um botão só, com o primeiro passo escrito nele.
+  - Parece um erro? Peça uma frase que diga o que vai aparecer ali.
+watch:
+  - { title: Uma mensagem para tudo, text: "“Nada ainda”, “nada encontrado” e “carregando” são três casos diferentes. Escreva uma mensagem para cada um." }
+  - { title: Texto demais, text: Uma frase e um botão bastam. }
+related:
+  Onboarding: Os primeiros passos que apresentam o app a quem acabou de chegar.

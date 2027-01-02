@@ -1,0 +1,19 @@
+from: "05d6293f"
+aliases: [ponto de quebra]
+definition: A largura da janela em que a página se reorganiza.
+says:
+  - No celular, as colunas ficam finas demais.
+  - Minha página fica toda torta na tela pequena.
+  - No celular, quero uma coluna embaixo da outra.
+search: [site não fica bom no celular, três colunas que viram uma, media query, layout responsivo, mudar o layout na tela pequena, adaptar a página para celular, tamanho de tela em que o site muda]
+prompt: >-
+  Coloque um **breakpoint** em **{value}** de largura da janela. A partir dessa
+  largura, deixe as partes da página lado a lado. Abaixo dela, uma embaixo da
+  outra. Ninguém deve precisar rolar a página para o lado.
+control: Breakpoint
+adjust:
+  - As colunas já estão finas demais antes de mudar? Peça um breakpoint maior, como 850 px.
+  - Uma coluna larga onde caberiam três? Peça um breakpoint menor, como 650 px.
+watch:
+  - { title: Um breakpoint para cada modelo de celular, text: "Há tamanhos de tela demais para acompanhar. Vá estreitando a janela e veja onde a sua página começa a ficar ruim. Essa é a largura certa." }
+  - { title: Confundir os dois sentidos, text: "Programadores também usam essa palavra para a linha do código em que o programa faz uma pausa, para eles olharem o que acontece ali. Diga que você fala do layout, a organização da página." }

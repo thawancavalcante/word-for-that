@@ -1,0 +1,18 @@
+from: "07f0c6e1"
+definition: Um corte que pula parte de um plano (trecho gravado de uma vez).
+says:
+  - Ele demora demais para chegar ao ponto.
+  - As pausas deixam o vídeo lento.
+  - Quero rápido, igual a vídeo de YouTube.
+search: [tirar os silêncios, cortar as pausas da fala, tirar os ééé e os hum, deixar o vídeo mais dinâmico, edição de youtuber, remover silêncio automático, corte no mesmo plano]
+prompt: >-
+  Edite a fala com **jump cut**: tire toda pausa maior que **{value}** e junte os
+  pedaços. Nunca corte no meio de uma palavra.
+control: Maior pausa que fica
+adjust:
+  - Ficou corrido demais? Peça para manter pausas mais longas, como 0,8 s.
+  - Ainda está lento? Peça para manter só as bem curtas, como 0,2 s.
+watch:
+  - { title: Sem tempo para respirar, text: "Uma pausa antes de uma frase importante dá mais força a ela. Essa você mantém." }
+  - { title: O pulo aparece, text: "Todo mundo percebe cada corte. Para esconder um deles, mostre outra imagem por cima." }
+origin: Ficou famoso com o filme “Acossado”, de 1960.

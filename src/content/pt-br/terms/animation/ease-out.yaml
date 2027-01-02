@@ -1,0 +1,17 @@
+from: "72e1a448"
+definition: Movimento que começa rápido e vai freando até parar.
+says:
+  - O menu se mexe como um robô.
+  - Ele para de um jeito muito brusco.
+  - O painel parece lento para abrir.
+search: [deixar o movimento mais suave, frear devagar no final, desacelerar antes de parar, chegada suave, painel desliza sempre na mesma velocidade, animação do menu muito seca, entrar rápido e ir perdendo velocidade]
+prompt: >-
+  Abra o painel com **ease out**: comece rápido e vá freando até parar, em
+  **{value}** no total. Use o mesmo movimento em tudo o que entra na tela.
+control: Ease out
+adjust:
+  - Parece lento? Peça um tempo menor, como 200 ms.
+  - Rápido demais para acompanhar? Peça um tempo maior, como 500 ms.
+watch:
+  - { title: Movimentos longos, text: "O final lento faz um movimento longo parecer atrasado. Use um tempo curto no que as pessoas abrem toda hora." }
+  - { title: O que nunca para, text: "Um círculo de carregamento deve girar sempre na mesma velocidade." }

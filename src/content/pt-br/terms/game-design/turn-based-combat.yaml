@@ -1,0 +1,20 @@
+from: "a5063bf3"
+aliases: [combate por turnos]
+definition: Luta em que cada lado espera a sua vez de agir.
+says:
+  - Todo mundo ataca junto e vira um caos.
+  - Quero tempo para pensar antes de escolher.
+  - Ganha quem toca na tela mais rápido, e só.
+search: [cada um ataca na sua vez, minha vez e depois a do inimigo, escolher o ataque em um menu, luta que não depende de reflexo, batalha de rpg antigo, luta sem pressa]
+prompt: >-
+  Use **turn-based combat**: só um personagem age por vez. Mostre de quem é a vez e
+  quem vem depois. Dê ao jogador tempo sem limite para atacar, defender ou usar um
+  item.
+adjust:
+  - As lutas demoram demais? Peça animações de ataque mais rápidas e menos inimigos em cada luta.
+  - A escolha é sempre a mesma? Peça inimigos que sejam fracos contra ataques diferentes.
+watch:
+  - { title: Esperas longas, text: "Se muitos inimigos agem um depois do outro, com animações lentas, o jogador passa a luta só assistindo." }
+  - { title: Menu com uma resposta só, text: "Se um ataque é sempre o melhor, esperar a vez só deixa a luta mais longa." }
+related:
+  Real-time combat: Todos podem agir a qualquer momento, e o tempo não para.

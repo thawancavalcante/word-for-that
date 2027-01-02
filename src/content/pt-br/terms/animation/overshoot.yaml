@@ -1,0 +1,18 @@
+from: "3378003a"
+definition: Passar um pouco do ponto final e depois voltar para ele.
+says:
+  - O menu chega e só para, sem vida nenhuma.
+  - Ele devia deslizar um pouco além e voltar.
+  - O selo chega ao canto de um jeito muito duro.
+search: [passa do ponto e volta, ir além do lugar e voltar, animação sem graça na chegada, passar do alvo, menu chega duro, desliza demais e corrige]
+prompt: >-
+  Dê ao movimento um pequeno **overshoot**: na chegada, ele passa do ponto final em
+  **{value}** da distância e volta, uma vez só. A volta é suave. Use em coisas
+  divertidas, não em todo painel.
+control: Overshoot
+adjust:
+  - Parece um erro? Peça menos, como 10%.
+  - Não dá para ver? Peça mais, como 20%.
+watch:
+  - { title: Momentos sérios, text: "Uma mensagem de erro ou de pagamento que desliza além do ponto final parece piada. Use só no que pode ser divertido." }
+  - { title: Sem tempo para voltar, text: "A volta também precisa de tempo. Se o movimento todo for muito curto, parece um tremor." }

@@ -1,0 +1,19 @@
+from: "24ddbf8d"
+aliases: [rate limiting, limite de requisições]
+definition: O servidor recusa quem faz requisições (pedidos) demais em pouco tempo.
+says:
+  - Um visitante deixa o site lento para todos.
+  - O serviço me bloqueia e depois volta.
+  - Um robô testa mil senhas no meu login.
+search: [too many requests, erro 429, impedir uma pessoa de usar demais o servidor, bloquear quem envia demais para o meu servidor, limitar acessos por minuto, proteger o site de robôs]
+prompt: >-
+  Adicione um **rate limit** ao servidor: no máximo **{value}** requisições por
+  minuto de cada pessoa. Recuse o resto com o erro 429 (requisições demais) e diga
+  quando tentar de novo. Depois desse tempo, volte a aceitar.
+control: Rate limit
+adjust:
+  - Visitantes normais são recusados? Peça um rate limit mais alto, como 20.
+  - Um visitante ainda envia demais? Peça um rate limit mais baixo, como 8.
+watch:
+  - { title: Enviar de novo na mesma hora, text: "Se um servidor recusa o seu app, insistir sem parar não adianta. Espere antes, e um pouco mais a cada vez." }
+  - { title: Confundir com throttle, text: "No rate limit, quem recusa é o servidor. No throttle, é o seu próprio app que envia menos vezes." }

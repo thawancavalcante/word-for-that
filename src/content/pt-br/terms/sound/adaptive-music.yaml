@@ -1,0 +1,19 @@
+from: "3e4e1160"
+aliases: [dynamic music, música adaptativa, música dinâmica]
+definition: Música que muda de acordo com o que acontece no jogo.
+says:
+  - Toda luta tem a mesma música calma.
+  - A música tinha que ficar tensa perto do inimigo.
+  - A luta acaba e a música continua agitada.
+search: [música interativa, música que reage ao jogador, música de batalha quando o inimigo aparece, trilha que muda com o perigo, música mais intensa na luta, trilha sonora que acompanha a ação]
+prompt: >-
+  Use **adaptive music**: uma melodia calma toca sempre, a bateria entra quando um
+  inimigo está perto, e outra melodia, quando ele chega muito perto. As três começam
+  juntas, e só o volume muda. Passado o perigo, baixe as duas extras até sumirem.
+adjust:
+  - As mudanças chamam atenção demais? Peça que a bateria e a segunda melodia entrem mais devagar.
+  - O perigo ainda parece pequeno? Peça a bateria mais alta quando há um inimigo perto.
+watch:
+  - { title: Uma música nova de repente, text: "Se a música calma para e a de batalha começa, dá para ouvir o corte. Passe de uma para a outra aos poucos, ou acrescente sons à música que já está tocando." }
+  - { title: Bateria que entra a qualquer momento, text: "Ela pode ficar fora do ritmo da melodia. Deixe a bateria tocando sem som desde o começo, ou faça com que ela espere a próxima batida." }
+origin: Muita gente aponta como origem o jogo Space Invaders, de 1978, em que a música acelera durante a partida.

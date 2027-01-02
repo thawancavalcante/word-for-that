@@ -1,0 +1,20 @@
+from: "141b8515"
+aliases: [dica de ferramenta]
+definition: Um texto bem curto que explica algo quando você para o mouse em cima.
+says:
+  - Não sei o que esses ícones querem dizer.
+  - Só clicando eu descubro o que o botão faz.
+  - Diga o que ele faz antes de eu clicar.
+search: [texto que aparece quando passa o mouse, nomezinho embaixo do mouse, explicar o ícone, balãozinho de ajuda, legenda do botão, mostrar o que o ícone faz]
+prompt: >-
+  Dê a cada botão de ícone um **tooltip**: um texto de uma a três palavras que
+  aparece junto dele quando o mouse para ali por **{value}** ou quando o teclado chega
+  ao botão. Ele some quando o mouse sai ou com a tecla Esc. Não coloque botões nem
+  links dentro.
+control: Tooltip
+adjust:
+  - Os textos piscam quando o mouse só passa por cima? Peça uma espera maior, como 800 ms.
+  - Demora para aparecer? Peça uma espera menor, como 300 ms.
+watch:
+  - { title: Esconder o que é importante, text: "As regras de uma senha, por exemplo, têm que ficar na página o tempo todo, não só quando alguém para o mouse ali." }
+  - { title: Dizer a mesma coisa duas vezes, text: "Se o botão já diz Salvar, um texto que diz Salvar não ajuda em nada. Use onde só há um ícone." }

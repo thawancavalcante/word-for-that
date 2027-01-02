@@ -1,0 +1,19 @@
+from: "6447b565"
+definition: Um som que vai subindo até alguma coisa acontecer.
+says:
+  - A grande revelação vem do nada.
+  - Quero que dê para sentir que algo vai acontecer.
+  - Falta tensão no trailer logo antes do título.
+search: [som que cria tensão, som que sobe antes do impacto, som de suspense antes da revelação, subida antes do drop, som crescente de trailer, preparar a entrada da batida]
+prompt: >-
+  Adicione um **riser** antes do grande momento: um som que fica mais agudo e mais
+  alto por **{value}**. Termine exatamente quando o momento chegar, com uma batida
+  forte. Não deixe o som tão agudo que machuque. Use riser só nos momentos mais
+  importantes.
+control: Riser
+adjust:
+  - Ainda não dá tensão? Peça um riser mais longo, como 4 s.
+  - A espera parece longa demais? Peça um riser mais curto, como 2 s.
+watch:
+  - { title: Usar em tudo, text: "Se cada evento pequeno tem um, ele deixa de ser especial. Guarde para os maiores momentos." }
+  - { title: Subir demais, text: "Um som muito agudo e alto machuca o ouvido. Pare a subida antes disso." }

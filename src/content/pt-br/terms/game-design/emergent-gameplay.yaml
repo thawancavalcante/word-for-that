@@ -1,0 +1,18 @@
+from: "1fee2c58"
+aliases: [emergence, jogabilidade emergente]
+definition: Regras simples que, juntas, criam o que ninguém planejou.
+says:
+  - Toda luta sai exatamente como eu escrevi.
+  - O jogador só faz o que eu planejei.
+  - No meu mundo, uma coisa não afeta a outra.
+search: [fogo que se espalha, jogador inventa a própria solução, coisas que reagem entre si, momentos inesperados no jogo, regras que se combinam, mundo que reage]
+prompt: >-
+  Crie **emergent gameplay**: poucas regras, como fogo que queima grama, valendo
+  para tudo no jogo. Não programe as misturas. Liste as que deixam o jogo fácil
+  demais.
+adjust:
+  - Nada surpreende? Peça que cada regra valha para mais tipos de coisa.
+  - Caos demais para acompanhar? Peça menos regras, e efeitos fáceis de ver.
+watch:
+  - { title: Um truque que vence tudo, text: "Os jogadores vão achar misturas em que você não pensou. Se uma delas ganha toda luta, ninguém joga de outro jeito." }
+  - { title: Surpresa que alguém escreveu, text: "Se você escreveu que a ponte cai quando o jogador chega, ela cai toda vez. Isso é um evento planejado, não são regras que se misturam." }

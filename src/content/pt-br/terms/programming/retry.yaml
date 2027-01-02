@@ -1,0 +1,20 @@
+from: "2ebca563"
+aliases: [retentativa]
+definition: Tentar de novo depois de um erro.
+says:
+  - Falha, mas funciona se eu aperto de novo.
+  - Uma falha na rede, e a tarefa toda parou.
+  - O servidor caiu, e perdi a mensagem.
+search: [exponential backoff, esperar mais a cada erro, enviar de novo quando falha, tentar novamente automaticamente, repetir a requisição que falhou, reconectar quando a internet cai]
+prompt: >-
+  Quando uma requisição falhar por causa da rede ou de um servidor ocupado, faça
+  **retry**: até **{value}** tentativas no total. Espere 1 s antes da segunda e,
+  depois, o dobro a cada vez. Se a última falhar, pare e mostre uma mensagem de
+  erro.
+control: Tentativas
+adjust:
+  - Desiste cedo demais? Peça mais tentativas, como 5.
+  - A mensagem de erro demora demais? Peça esperas mais curtas entre as tentativas.
+watch:
+  - { title: Tentar o que nunca vai funcionar, text: "Uma senha errada falha sempre. Só use retry quando o problema pode passar, como um servidor ocupado." }
+  - { title: Fazer duas vezes, text: "A primeira tentativa pode ter dado certo mesmo sem resposta. Cuide para que uma segunda requisição, o pedido ao servidor, não cobre o pagamento outra vez." }

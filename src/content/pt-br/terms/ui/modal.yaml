@@ -1,0 +1,19 @@
+from: "fb3b7d81"
+aliases: [modal dialog, janela modal]
+definition: Uma janela que trava a página até você responder.
+says:
+  - As pessoas apagam coisas sem querer.
+  - Pergunte se a pessoa tem certeza antes de apagar.
+  - Tem que escolher sim ou não antes de continuar.
+search: [janelinha que pergunta tem certeza, popup de confirmação, caixa no meio com o fundo escuro, confirmar antes de excluir, janela que bloqueia o resto, aviso que precisa responder]
+prompt: >-
+  Antes de uma ação sem volta, pergunte em um **modal**: uma janela pequena sobre a
+  página, que fica escura e travada até a pessoa responder. Cada botão leva o nome do
+  que faz. O teclado só alcança os botões da janela, e Esc quer dizer não: nada se
+  perde.
+adjust:
+  - A página atrás ainda funciona? Peça que ela fique travada enquanto a janela está aberta, para o mouse e para o teclado.
+  - Perguntas demais? Peça a janela só antes de ações sem volta.
+watch:
+  - { title: Novidades e ofertas, text: "A janela interrompe a pessoa no meio de alguma coisa. Guarde para avisos sérios e para respostas de que você precisa." }
+  - { title: Esconder o que a pessoa precisa ver, text: "A janela cobre a página. Se é preciso ler a página para responder, pergunte ali mesmo, sem janela." }

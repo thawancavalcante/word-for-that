@@ -1,0 +1,21 @@
+from: "c6bfc1fe"
+aliases: [parallax scrolling, paralaxe]
+definition: O que está perto se move mais rápido do que o que está longe.
+says:
+  - O fundo do meu jogo parece papel de parede.
+  - As montanhas correm tanto quanto a estrada.
+  - Quero profundidade, como na janela de um trem.
+search: [fundo se move mais devagar, camadas em velocidades diferentes, profundidade em jogo 2d, fundo andando junto com o chão, efeito de profundidade no site, cenário de fundo em camadas, morro quase não anda e o poste passa voando]
+prompt: >-
+  Adicione **parallax**: divida o fundo em camadas. Quando a câmera se mover, a mais
+  distante anda **{value}** mais devagar que o chão. Para uma camada entre o chão e
+  a mais distante, use metade desse valor. Faça todas largas o bastante para não
+  deixar vazios.
+control: Parallax
+adjust:
+  - O fundo ainda parece perto? Peça mais parallax, como 90%.
+  - A camada distante parece parada? Peça menos parallax, como 60%.
+watch:
+  - { title: Camada que acaba cedo demais, text: "Ela deixa uma faixa vazia no lado da imagem. Peça camadas mais largas, ou que se repitam." }
+  - { title: Movimento que ninguém pode desligar, text: "Em uma página da web, esse movimento incomoda algumas pessoas. Peça um jeito de desligar." }
+origin: Nos anos 1930, filmes de animação já usavam uma câmera que olhava através de várias camadas pintadas. O jogo Moon Patrol tornou a ideia popular em 1982.

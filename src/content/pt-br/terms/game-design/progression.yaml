@@ -1,0 +1,18 @@
+from: "f26ad0e4"
+aliases: [progressão]
+definition: O que melhora ou se abre conforme o jogador avança.
+says:
+  - A fase dez é igualzinha à primeira.
+  - Meu herói termina o jogo como começou.
+  - Depois de uma hora, não aparece nada novo.
+search: [desbloquear coisas aos poucos, poderes novos ao longo do jogo, jogador fica mais forte com o tempo, personagem não evolui, sensação de avanço, jogo sem novidade, liberar armas e mapas aos poucos]
+prompt: >-
+  Planeje a **progression** do jogo: em cada fase nova, dê ao jogador um poder
+  novo ou melhore um antigo. Deixe que ele o use logo, em um lugar que precise
+  disso. Não dê muitos de uma vez, e não aumente só os números.
+adjust:
+  - Ainda parece igual? Peça um poder que mude como o jogador se move ou luta.
+  - Coisa demais para aprender? Peça só um poder novo por fase.
+watch:
+  - { title: Só os números crescem, text: "Se o golpe vai de 10 para 100, mas o jogo continua igual, ainda fica chato." }
+  - { title: Muitos de uma vez, text: "Vários poderes novos juntos, sem lugar para testar cada um, são difíceis de aprender." }

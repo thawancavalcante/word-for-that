@@ -1,0 +1,33 @@
+from: "44483345"
+aliases: [refactoring, refatoração, refatorar]
+definition: Arrumar o código sem mudar o que ele faz.
+says:
+  - O código funciona, mas ninguém entende.
+  - As mesmas linhas aparecem em cinco lugares.
+  - Tenho medo de mexer neste arquivo.
+search: [limpar código bagunçado, deixar o código mais fácil de ler, código repetido, organizar o código, melhorar o código sem quebrar, código macarrão]
+prompt: >-
+  Faça um **refactor** deste código: ele deve ficar mais fácil de ler e fazer
+  exatamente o mesmo que antes. Vá em passos pequenos e rode os testes depois de
+  cada um. Não crie recursos nem corrija erros no caminho: só faça uma lista
+  deles para mim.
+code:
+  without: |-
+    // a regra do imposto aparece duas vezes
+    mug = 10 + 10 * 0.2
+    hat = 20 + 20 * 0.2
+    show(mug, hat)
+    // resultado: $12 e $24
+  with: |-
+    // a regra do imposto fica em um lugar só
+    tax(price) = price * 0.2
+    mug = 10 + tax(10)
+    hat = 20 + tax(20)
+    show(mug, hat)
+    // mesmo resultado: $12 e $24
+adjust:
+  - Alguma coisa funciona diferente agora? Peça para voltar ao último passo que funcionava e seguir em passos menores.
+  - Mudanças demais para conferir? Peça uma mudança pequena por vez.
+watch:
+  - { title: Criar coisa nova no caminho, text: "Se o programa passa a fazer algo novo, isso já não é um refactor. Peça as novidades em uma mudança separada." }
+  - { title: Arrumar sem testes, text: "Sem testes, ninguém percebe quando um passo pequeno quebra alguma coisa. Antes do primeiro passo, peça testes do que o código faz hoje." }

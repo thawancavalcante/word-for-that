@@ -1,0 +1,19 @@
+from: "121ab9cc"
+aliases: [stroke, contorno]
+definition: Uma linha em volta de uma coisa, para ela se destacar.
+says:
+  - Não acho o item que tenho que pegar.
+  - A mesa está cheia, e ninguém vê a chave.
+  - Não dá para ver qual objeto eu selecionei.
+search: [linha brilhante em volta do objeto, mostrar o que dá para pegar, destacar o item selecionado, borda em volta do personagem, contorno colorido no inimigo, marcar o objeto escolhido, risco preto em volta do boneco]
+prompt: >-
+  Desenhe um **outline** em volta da coisa selecionada: uma linha de **{value}** em uma
+  cor forte, com a mesma largura em todos os lados e sem falhas nos cantos. Ela fica
+  por fora da forma, sem esconder nenhuma parte. Marque só uma coisa por vez.
+control: Outline
+adjust:
+  - Ainda está difícil achar a coisa? Peça um outline mais grosso, como 6 px.
+  - A linha parece pesada? Peça um outline mais fino, como 2 px.
+watch:
+  - { title: Linha em volta de tudo, text: "Assim, nada se destaca. Peça só em volta do que importa agora." }
+  - { title: Falhas nos cantos, text: "Em objetos 3D, a linha pode se partir onde dois lados planos se encontram. Gire o objeto e olhe os cantos dele." }

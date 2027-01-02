@@ -1,0 +1,18 @@
+from: "dd7f2558"
+aliases: [key frame, quadro-chave]
+definition: Uma pose ou valor que você define em um momento; o computador faz o resto.
+says:
+  - No segundo 2, ele tem que estar no alto.
+  - Quero definir onde começa e onde termina.
+  - A porta tem que abrir na hora da música.
+search: [marcar a posição em um tempo certo, ponto na linha do tempo, poses principais da animação, definir começo e fim do movimento, losango na timeline, posição exata em cada segundo, marcar onde a bola está em cada segundo]
+prompt: >-
+  Anime com um **keyframe** em cada momento importante: o início, o fim e todo ponto
+  em que a direção muda. Em cada um, defina o tempo e o lugar, e preencha o resto.
+  Use o mínimo possível e me diga o tempo de cada um.
+adjust:
+  - Uma parte está rápida demais? Peça mais tempo entre esses dois keyframes.
+  - Vai pelo caminho errado? Peça mais um keyframe no meio.
+watch:
+  - { title: Só o início e o fim, text: "Se um pulo só tem esses dois, o personagem desliza pelo chão. Defina também o ponto mais alto." }
+  - { title: A mesma palavra em arquivos de vídeo, text: "Em um vídeo salvo, keyframe é uma imagem guardada inteira. É outra coisa." }

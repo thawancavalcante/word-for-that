@@ -1,0 +1,19 @@
+from: "d08df944"
+aliases: [message queue, fila, fila de mensagens]
+definition: Cada tarefa espera a vez até um programa ficar livre para ela.
+says:
+  - A página trava até enviar todos os e-mails.
+  - Todos enviam vídeo junto, e nada termina.
+  - Termine uma coisa antes de pegar a próxima.
+search: [fila de tarefas, fazer o trabalho pesado em segundo plano, esperar a vez, processar em background, enviar muitos e-mails sem travar a página, processar um por um, enfileirar o serviço]
+prompt: >-
+  Ponha o trabalho lento em uma **queue**: salve cada tarefa na fila e deixe a
+  página seguir na hora. Um worker, um programa à parte, pega a próxima quando
+  fica livre. Se uma tarefa falhar, tente de novo. Repetir uma tarefa não pode
+  causar problema.
+adjust:
+  - A fila só cresce? Peça mais workers, como 3.
+  - As pessoas não sabem se a tarefa delas terminou? Peça para mostrar “na fila”, “em andamento” e “feita”.
+watch:
+  - { title: Achar que cada tarefa roda uma vez só, text: "Algumas queues podem entregar a mesma tarefa duas vezes, ou uma mais nova primeiro. Repetir uma tarefa não pode enviar nem cobrar em dobro." }
+  - { title: Confundir com rate limit, text: "Um rate limit recusa o que passa da conta. Em uma queue, nada é recusado: cada tarefa espera a vez." }

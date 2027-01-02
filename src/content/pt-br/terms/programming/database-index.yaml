@@ -1,0 +1,18 @@
+from: "afcc8d52"
+aliases: [index, índice]
+definition: Uma lista em ordem que acha as linhas sem ler a tabela toda.
+says:
+  - Achar um cliente demora mais a cada mês.
+  - A busca era rápida com 100 pedidos, e agora é lenta.
+  - Ele lê a tabela inteira para achar um nome.
+search: [busca lenta em tabela grande, achar uma linha rápido, consulta lenta no banco, query lenta, acelerar a busca por uma coluna, banco de dados lento com muitos registros]
+prompt: >-
+  Esta busca está lenta. Crie um **database index** nas colunas que ela usa para
+  achar as linhas. Depois, confira se o banco de dados usa o index e lê menos
+  linhas que antes. Não crie um para cada coluna.
+adjust:
+  - O index existe e a busca continua lenta? Peça para conferir se o banco de dados usa esse index nela.
+  - Salvar ficou mais lento? Peça para apagar todo index que nenhuma busca usa.
+watch:
+  - { title: Criar um para cada coluna, text: "Quando as linhas mudam, o banco de dados precisa atualizar cada index. Com muitos, salvar fica mais lento e o disco enche." }
+  - { title: Confundir com uma posição, text: "No código, “index” costuma ser o lugar de um item em uma lista, como primeiro ou segundo. Isso é outra coisa." }

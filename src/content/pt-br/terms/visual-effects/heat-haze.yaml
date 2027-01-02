@@ -1,0 +1,19 @@
+from: "244c30d2"
+aliases: [distortion, heat shimmer]
+definition: Ar quente que entorta a imagem do que está atrás dele.
+says:
+  - Meu fogo parece frio.
+  - A estrada do deserto não parece quente.
+  - Quero o ar tremendo em cima da lava.
+search: [ar ondulado em cima do fogo, efeito de asfalto quente, ar tremendo de calor, calor subindo do chão, distorção de calor, miragem na estrada]
+prompt: >-
+  Adicione **heat haze** acima de coisas quentes, como o fogo: entorte a imagem atrás
+  do ar quente em ondas pequenas que sobem, em até **{value}**. Mantenha nítidos o
+  fogo e tudo na frente dele. As ondas ficam mais fracas perto das bordas do ar quente.
+control: Heat haze
+adjust:
+  - Parece água em vez de ar quente? Peça menos heat haze, como 4 px.
+  - Ninguém nota o ar quente? Peça mais heat haze, como 10 px.
+watch:
+  - { title: Fumaça ou vidro que some, text: "A imagem entortada muitas vezes deixa de fora as coisas transparentes. Olhe a fumaça e o vidro atrás do ar quente e, se faltarem, peça para incluir." }
+  - { title: Ondas quebradas na borda da tela, text: "Ali, o efeito precisa de uma parte da imagem que está fora da tela. Peça ondas mais fracas perto da borda." }

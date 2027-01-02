@@ -1,0 +1,20 @@
+from: "422c9570"
+aliases: [infinite scrolling, rolagem infinita]
+definition: Mais itens carregam antes de você chegar ao fim da lista.
+says:
+  - Tenho que clicar em Próxima toda hora.
+  - A lista devia simplesmente continuar.
+  - Carregue mais antes de eu chegar ao último post.
+search: [feed que nunca acaba, carregar mais quando chega no fim, lista sem número de página, continuar carregando enquanto desço, tirar o botão de próxima página, página que não tem fim]
+prompt: >-
+  Coloque **infinite scroll** na lista: carregue mais **{value}** itens por vez,
+  antes de a pessoa chegar ao último. Se eles ainda não estiverem prontos, mostre um
+  sinal pequeno de que estão carregando. Quando alguém abrir um item e voltar,
+  mostre o mesmo lugar da lista.
+control: Itens por vez
+adjust:
+  - A lista para e faz você esperar? Peça mais itens por vez, como 18.
+  - Demora demais para carregar? Peça menos itens por vez, como 6.
+watch:
+  - { title: Um fim de página que ninguém alcança, text: "Os links no pé da página fogem cada vez que a lista cresce. Coloque esses links em outro lugar." }
+  - { title: Usar para achar uma coisa só, text: "Serve para passear pela lista. Para achar ou comparar itens, páginas numeradas funcionam melhor, porque cada item fica em um lugar conhecido." }

@@ -1,0 +1,18 @@
+from: "9d81be20"
+aliases: [cutting on action, match on action]
+definition: Cortar no meio de um movimento, para o corte quase não aparecer.
+says:
+  - A câmera chega mais perto e dá um tranco.
+  - Eu percebo toda troca de longe para perto.
+  - Quero esconder a troca de câmera quando ele se senta.
+search: [trocar de câmera durante o movimento, corte que ninguém percebe, mesmo movimento em outra câmera, cortar quando a porta abre, troca de ângulo sem tranco, corte invisível, trocar de câmera no meio do gesto]
+prompt: >-
+  Faça um **cut on action** do plano (trecho sem corte) de longe para o de perto:
+  troque durante o movimento, na primeira parte dele. O segundo começa exatamente na
+  mesma posição, sem pular nem repetir nada.
+adjust:
+  - O corte ainda aparece? Peça que ele venha durante o movimento, e não antes ou depois.
+  - O movimento parece parar por um instante? Peça que os dois planos combinem no ponto do corte.
+watch:
+  - { title: O mesmo movimento duas vezes, text: "Se o plano seguinte repete o começo do movimento, a pessoa parece se sentar duas vezes." }
+  - { title: Posições que não combinam, text: "Um braço levantado em um plano e abaixado no outro chama a atenção para o corte." }

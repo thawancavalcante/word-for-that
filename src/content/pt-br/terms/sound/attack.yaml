@@ -1,0 +1,19 @@
+from: "11a938f6"
+aliases: [attack time, ataque, tempo de ataque]
+definition: Quanto tempo um som ou um efeito leva para chegar à força total.
+says:
+  - A nota já começa com força demais.
+  - Quero que os violinos entrem devagar.
+  - O som do botão começa mole, tinha que estalar.
+search: [nota que começa suave, som começa forte demais, quanto tempo o som leva para ficar alto, som entrando aos poucos, começo do som muito duro]
+prompt: >-
+  Dê a este som um **attack** de **{value}**: ele começa na hora, mas bem baixo,
+  e sobe em ritmo constante até o volume total nesse tempo. Depois, continua no
+  volume total. Não coloque silêncio antes dele.
+control: Attack
+adjust:
+  - O começo ainda parece duro? Peça um attack mais longo, como 500 ms.
+  - O som demora a ficar alto? Peça um attack mais curto, como 100 ms.
+watch:
+  - { title: Colocar silêncio antes do som, text: "Attack não é uma espera. O som começa na hora, só que baixo, e depois vai ficando mais alto." }
+  - { title: Perder a força das batidas, text: "Na compression, o attack é a rapidez com que as partes altas são baixadas. Se for rápido demais, a bateria e outras batidas ficam sem força." }

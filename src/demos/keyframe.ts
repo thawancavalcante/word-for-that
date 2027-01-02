@@ -1,6 +1,6 @@
 import { clamp, GREY, INK, mix, SUN, timeline } from './lib/shared';
 import { markedBox } from './lib/shapes';
-import { fitted } from './lib/text';
+import { fitted, textWidth } from './lib/text';
 import { marker } from './lib/time';
 import type { DemoMeta, DemoModule } from './lib/types';
 
@@ -70,7 +70,7 @@ export const create: DemoModule['create'] = (canvas, options) =>
         c.fill();
       }
       // The labels stay below the ground, where he never passes.
-      const words = low - 21, text = fitted(pen, 'filled in', 15, (at(0.25) - at(0)) * 0.86);
+      const words = low - 21, text = fitted(pen, 'filled in', 15, at(0.5) - at(0) - textWidth(pen, 'you set', 15) - 10); // the room between two of the others
       if (on) for (const part of [0, 0.25, 0.5, 0.75, 1]) label(part % 0.5 ? 'filled in' : 'you set', at(part), words, { size: text, align: 'center' });
       else label('time: nothing is set', W / 2, words, { align: 'center' });
     },

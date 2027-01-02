@@ -1,0 +1,20 @@
+from: "5c2103f4"
+aliases: [paging, paginação]
+definition: Uma lista longa vem em pedaços pequenos.
+says:
+  - Carrega 5.000 pedidos só para mostrar dez.
+  - A lista é tão longa que o navegador trava.
+  - Quero 1, 2, 3 e setas embaixo da lista.
+search: [botões de próxima e anterior, dividir uma lista grande, carregar a lista aos poucos, páginas numeradas, mostrar vinte resultados por vez, lista com muitos itens trava]
+prompt: >-
+  Adicione **pagination** a esta lista: carregue **{value}** itens por vez.
+  Embaixo, mostre os números das páginas e setas para a anterior e a próxima.
+  Ordene sempre do mesmo jeito, para nenhum item se repetir nem faltar. Não
+  carregue a lista inteira antes.
+control: Itens por página
+adjust:
+  - Muitos cliques para achar alguma coisa? Peça mais itens por página, como 50.
+  - Cada página demora para carregar? Peça menos itens por página, como 10.
+watch:
+  - { title: Páginas de uma lista sem ordem fixa, text: "Se a ordem da lista muda a cada vez, um item pode aparecer em duas páginas, ou em nenhuma. Peça para ordenar por data e, depois, por um número que seja diferente em cada item." }
+  - { title: Pular para muito longe em uma lista longa, text: "A página 5.000 pode ser lenta, porque o banco de dados ainda passa por todos os itens anteriores. Peça para continuar a partir do último item mostrado." }

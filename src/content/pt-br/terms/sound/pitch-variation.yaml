@@ -1,0 +1,19 @@
+from: "8b0d4563"
+aliases: [pitch randomization, random pitch]
+definition: Cada repetição sai um pouco mais aguda ou mais grave, para não parecer cópia.
+says:
+  - Todos os passos têm exatamente o mesmo som.
+  - Dez moedas seguidas parecem uma máquina.
+  - O mesmo som de tiro toda hora irrita.
+search: [passos parecem copiados, mesmo efeito sonoro toda hora, variar o som do tiro, som repetitivo no jogo, mudar um pouco o tom a cada vez]
+prompt: >-
+  Use **pitch variation** neste som: cada vez que ele tocar, sorteie o tom, no
+  máximo **{value}** mais agudo ou mais grave que o original. Não repita um
+  padrão fixo. Ele ainda tem que parecer a mesma coisa.
+control: Pitch variation
+adjust:
+  - Ainda parece cópia? Peça mais pitch variation, como 15%.
+  - Parece uma coisa diferente a cada vez? Peça menos pitch variation, como 5%.
+watch:
+  - { title: Usar um padrão fixo, text: "Se o som sai agudo, grave, agudo, grave, dá para perceber o padrão. Sorteie o tom a cada vez." }
+  - { title: Mudar só o tom, text: "Continua sendo uma gravação só. Se você tem várias, alterne entre elas e nunca toque a mesma duas vezes seguidas." }

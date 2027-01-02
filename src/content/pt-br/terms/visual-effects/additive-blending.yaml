@@ -1,0 +1,17 @@
+from: "0298a468"
+aliases: [add blend mode]
+definition: Luz sobre luz fica ainda mais clara.
+says:
+  - Duas luzes se cruzam e não fica mais claro ali.
+  - Meu fogo parece recorte de papel.
+  - Tem um quadrado preto em volta de cada faísca.
+search: [somar as luzes, faísca com o meio mais claro, tirar o fundo preto do brilho, somar as cores de duas camadas, brilho em cima de brilho fica branco, modo de mesclagem para luz]
+prompt: >-
+  Use **additive blending** em tudo que é feito de luz, como fogo e faíscas: a cor
+  se soma ao que está atrás, em vez de cobrir. Onde as luzes se cruzam, fica mais
+  claro. Desenhe fumaça e coisas sólidas do jeito normal.
+adjust:
+  - O cruzamento das luzes ficou claro demais? Peça cores mais escuras ou menos luzes ali.
+watch:
+  - { title: Caixa preta em volta da faísca, text: "Imagens de luz costumam ter o fundo preto. Como o preto não soma nada, a caixa some quando a imagem inteira é somada." }
+  - { title: Coisas escuras que somem, text: "Pelo mesmo motivo, uma coisa preta fica invisível. Peça para desenhar as coisas escuras do jeito normal." }

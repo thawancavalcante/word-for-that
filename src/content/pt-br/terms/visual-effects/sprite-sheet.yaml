@@ -1,0 +1,19 @@
+from: "493fd865"
+aliases: [spritesheet, flipbook, texture atlas]
+definition: Uma imagem só com todos os quadros de uma animação.
+says:
+  - Meu personagem desliza com as pernas duras.
+  - Desenhei a caminhada, mas nada se mexe.
+  - Todas as etapas da explosão aparecem juntas.
+search: [todos os desenhos do personagem em uma imagem, imagem com vários desenhos em fileiras, animar desenho por desenho, poses de caminhada, cortar imagem em quadros, como animar um boneco 2d]
+prompt: >-
+  Corte esta **sprite sheet** em quadros iguais. Me pergunte quantas linhas e colunas
+  ela tem. Mostre um quadro por vez, em ordem, a **{value}** quadros por segundo, e
+  recomece depois do último. O personagem não pode sair do lugar entre um e outro.
+control: Quadros por segundo
+adjust:
+  - O movimento parece travado? Peça mais quadros por segundo, como 14.
+  - O movimento está rápido demais? Peça menos quadros por segundo, como 6.
+watch:
+  - { title: Número errado de linhas ou colunas, text: "A imagem é cortada nos lugares errados, e aparecem partes de dois desenhos ao mesmo tempo. Conte as linhas e as colunas e diga os dois números à ferramenta." }
+  - { title: Riscos finos ao lado do quadro, text: "São pedaços do quadro vizinho na sprite sheet. Peça um pequeno espaço vazio em volta de cada um." }

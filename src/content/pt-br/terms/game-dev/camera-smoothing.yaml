@@ -7,7 +7,8 @@ says:
   - Ele vira para o outro lado e a tela dá um tranco.
 search: [câmera muito dura, câmera seguir o personagem com suavidade, tela sobe e desce a cada pulo, câmera com atraso, suavizar a câmera, câmera travada no jogador]
 prompt: >-
-  Adicione **camera smoothing**: a câmera segue o personagem com uns **{value}** de atraso, rápida de longe e lenta de perto. Ele nunca pode sair da tela.
+  Adicione **camera smoothing**: a câmera segue o personagem com uns **{value}** de
+  atraso, rápida de longe e lenta de perto. Ele nunca pode sair da tela.
 control: Camera smoothing
 adjust:
   - A tela ainda dá um tranco a cada pulo? Peça mais camera smoothing, como 400 ms.

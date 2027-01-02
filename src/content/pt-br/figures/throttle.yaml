@@ -1,0 +1,8 @@
+"Two timelines.": "Duas linhas do tempo."
+"The first has many small scroll steps, one after another.": "A primeira tem muitos passos pequenos de rolagem, um depois do outro."
+"The second shows when the page updates.": "A segunda mostra quando a página se atualiza."
+"# ms is too short: all # scroll steps still run an update.": "# ms é curto demais: cada um dos # passos de rolagem ainda faz uma atualização."
+"# updates for # scroll steps, at most one every # ms.": "# atualizações para # passos de rolagem, no máximo uma a cada # ms."
+"Without it, every scroll step runs an update: # in total.": "Sem isso, cada passo de rolagem faz uma atualização: # no total."
+"scroll": "rolagem"
+"updates": "página"

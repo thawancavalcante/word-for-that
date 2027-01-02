@@ -1,0 +1,20 @@
+from: "ea4fb364"
+aliases: [peak normalization, normalização]
+definition: Aumenta ou baixa cada clipe até todos ficarem no mesmo volume.
+says:
+  - Um vídeo é alto e o próximo é baixo demais.
+  - Mexo no volume a cada episódio.
+  - Cada gravação está com um volume diferente.
+search: [deixar todos os áudios no mesmo volume, igualar o volume dos clipes, um áudio mais alto que o outro, volume igual em todos os arquivos, padronizar o volume dos vídeos]
+prompt: >-
+  Use **normalization** em todos os clipes: aumente ou baixe cada clipe inteiro
+  até a parte mais alta ficar **{value}** abaixo do máximo. Tudo dentro do clipe
+  muda na mesma medida, e as partes baixas continuam mais baixas. Faça isso por
+  último, logo antes de exportar.
+control: Espaço até o máximo
+adjust:
+  - Todos os clipes ficaram baixos demais? Peça que a parte mais alta fique só 1 dB abaixo do máximo.
+  - Fica alto demais quando entra a música? Peça que a parte mais alta fique uns 6 dB abaixo do máximo.
+watch:
+  - { title: Confiar só na parte mais alta, text: "Um estrondo curto pode segurar o clipe inteiro lá embaixo. Se os clipes ainda parecem diferentes, peça para igualar o volume médio que o ouvido percebe." }
+  - { title: Esperar que acalme um grito, text: "O clipe inteiro muda junto, e o grito continua muito acima do sussurro. Para acalmar o grito, peça compression." }

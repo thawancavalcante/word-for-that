@@ -1,0 +1,19 @@
+from: "c0475b74"
+aliases: [foreign key constraint, chave estrangeira]
+definition: Uma coluna que aponta para uma linha de outra tabela.
+says:
+  - Este pedido é de um cliente que não existe.
+  - Apaguei um usuário. E os comentários dele?
+  - A ligação entre duas tabelas vive quebrando.
+search: [ligar duas tabelas, relacionar tabelas no banco de dados, registro que aponta para nada, guardar o id de outra tabela, relacionamento entre tabelas, registros órfãos]
+prompt: >-
+  Ligue estas duas tabelas com uma **foreign key**. O banco de dados deve recusar
+  um valor que não exista na outra tabela e não deixar apagar uma linha para a
+  qual outras ainda apontam. Antes, mostre as linhas antigas que não apontam para
+  nada.
+adjust:
+  - Algumas linhas ainda não têm para onde apontar? Peça que esta coluna possa ficar vazia.
+  - Não dá para apagar uma linha? Pergunte quais ainda apontam para ela e decida o que acontece com elas.
+watch:
+  - { title: Apagar mais do que queria, text: "A ligação pode ter uma regra que, quando alguém apaga uma linha, apaga também todas as que apontam para ela. Não use essa regra para coisas que fazem sentido sozinhas." }
+  - { title: Esperar também uma busca rápida, text: "Alguns bancos de dados não criam um database index, a lista que acelera a busca, para esta coluna. Se uma busca que usa a coluna estiver lenta, peça um." }

@@ -1,0 +1,18 @@
+from: "4de577d3"
+aliases: [RLS, segurança em nível de linha]
+definition: Uma regra no banco de dados diz quais linhas cada pessoa vê.
+says:
+  - Qualquer pessoa consegue ler a tabela inteira.
+  - Esqueci um filtro, e todos viram as notas.
+  - Cada cliente deveria ver só as linhas dele.
+search: [limitar as linhas que cada pessoa pode ler, cada usuário vê só os próprios dados, esconder os dados dos outros, políticas de segurança da tabela, tabela aberta para todo mundo, policies do supabase, cliente viu os pedidos dos outros]
+prompt: >-
+  Ative **row level security** em toda tabela com dados de pessoas. Cada uma só lê e
+  muda as linhas dela. Sem regra, recuse tudo. Teste como duas pessoas comuns,
+  não como dono do banco de dados.
+adjust:
+  - Uma lista está vazia, mas a tabela tem linhas? Peça uma regra que deixe essas pessoas lerem as próprias linhas.
+  - Uma equipe precisa ver as mesmas linhas? Peça uma regra que libere para cada pessoa as linhas da equipe dela.
+watch:
+  - { title: Testar só como dono, text: "As regras normalmente não valem para o dono da tabela, e por isso ele recebe todas as linhas. Entre como duas pessoas comuns e confira o que cada uma recebe." }
+  - { title: Deixar a chave secreta no navegador, text: "Alguns serviços têm uma chave secreta que pula todas as regras. No navegador, qualquer um pode achar essa chave e ler todas as linhas. Guarde a chave no servidor." }

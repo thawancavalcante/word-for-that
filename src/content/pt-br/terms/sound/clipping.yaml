@@ -1,0 +1,19 @@
+from: "08051db5"
+aliases: [digital clipping, clipagem]
+definition: O som está alto demais, e os picos da onda são cortados.
+says:
+  - Minha voz estoura quando eu grito.
+  - Nas partes mais altas, o som fica rachado.
+  - Aumentei o volume e agora está arranhando.
+search: [áudio estourado, som distorcido, gravação fica ruim quando o som é alto, onda com o topo reto, microfone estourando, som rachado no volume alto]
+prompt: >-
+  Corrija o **clipping** deste som: ele passa do limite em cerca de **{value}**,
+  e os picos são cortados. Volte ao original, baixe o volume pelo menos esse
+  tanto e exporte de novo. Diminuir o volume da cópia estragada não conserta o som.
+control: Clipping
+adjust:
+  - Só a parte mais alta está áspera? Peça para baixar o original só uns 3 dB.
+  - Quase tudo está áspero? Peça para baixar o original uns 8 dB.
+watch:
+  - { title: Baixar tarde demais, text: "Os picos cortados não voltam. O som fica mais baixo, mas continua áspero." }
+  - { title: Contar com um conserto, text: "As ferramentas de reparo só adivinham os picos que faltam. Se puder, grave de novo com o volume mais baixo." }

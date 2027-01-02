@@ -1,0 +1,19 @@
+from: "b32c5f50"
+aliases: [green screen, fundo verde]
+definition: Tirar uma cor da imagem e colocar outro fundo no lugar dela.
+says:
+  - Gravei no quarto, mas quero aparecer na praia.
+  - Quero uma cidade atrás de mim, não esta parede.
+  - Quero ficar na frente do mapa, como na previsão do tempo.
+search: [trocar o fundo do vídeo, tirar o verde de trás da pessoa, tela verde, fundo azul, deixar o fundo transparente, apagar uma cor do vídeo, colocar um cenário atrás de mim]
+prompt: >-
+  Use **chroma key**: tire deste plano (trecho sem corte) a cor da parede e ponha
+  ali o meu fundo novo. Não deixe nenhuma linha dessa cor em volta da pessoa. Ajuste
+  a luz dela para combinar com o fundo novo.
+adjust:
+  - Sobrou uma linha verde fina em volta da pessoa? Peça para limpar essa cor das bordas.
+  - Partes da pessoa também somem? Peça para tirar menos tons da cor.
+watch:
+  - { title: Roupa da cor da parede, text: "Tudo o que tem essa cor some, até roupas e objetos. Se algo no plano precisa ser verde, use uma parede azul." }
+  - { title: Sombras na parede, text: "A sombra escurece o verde, e essa parte pode continuar na imagem. Ilumine a parede toda por igual e fique de 3 a 4,5 metros à frente dela." }
+origin: Chroma-Key foi o nome que a empresa RCA deu ao processo dela, usado pela rede de TV NBC.

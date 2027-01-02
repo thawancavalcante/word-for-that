@@ -1,0 +1,20 @@
+from: "e2f0a927"
+aliases: [overlapping action]
+definition: As partes soltas continuam se mexendo depois que o corpo para.
+says:
+  - O cabelo congela assim que ela para.
+  - A capa parece colada nas costas dele.
+  - As orelhas do cachorro parecem de madeira.
+search: [cabelo balançando quando para, roupa se mexe depois do corpo, orelhas moles, rabo continua balançando, capa dura, movimento atrasado do cabelo]
+prompt: >-
+  Adicione **follow-through**: quando o corpo para, as partes soltas, como cabelo,
+  orelhas, rabo ou casaco, continuam se mexendo por **{value}**. Elas vão para a
+  frente, voltam e param, cada uma no seu ritmo. O corpo fica parado.
+control: Follow-through
+adjust:
+  - Parece desenho animado demais? Peça menos tempo, como 300 ms.
+  - As partes ainda parecem coladas? Peça mais tempo, como 700 ms.
+watch:
+  - { title: Balanço demais, text: "Um balanço longo e largo fica engraçado. Em uma cena séria, use um curto e pequeno." }
+  - { title: Abanar de propósito, text: "Um cachorro que abana o rabo de alegria é outra coisa, a secondary action. Aqui, as partes só se mexem porque o corpo parou." }
+origin: O livro “The Illusion of Life”, de Johnston e Thomas, de 1981, traz esse nome entre os princípios da animação.

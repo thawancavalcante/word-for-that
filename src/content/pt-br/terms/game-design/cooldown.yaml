@@ -1,0 +1,20 @@
+from: "deeae3cc"
+aliases: [tempo de recarga]
+definition: O tempo de espera antes de usar o mesmo poder de novo.
+says:
+  - O jogador aperta o mesmo ataque sem parar.
+  - Dá para soltar uma bola de fogo atrás da outra.
+  - O ataque forte não devia sair duas vezes seguidas.
+search: [limitar o uso do poder, tempo para usar a magia de novo, recarga da habilidade, relógio no ícone do poder, jogador abusa do mesmo golpe, esperar para atacar de novo]
+prompt: >-
+  Dê ao poder mais forte um **cooldown**: depois de cada uso, ele fica
+  **{value}** sem funcionar. Esvazie o ícone a cada uso, encha aos poucos durante
+  a espera e, quando encher, mostre que está pronto. Os outros poderes continuam
+  funcionando.
+control: Cooldown
+adjust:
+  - O jogador ainda usa o poder o tempo todo? Peça um cooldown mais longo, como 8 s.
+  - É espera demais? Peça um cooldown mais curto, como 2 s.
+watch:
+  - { title: Sempre a mesma ordem, text: "Se todo poder tem espera, o jogador só aperta cada um assim que ele volta, sem pensar." }
+  - { title: A espera é o único preço, text: "Se o poder não traz nenhum outro risco, não há motivo para guardar o uso para a hora certa." }

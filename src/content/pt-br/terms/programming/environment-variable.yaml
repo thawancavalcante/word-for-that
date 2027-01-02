@@ -1,0 +1,30 @@
+from: "80720b1b"
+aliases: [env var, variável de ambiente]
+definition: Uma configuração guardada fora do código.
+says:
+  - Minha chave secreta está escrita no código.
+  - Quem vê meu código vê a minha senha.
+  - O app de teste precisa de outros valores.
+search: [onde guardar chave secreta, esconder a senha que está no código, arquivo .env, configuração diferente no meu computador e no servidor, valor de configuração fora do código, chave de api exposta]
+prompt: >-
+  Tire este segredo do código: guarde em uma **environment variable** e leia pelo
+  nome dela. Faça o mesmo com todo valor que muda entre o teste e o app no ar. Se
+  faltar algum, pare e diga qual.
+code:
+  without: |-
+    // o segredo está no código
+    key = "made-up-secret-123"
+    pay(order, key)
+  with: |-
+    // o código só tem o nome
+    key = env("PAY_KEY")
+    pay(order, key)
+
+    // definido fora do código
+    PAY_KEY = made-up-secret-123
+adjust:
+  - O app não acha um valor? Peça que ele confira todos logo no início e diga qual falta.
+  - O segredo já estava no código? Pergunte como trocar por um segredo novo.
+watch:
+  - { title: Salvar os segredos junto com o código, text: "No seu computador, os valores costumam ficar em um arquivo chamado .env. Se você salvar esse arquivo com o código, quem receber o código recebe também os segredos." }
+  - { title: Achar que o valor é um número, text: "O valor é sempre texto. O código precisa transformar “10” em número antes de fazer uma soma." }

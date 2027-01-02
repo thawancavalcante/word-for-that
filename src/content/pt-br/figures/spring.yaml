@@ -1,0 +1,8 @@
+"A box hangs from a spring.": "Uma caixa está pendurada em uma mola."
+"The pull takes it past its place, back and past it again, each time less, until it rests.": "A mola puxa a caixa, que passa do lugar dela, volta e passa de novo, cada vez menos, até parar."
+"A curve beside it shows where it was at each moment, with a number at each time it goes past.": "Ao lado, uma curva mostra onde ela estava em cada momento, com um número cada vez que passa do lugar."
+"Spring": "Spring"
+"With a bounce of #%, the box goes past its place once, comes back and rests.": "Com um balanço de #%, a caixa passa do lugar dela uma vez, volta e para."
+"With a bounce of #%, the box goes past its place # times, each time less, until it rests.": "Com um balanço de #%, a caixa passa do lugar dela # vezes, cada vez menos, até parar."
+"Without it, the box moves at one speed to its place and stops dead.": "Sem isso, a caixa vai em uma velocidade só até o lugar dela e para de repente."
+"its place": "o lugar"

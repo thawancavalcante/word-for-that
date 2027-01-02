@@ -1,0 +1,19 @@
+from: "9f5b6ffd"
+aliases: [persistent header, cabeçalho fixo]
+definition: A barra do topo continua na tela enquanto a página rola.
+says:
+  - Tenho que rolar tudo de volta para abrir o menu.
+  - O menu some quando eu desço a página.
+  - Lá embaixo, perco a busca e o carrinho.
+search: [deixar o menu parado no topo, menu que acompanha a rolagem, menu fixo, barra de cima não sumir, travar o menu em cima, topo que segue a página]
+prompt: >-
+  Transforme a barra do topo em um **sticky header**: quando a página rolar para
+  baixo, a barra fica no alto da tela e o conteúdo passa por baixo dela. Faça a
+  barra baixa, de uma linha só e com fundo sólido, para cobrir pouco da página e
+  continuar fácil de ler.
+adjust:
+  - Ocupa muito de uma tela pequena? Peça uma barra que some quando você desce a página e volta quando você sobe.
+  - Difícil de ler por cima do conteúdo? Peça um fundo sólido.
+watch:
+  - { title: Uma barra alta, text: "Ela fica ali o tempo todo, então cada linha a mais tira espaço do que as pessoas vieram ler." }
+  - { title: A barra vai embora, text: "Uma barra que pertence a uma seção da página some quando a seção acaba. Peça uma barra que pertença à página inteira." }

@@ -1,0 +1,19 @@
+from: "dc480a3c"
+aliases: [acordeão]
+definition: Títulos que abrem e fecham para mostrar o texto de cada um.
+says:
+  - A página de ajuda é um textão sem fim.
+  - Mostre só a pergunta até eu clicar nela.
+  - Passo por dez respostas até achar a minha.
+search: [perguntas que abrem quando clica, esconder o texto embaixo do título, lista que abre e fecha, perguntas frequentes que expandem, setinha que mostra o resto do texto, menu sanfona]
+prompt: >-
+  Coloque este texto em um **accordion**: uma lista de títulos, todos fechados no
+  começo. Um clique abre o texto logo embaixo do título e empurra os outros para
+  baixo; outro clique fecha. Vários podem ficar abertos. Uma seta pequena em cada
+  título mostra se ele está aberto.
+adjust:
+  - As pessoas querem comparar duas respostas? Peça que vários textos possam ficar abertos ao mesmo tempo.
+  - Não dá para perceber que os títulos abrem? Peça uma seta pequena em cada um, que gira quando ele abre.
+watch:
+  - { title: Esconder o que todos precisam ler, text: "Se quase todo mundo lê tudo, cada título vira um clique a mais. Deixe esse texto aberto na página." }
+  - { title: Abrir um e fechar os outros, text: "Assim ninguém consegue comparar duas respostas, e a página dá um pulo. Deixe cada texto aberto até a pessoa fechar." }

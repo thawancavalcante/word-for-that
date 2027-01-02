@@ -1,0 +1,20 @@
+from: "515e2386"
+aliases: [mapa de normais]
+definition: Imagem que faz a luz mostrar relevo em uma superfície plana.
+says:
+  - Minha parede de tijolos parece uma foto.
+  - Não dá para fazer cada relevo da parede em 3D.
+  - O couro da minha cadeira 3D parece papel.
+search: [bump map, relevo falso em 3d, imagem azul e roxa do modelo 3d, deixar a parede áspera, textura com relevo, tijolo sem relevo]
+prompt: >-
+  Dê a esta superfície plana um **normal map**, para a luz mostrar relevos nela, sem
+  criar relevos de verdade. Teste com uma luz a **{value}** da largura, a partir da
+  esquerda. Quando a luz se mover, o lado claro de cada relevo deve ser o que está
+  virado para ela.
+control: Posição da luz
+adjust:
+  - Está difícil ver os relevos? Peça a luz mais perto de um dos lados, como em 10%.
+  - Os relevos parecem fundos demais? Peça um normal map mais fraco.
+watch:
+  - { title: Relevos que parecem buracos, text: "Algumas ferramentas trocam o lado de cima pelo de baixo ao ler o normal map, e o lado errado de cada relevo fica claro. Peça para inverter a parte verde das cores dele, o “canal verde”." }
+  - { title: Parede reta quando vista de lado, text: "Os relevos são só luz e sombra, então a silhueta da parede continua reta. Para relevos grandes, peça formas de verdade." }

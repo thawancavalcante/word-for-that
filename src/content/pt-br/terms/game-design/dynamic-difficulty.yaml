@@ -1,0 +1,18 @@
+from: "573b01c4"
+aliases: [adaptive difficulty, dificuldade dinâmica]
+definition: O jogo fica mais difícil se você joga bem, e mais fácil se joga mal.
+says:
+  - O jogo nunca percebe que eu só perco.
+  - Perdi cinco vezes, e o chefe não alivia.
+  - Quem joga bem precisa de inimigos mais fortes.
+search: [jogo que se adapta ao jogador, mais fácil para quem perde muito, inimigos mais fracos depois de morrer muito, dificuldade adaptativa, ajustar o jogo ao nível do jogador, dificuldade que muda sozinha]
+prompt: >-
+  Adicione **dynamic difficulty**: após cada luta, deixe a próxima um pouco mais
+  fácil se o jogador perdeu muita vida, ou um pouco mais difícil se quase não
+  perdeu. Nunca mude a luta no meio.
+adjust:
+  - Os jogadores percebem a ajuda? Peça mudanças menores depois de cada luta.
+  - Ainda está fácil para quem joga bem? Peça uma mudança maior depois de uma luta perfeita.
+watch:
+  - { title: Perder de propósito, text: "Algumas pessoas jogam mal só para deixar o jogo mais fácil. Dê um prêmio menor nas lutas mais fáceis." }
+  - { title: Mudanças estranhas, text: "Se um inimigo forte fica fraco de repente, sem motivo, o jogador deixa de acreditar no jogo." }

@@ -1,0 +1,18 @@
+from: "c5f6b6c6"
+aliases: [condição de corrida]
+definition: Um erro que depende de qual tarefa chega primeiro.
+says:
+  - Duas pessoas compraram o último ingresso.
+  - Só dá erro quando muita gente usa.
+  - Às vezes funciona, às vezes não.
+search: [erro quando dois usuários clicam ao mesmo tempo, vendeu mais do que tinha, estoque ficou negativo, duas compras do mesmo item, bug que aparece e some, dois pedidos no mesmo segundo]
+prompt: >-
+  Corrija a **race condition** na venda de ingressos: confira se resta um e
+  pegue em um passo só, trancado no banco de dados, para ninguém entrar no meio.
+  Adicione um teste com duas pessoas comprando no mesmo instante.
+adjust:
+  - Ainda vende demais? Peça um teste com 100 pessoas comprando ao mesmo tempo.
+  - As vendas ficaram lentas? Peça para trancar só o ingresso, não a lista inteira.
+watch:
+  - { title: Para mim funciona, text: "No seu computador, só com você, o erro quase nunca aparece. Ele surge quando muitas pessoas usam o app." }
+  - { title: Adicionar uma espera curta, text: "O problema fica mais raro e mais difícil de achar, mas continua lá." }

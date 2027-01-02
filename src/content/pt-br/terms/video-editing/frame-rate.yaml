@@ -1,0 +1,18 @@
+from: "3d7e5d24"
+aliases: [fps, frames per second, taxa de quadros, quadros por segundo]
+definition: Quantos quadros, ou seja, imagens, o vídeo mostra por segundo.
+says:
+  - A bola anda aos pulos quando vai rápido.
+  - Por que este clipe parece menos suave que os outros?
+  - Ficou com cara de novela, e eu queria cara de filme.
+search: [vídeo picotado, 24 ou 60 quadros, 30 ou 60 fps para youtube, quantas imagens por segundo, deixar o movimento mais liso, vídeo falhando no movimento rápido]
+prompt: >-
+  Exporte o vídeo todo com **frame rate** de **{value}** quadros por segundo (fps).
+  Grave planos (trechos sem corte) em câmera lenta com bem mais, como 120.
+control: Frame rate
+adjust:
+  - A ação rápida parece picotada? Peça um frame rate maior, como 60 fps.
+  - Quer cara de filme? Peça um frame rate menor, como 24 fps.
+watch:
+  - { title: Câmera lenta em vídeo comum, text: "Se você gravou só 24 ou 30 quadros por segundo, a parte lenta fica picotada." }
+  - { title: Confundir com shutter speed, text: "Shutter speed é quanto tempo a câmera leva para registrar cada quadro, e não quantos quadros existem." }

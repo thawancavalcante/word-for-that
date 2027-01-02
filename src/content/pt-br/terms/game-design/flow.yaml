@@ -1,0 +1,19 @@
+from: "3aa996af"
+aliases: [flow state, estado de flow, estado de fluxo]
+definition: Ficar tão concentrado que você esquece o tempo.
+says:
+  - Quero que o jogador nem veja as horas passarem.
+  - As pessoas olham o celular enquanto jogam.
+  - O jogo nunca prende a atenção.
+search: [jogo que prende, foco total no jogo, nem fácil demais nem difícil demais, só mais uma partida, perder a noção do tempo, jogador se distrai, jogar e perder a noção do tempo]
+prompt: >-
+  Ajude o jogador a entrar em **flow**: mantenha cada desafio um pouco acima do
+  que ele já consegue. Mostre um objetivo claro e responda na hora a cada ação.
+  Diga onde o jogo está fácil ou difícil demais, e onde menus e textos longos atrapalham.
+adjust:
+  - Os jogadores ficam entediados? Peça um desafio mais difícil logo que eles vencerem um com facilidade.
+  - Os jogadores ficam presos? Peça um passo mais fácil antes da parte difícil.
+watch:
+  - { title: O mesmo desafio para todos, text: "O que está na medida para um jogador é difícil demais para outro. Deixe a pessoa escolher, ou faça o jogo mudar com ela." }
+  - { title: Sem objetivo claro, text: "Quem precisa parar e perguntar o que fazer agora já perdeu a concentração." }
+origin: Flow quer dizer “fluxo”. Vem de entrevistas dos anos 1970 em que as pessoas diziam que era como ser levado pela corrente da água.

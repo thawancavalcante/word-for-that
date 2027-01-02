@@ -1,0 +1,19 @@
+from: "00bd8a3b"
+aliases: [curva de dificuldade]
+definition: Como o desafio cresce enquanto o jogador melhora.
+says:
+  - Fica chato depois de dez minutos.
+  - A fase três é impossível.
+  - Quem está começando desiste cedo.
+search: [jogo fica difícil demais rápido, cada fase um pouco mais difícil, aumentar a dificuldade aos poucos, primeiras fases muito difíceis, jogo fácil demais no começo, equilibrar as fases]
+prompt: >-
+  Planeje a **difficulty curve** das 10 primeiras fases: comece fácil, faça cada
+  fase cerca de **{value}** mais difícil que a anterior e ponha uma mais fácil
+  depois de cada grande desafio. Diga o que muda em cada uma.
+control: Difficulty curve
+adjust:
+  - Os jogadores desistem? Peça passos menores, como 5% por fase.
+  - Os jogadores ficam entediados? Peça passos maiores, como 15%.
+watch:
+  - { title: Só você testar, text: "Você conhece o jogo de cor, então ele parece fácil. Veja alguém jogar pela primeira vez." }
+  - { title: Só números maiores, text: "Um inimigo com mais vida demora mais para cair, mas não é um desafio novo." }

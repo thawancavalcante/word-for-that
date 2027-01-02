@@ -1,0 +1,19 @@
+from: "ce205368"
+aliases: [snowball effect, slippery slope, efeito bola de neve]
+definition: Uma vantagem pequena ajuda a conseguir outra ainda maior.
+says:
+  - Quem ganha a primeira luta ganha tudo.
+  - Em cinco minutos eu já sei quem vai vencer.
+  - O jogador rico só fica mais rico.
+search: [quem está ganhando fica cada vez mais forte, diferença só aumenta, partida decidida cedo demais, impossível virar o jogo, bola de neve, vantagem pequena vira enorme]
+prompt: >-
+  Limite o **snowballing** do meu jogo: o que o líder ganha em uma rodada rende no
+  máximo **{value}** a mais na próxima. Quem está atrás ainda tem que poder vencer.
+  Me mostre como a vantagem do líder cresce durante a partida.
+control: Moedas a mais por rodada
+adjust:
+  - A partida se decide cedo demais? Peça um bônus menor para o líder, como 10%.
+  - Ganhar uma rodada quase não muda nada? Peça um bônus maior para o líder, como 30%.
+watch:
+  - { title: Acabar muito antes do fim, text: "Se ninguém mais alcança o líder, os últimos minutos ficam chatos e as pessoas saem. Termine a partida antes, ou faça uma vantagem grande ser mais difícil de manter." }
+  - { title: Chamar assim toda vantagem grande, text: "Um jogador melhor pode estar muito na frente sem ajuda nenhuma do jogo. Só é snowballing quando a própria vantagem facilita a próxima vitória." }

@@ -2,6 +2,7 @@ import { arrow } from './lib/arrow';
 import { taskLine, twoTasks } from './lib/programming';
 import { box, dot, markedBox } from './lib/shapes';
 import { INK, SUN, thickness, timeline, type Pen } from './lib/shared';
+import { textWidth } from './lib/text';
 import type { DemoMeta, DemoModule } from './lib/types';
 
 const LONG = 3; // seconds of the figure
@@ -80,12 +81,13 @@ export const create: DemoModule['create'] = (canvas, options) =>
     draw(pen, u, _, lock) {
       const { W, H, px, small, line, label } = pen;
       const place = twoTasks(pen), { x0, x, middle, gap, size } = place, now = u / LONG;
+      const sheet = Math.max(x0, 22 + textWidth(pen, 'file', size) + 15.5 * unit(px)); // after the name of its line
       const { A, B } = turns(lock), half = 19 * unit(px);
 
       line([[x0, middle], [W - 14, middle]], INK, 1.4, [2, 6]);
       label('file', 14, middle + 5, { size });
       if (lock) for (const { opens, saves } of [A, B]) if (now > opens) locked(pen, x(opens), x(Math.min(now, saves)), middle, x(saves) - half);
-      file(pen, x0, middle, '', size);
+      file(pen, sheet, middle, '', size);
 
       for (const [name, turn, side] of [['A', A, -1], ['B', B, 1]] as const) {
         const y = middle + side * gap, words = y + side * 14 + (side < 0 ? 0 : 11) * px;

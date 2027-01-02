@@ -1,0 +1,25 @@
+from: "38040c88"
+aliases: [idempotente]
+definition: Fazer duas vezes tem o mesmo efeito de fazer uma só.
+says:
+  - O cliente foi cobrado duas vezes.
+  - Se eu clico duas vezes, paga duas vezes.
+  - Dá problema quando ele tenta de novo.
+search: [cobrança duplicada, clique duplo paga em dobro, enviar a mesma requisição de novo sem estragar nada, pode repetir sem problema, compra criada em dobro, evitar pagamento repetido, mesmo pedido repetido com um resultado só]
+prompt: >-
+  Torne a requisição (o pedido ao servidor) de pagamento **idempotent**: dê a cada
+  compra uma chave própria, um código único que vai junto com a requisição. Salve o
+  resultado com essa chave e, se ela vier de novo, devolva o resultado salvo.
+code:
+  without: |-
+    charge(order)              // $20
+    charge(order)              // $20 de novo
+  with: |-
+    charge(order, key: "A42")  // $20
+    charge(order, key: "A42")  // não cobra
+adjust:
+  - Ainda cobra duas vezes? Pergunte se a segunda tentativa envia a mesma chave que a primeira.
+  - Uma compra nova de verdade foi barrada? Peça uma chave nova para cada compra.
+watch:
+  - { title: Uma chave nova a cada tentativa, text: "Assim, cada tentativa conta como um pagamento novo. Use sempre a mesma chave para a mesma compra." }
+  - { title: Salvar a chave tarde demais, text: "Se duas requisições chegam juntas, as duas ainda podem cobrar." }

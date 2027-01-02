@@ -1,0 +1,19 @@
+from: "aae06852"
+aliases: [risco e recompensa]
+definition: Um prêmio maior para quem faz a escolha mais perigosa.
+says:
+  - Todo mundo joga no seguro.
+  - Ninguém pega o caminho difícil.
+  - Minhas escolhas não mudam nada.
+search: [motivo para ir pelo caminho perigoso, escolher entre seguro e perigoso, apostar o que já ganhei, parar ou continuar arriscando, vale a pena arriscar, prêmio maior no caminho difícil]
+prompt: >-
+  Adicione **risk and reward** à fase: acima do caminho seguro, faça um perigoso
+  com **{value}** a mais de moedas. Mostre o perigo e as moedas antes de o jogador
+  ter que escolher.
+control: Risk and reward
+adjust:
+  - Todo mundo ainda joga no seguro? Peça um prêmio maior, como 150% a mais.
+  - Todo mundo vai pelo caminho perigoso? Peça um prêmio menor, como 50% a mais.
+watch:
+  - { title: Perigo escondido, text: "Se o jogador não vê o perigo antes de escolher, é azar, e não escolha." }
+  - { title: Perder tudo, text: "Se um erro custa o jogo inteiro, poucas pessoas vão tentar." }

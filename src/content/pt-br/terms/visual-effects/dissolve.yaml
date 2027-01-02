@@ -1,0 +1,19 @@
+from: "853e49a8"
+aliases: [burn away]
+definition: Uma coisa some aos pedaços, com um brilho na borda dos buracos.
+says:
+  - O inimigo devia virar cinzas quando morre.
+  - Quero a carta queimando em vários furinhos.
+  - Ele some como fantasma, e não se desfaz.
+search: [efeito de papel queimando, virar cinzas, buracos que crescem até sumir, personagem se desintegrando, desaparecer em pedaços, inimigo vira pó]
+prompt: >-
+  Quando uma coisa sumir, use **dissolve**: buracos irregulares se abrem e crescem,
+  cada um com uma borda fina que brilha. Quero controlar quanto dela já sumiu, agora
+  **{value}**. Em 0% ela está inteira, e em 100% não sobra nem o brilho.
+control: Dissolve
+adjust:
+  - A coisa ainda parece quase inteira? Peça mais dissolve, como 60%.
+  - Não dá para ver o que era? Peça menos dissolve, como 30%.
+watch:
+  - { title: O outro sentido da palavra, text: "Em edição de vídeo, dissolve é a troca lenta de uma cena para a seguinte. Diga que você quer que a coisa queime e suma aos pedaços." }
+  - { title: Pontos brilhantes no fim, text: "Um pouco do brilho pode continuar depois que a coisa some. Peça que não sobre nada em 100%." }

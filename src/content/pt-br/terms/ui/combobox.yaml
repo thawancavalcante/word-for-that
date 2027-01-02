@@ -1,0 +1,19 @@
+from: "4a79085d"
+aliases: [autocomplete, autocompletar]
+definition: Um campo em que você digita para encurtar a lista e depois escolhe.
+says:
+  - Rolo uma lista de cem países até achar o meu.
+  - Quero digitar as primeiras letras e escolher.
+  - O menu é tão comprido que eu me perco.
+search: [digitar para filtrar um menu comprido, campo que sugere enquanto digito, menu com busca, lista de opções com pesquisa, completar sozinho o que eu digito, escolher a cidade digitando]
+prompt: >-
+  Troque este menu comprido por um **combobox**: um campo de texto que abre uma
+  lista curta enquanto a pessoa digita. A cada letra, ficam só as opções que
+  combinam, no máximo 8. As setas passam por elas, Enter escolhe uma e Esc fecha a
+  lista.
+adjust:
+  - Ainda há coisa demais para ler? Peça menos opções por vez, como 5.
+  - Não dá para ver o que o Enter vai escolher? Peça um destaque claro nessa opção.
+watch:
+  - { title: Usar para poucas opções, text: "Se a lista é curta, use um dropdown comum, um menu que você abre para escolher. Use um combobox quando a lista é longa e as pessoas sabem o que querem." }
+  - { title: Uma barra de rolagem dentro da lista, text: "As pessoas podem não ver as opções de baixo. Mostre menos, porque cada letra nova já encurta a lista." }

@@ -1,0 +1,19 @@
+from: "0e37c9e6"
+aliases: [stutter]
+definition: Movimento que engasga porque faltam quadros (imagens).
+says:
+  - A página trava quando rolo e depois pula.
+  - O menu para no meio e depois dá um salto.
+  - No computador vai bem, no celular engasga.
+search: [animação travando, página engasgando, queda de fps, quadros perdidos, tela dá umas travadinhas, rolagem travada no celular, para um instante e depois pula]
+prompt: >-
+  Corrija o **jank**: o movimento para por cerca de **{value}** quadros e depois
+  salta. Descubra que trabalho ocupa o computador nessa hora e faça isso antes ou
+  depois do movimento. Teste em um celular lento.
+control: Quadros perdidos
+adjust:
+  - Engasga só no começo? Peça para carregar tudo antes de o movimento começar.
+  - Engasga o tempo todo? Peça para mover menos coisas ao mesmo tempo.
+watch:
+  - { title: Trabalho pesado durante o movimento, text: "Com 60 quadros por segundo, o computador só tem 1/60 de segundo para fazer cada um. Se houver muito trabalho nessa hora, os próximos chegam atrasados." }
+  - { title: Empurrar o resto da página, text: "Se uma coisa se move porque o espaço vazio em volta dela muda, o computador tem que arrumar o resto da página de novo a cada quadro. Peça para mover só a coisa em si." }

@@ -1,0 +1,20 @@
+from: "169f40cc"
+aliases: [frosted glass]
+definition: Painéis que parecem vidro fosco por cima do que está atrás.
+says:
+  - O painel esconde a minha foto de fundo bonita.
+  - Não consigo ler o que está na minha caixa transparente.
+  - Quero ver a imagem de leve por trás do menu.
+search: [painel transparente e embaçado, desfocar o fundo atrás da caixa, efeito de vidro, vidro embaçado, painel translúcido, transparência tipo iphone, efeito acrílico]
+prompt: >-
+  Dê a este painel um visual de **glassmorphism**: branco meio transparente, com uma
+  borda fina e tudo o que está atrás desfocado em **{value}**. As palavras em cima
+  ficam escuras e nítidas. Para quem desliga a transparência, deixe o painel sólido.
+control: Desfoque
+adjust:
+  - A imagem atrás atrapalha a leitura? Peça mais desfoque, como 35 px.
+  - O painel parece só cinza? Peça menos desfoque, como 15 px.
+watch:
+  - { title: Um painel de vidro sobre um fundo vazio, text: "Com uma cor lisa atrás, não há o que desfocar, e o painel fica igual a qualquer outro. Use em cima de uma imagem ou de cores fortes." }
+  - { title: Vidro em todos os painéis, text: "Quando tudo é transparente, nada se destaca e a página cansa. Use em um ou dois painéis." }
+origin: O designer Michal Malewicz deu esse nome ao estilo em 2020.

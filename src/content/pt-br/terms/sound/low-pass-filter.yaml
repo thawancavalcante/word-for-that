@@ -1,0 +1,20 @@
+from: "d83a52ba"
+aliases: [LPF, filtro passa-baixa]
+definition: Deixa passar a parte grave de um som e tira a parte aguda.
+says:
+  - Com a porta fechada, ainda ouço cada detalhe.
+  - Faz a música parecer que vem da sala ao lado.
+  - Ele está debaixo d’água, mas ouve como se não estivesse.
+search: [som abafado, música atrás da parede, som debaixo da água, música na casa do vizinho, voz atrás da porta, tirar os agudos]
+prompt: >-
+  Coloque um **low-pass filter** no som enquanto houver uma porta ou água no
+  caminho: tire os **{value}** mais agudos e não baixe o resto. O filtro entra
+  ao longo de 0,3 s, não de uma vez. Com 80%, só ficam os sons mais graves.
+control: Low-pass filter
+adjust:
+  - O som ainda está nítido demais? Peça para tirar mais dos agudos, como 70%.
+  - Abafado demais para acompanhar a música? Peça para tirar menos dos agudos, como 40%.
+watch:
+  - { title: Tirar demais, text: "Sem nenhum agudo, o som perde o brilho, e fica difícil entender as palavras." }
+  - { title: Só baixar o volume, text: "Um som baixo ainda tem a parte aguda, então não parece abafado." }
+origin: "O nome diz o que passa: low é o grave, e pass é passar. A parte aguda não passa."

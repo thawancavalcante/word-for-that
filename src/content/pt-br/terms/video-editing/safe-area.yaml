@@ -1,0 +1,18 @@
+from: "d89a269e"
+aliases: [safe zone, área segura, zona segura]
+definition: A parte da imagem que nenhum botão nem borda cobre.
+says:
+  - O botão de curtir fica bem em cima do meu texto.
+  - O título some atrás da foto de perfil quando eu posto.
+  - O aplicativo esconde as palavras de baixo.
+search: [texto escondido atrás dos botões, onde colocar texto no vídeo do celular, ícones do tiktok em cima do texto, legenda coberta pelo aplicativo, margem para reels, texto cortado nos stories]
+prompt: >-
+  Mantenha rostos e textos dentro da **safe area** deste vídeo de celular: fora dos
+  14% de cima, dos 35% de baixo e dos 6% de cada lado. O fundo continua ocupando a
+  imagem toda. Confira com os botões do app desenhados por cima.
+adjust:
+  - Um botão ainda cobre uma palavra? Peça para afastar mais o texto desse botão.
+  - O vídeo é para TV? Peça para manter o texto a pelo menos 5% de cada borda.
+watch:
+  - { title: Texto bem embaixo, text: "A parte de baixo precisa de mais espaço livre, porque os apps colocam ali os próprios textos e botões." }
+  - { title: Os mesmos números para todo app, text: "Cada app coloca os botões em lugares diferentes. Procure os números do app em que você vai postar." }

@@ -1,0 +1,17 @@
+from: "49006f98"
+definition: Movimento que começa devagar e vai ganhando velocidade.
+says:
+  - O carro já sai na velocidade máxima.
+  - A pedra deveria cair cada vez mais rápido.
+  - O foguete tinha que ir acelerando na subida.
+search: [começar devagar e acelerar, ir pegando velocidade, aceleração suave no começo, sair devagar e terminar rápido, arrancada do carro, movimento começa rápido demais]
+prompt: >-
+  Mova com **ease in**: comece devagar e acelere até sair da tela ou bater em
+  alguma coisa. Não comece na velocidade máxima. Deixe a parte lenta curta, para
+  não parecer um atraso.
+adjust:
+  - Parece que demora para começar? Peça um tempo total menor.
+  - Ainda começa de repente? Peça um começo mais lento.
+watch:
+  - { title: Menus e botões, text: "O começo lento pode dar a impressão de que nada aconteceu. Para o que abre depois de um clique, use ease out." }
+  - { title: Parada brusca, text: "A velocidade é maior no fim, e parar ali dá um tranco. Use quando a coisa sai da tela ou bate em outra." }

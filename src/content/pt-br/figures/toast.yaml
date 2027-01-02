@@ -1,0 +1,8 @@
+"A small app window.": "Uma janela pequena de app."
+"Save is clicked, and the message “Saved” appears in the corner, stays for a while and leaves.": "Depois de um clique em Salvar, a mensagem “Salvo” aparece no canto, fica um tempo e some."
+"The message stays for # s and leaves by itself.": "A mensagem fica # s e some sozinha."
+"Without it, you click Save and nothing answers.": "Sem isso, você clica em Salvar e nada responde."
+"Save": "Salvar"
+"Saved": "Salvo"
+"stays # s": "fica # s"
+"click, then nothing": "clique, e nada"

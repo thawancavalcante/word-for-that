@@ -1,0 +1,8 @@
+"An app and a server.": "Um app e um servidor."
+"A request goes from the app through a door called API into the server, and the answer comes back through it.": "Uma requisição sai do app, passa por uma porta chamada API e chega ao servidor, e a resposta volta pela mesma porta."
+"API": "API"
+"The app asks in the agreed way, so the server answers: #°.": "O app pede do jeito combinado, e o servidor responde: #°."
+"With no agreed way to ask, the app guesses.": "Sem um jeito combinado de pedir, o app tenta adivinhar."
+"No answer comes.": "Não vem resposta."
+"weather, Rio": "clima, Rio"
+"hot in Rio?": "calor no Rio?"

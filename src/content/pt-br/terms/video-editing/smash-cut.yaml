@@ -1,0 +1,17 @@
+from: "f0464b2a"
+definition: Um corte repentino entre dois momentos opostos.
+says:
+  - A parte barulhenta entra suave demais e não assusta.
+  - Ele diz que nada vai dar errado e, do nada, vira um caos.
+  - A piada só funciona se o resto vier de repente.
+search: [do silêncio ao barulho de repente, corte para dar susto, acordar de um pesadelo, corte de piada, grito que corta para o silêncio, mudança brusca para fazer rir]
+prompt: >-
+  Faça um **smash cut** do plano calmo (trecho sem corte) ao barulhento: troque
+  imagem e som juntos, sem transição. O primeiro fica quieto até o fim, e o segundo
+  já começa no barulho.
+adjust:
+  - A mudança não surpreende ninguém? Peça mais silêncio no plano calmo e um começo mais alto no barulhento.
+  - As pessoas já esperam o corte? Peça que ele venha mais cedo, antes de o plano calmo parecer terminado.
+watch:
+  - { title: Usar demais, text: "Repetido muitas vezes, ele deixa de surpreender." }
+  - { title: Só um susto, text: "Os dois momentos devem ser opostos por um motivo, como uma promessa e o que acontece de verdade." }

@@ -1,0 +1,17 @@
+from: "a7357c2d"
+aliases: [dither]
+definition: Pontos de poucas cores que, juntos, parecem ter mais cores.
+says:
+  - O céu da minha imagem vira listras feias.
+  - Só posso usar quatro cores, e faltam tons.
+  - Com poucas cores, a sombra muda em degraus.
+search: [misturar duas cores com pontinhos, visual de jogo antigo com poucas cores, listras no degradê, faixas no gradiente, degradê com poucas cores, imagem pontilhada]
+prompt: >-
+  Use **dithering** para misturar minhas poucas cores: ponha pontos pequenos de duas
+  cores lado a lado, para que de longe pareçam uma cor intermediária. Mude aos poucos
+  a quantidade de cada uma, para não aparecerem listras. Não adicione cores novas.
+adjust:
+  - A imagem parece áspera? Peça pontos menores ou algumas cores a mais.
+watch:
+  - { title: Imagem clara demais, text: "No lugar de um cinza médio, pontos pretos e brancos em quantidades iguais parecem claros demais. Peça menos pontos brancos ali, até a área ficar tão escura quanto esse cinza." }
+origin: O nome provavelmente vem de uma palavra antiga do inglês que quer dizer “tremer”.

@@ -1,0 +1,20 @@
+from: "f0af14b5"
+aliases: [pity timer]
+definition: Depois de muito azar, o prêmio bom vem com certeza.
+says:
+  - Uns abrem cem baús e nunca ganham a espada.
+  - Quem tem azar desiste do meu jogo.
+  - Já tentei tantas vezes e continuo sem nada.
+search: [garantir o item raro depois de muitas tentativas, proteção contra azar, hard pity, soft pity, prêmio garantido no gacha, contador de tentativas, jogador azarado]
+prompt: >-
+  Adicione um **pity system** ao prêmio mais raro: conte as tentativas de cada
+  jogador desde o último prêmio. Se ele não ganhar antes da tentativa **{value}**,
+  o prêmio dela é garantido. Cada vez que ele ganhar, recomece a conta. Mostre sempre
+  a conta ao jogador.
+control: Prêmio certo na tentativa
+adjust:
+  - Os jogadores desistem antes do prêmio garantido? Peça que ele venha mais cedo, como na tentativa 6.
+  - O prêmio não parece raro? Peça que o prêmio garantido venha mais tarde, como na tentativa 16.
+watch:
+  - { title: Achar que está quase, text: "Antes do limite, três tentativas ruins não melhoram a próxima. Só alguns jogos também aumentam a chance aos poucos." }
+  - { title: Não dizer quais tentativas contam, text: "Muitos jogos contam cada tipo de baú separado. Avise, ou as pessoas vão esperar o prêmio garantido no baú errado." }

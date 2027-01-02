@@ -1,0 +1,19 @@
+from: "2455a0c3"
+aliases: [RGB split, aberração cromática]
+definition: As cores se separam nas bordas das coisas, mais ainda perto dos cantos.
+says:
+  - Quero bordas vermelhas e azuis nas coisas.
+  - As cores não se alinham, como em TV ruim.
+  - Minha foto tem linhas coloridas finas nas bordas.
+search: [franja colorida na foto, borda vermelha e azul, efeito glitch, efeito de tv quebrada, cores separadas nos cantos, sombra colorida na imagem]
+prompt: >-
+  Adicione **chromatic aberration**: separe o vermelho, o verde e o azul da imagem,
+  em **{value}** nos cantos e cada vez menos até o meio. Deixe menus e textos por
+  cima, sem o efeito.
+control: Chromatic aberration
+adjust:
+  - As coisas perto dos cantos parecem duplicadas? Peça menos chromatic aberration, como 3 px.
+  - Ninguém percebe? Peça mais chromatic aberration, como 9 px.
+watch:
+  - { title: Cores separadas no meio, text: "Se as cores se separam igual na imagem inteira, rostos e coisas pequenas parecem fora de foco. Peça que o meio fique sem o efeito." }
+  - { title: Ligada o tempo todo, text: "Quando é forte, ela cansa os olhos. Use por um instante, como na hora de um golpe, ou deixe bem fraca." }

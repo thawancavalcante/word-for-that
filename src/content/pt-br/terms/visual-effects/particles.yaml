@@ -1,0 +1,18 @@
+from: "93814286"
+aliases: [particle system, partículas, sistema de partículas]
+definition: Muitas imagens pequenas que, juntas, parecem fogo, fumaça ou faíscas.
+says:
+  - A explosão é só uma imagem parada.
+  - Quero poeira quando ele cai no chão.
+  - Quero que isso solte brilhinhos.
+search: [faíscas voando, fumaça saindo do motor, chuva de confete, um monte de pontinhos voando, explosão sem graça, brilhinhos em volta do item]
+prompt: >-
+  Adicione **particles** à explosão: lance **{value}** faíscas pequenas em direções
+  aleatórias. Elas caem, encolhem e somem em 0,8 s.
+control: Particles
+adjust:
+  - Está difícil ver o que acontece? Peça menos, como 20.
+  - A explosão ainda parece fraca? Peça mais, como 100.
+watch:
+  - { title: Muitas de uma vez, text: "Milhares delas podem deixar o jogo lento. Teste em um celular fraco." }
+  - { title: Todas iguais, text: "Varie um pouco o tamanho, a velocidade e a direção, ou elas ficam parecendo uma estampa." }

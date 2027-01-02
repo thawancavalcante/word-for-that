@@ -1,0 +1,19 @@
+from: "fab1e679"
+aliases: [corte em J]
+definition: Você ouve o próximo plano (trecho sem corte) antes de ver.
+says:
+  - A mudança de cena é brusca demais.
+  - Os cortes da conversa parecem duros.
+  - Quero ouvir a voz dela antes de ela aparecer.
+search: [som começa antes da imagem, adiantar o áudio, ouvir antes de ver, voz entra antes da pessoa, puxar o som da próxima cena, som do próximo plano entra antes]
+prompt: >-
+  Faça um **J-cut** entre os dois planos: comece o som do segundo **{value}** antes
+  da imagem dele. Até lá, continue mostrando o primeiro.
+control: J-cut
+adjust:
+  - O corte ainda parece duro? Peça que o som comece mais cedo, como 1,2 s antes.
+  - As pessoas estranham a voz, sem saber de onde vem? Peça menos, como 0,4 s antes.
+watch:
+  - { title: Duas vozes juntas, text: "Se a primeira pessoa ainda está falando, o som adiantado cobre as palavras dela." }
+  - { title: Em todos os cortes, text: "Usado o tempo todo, o J-cut deixa de puxar as pessoas para o próximo plano." }
+origin: Na linha do tempo do programa de edição, o som sobra para a esquerda, embaixo da imagem, como o pé da letra J.

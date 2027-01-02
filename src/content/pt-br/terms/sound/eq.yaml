@@ -1,0 +1,20 @@
+from: "108b83df"
+aliases: [equalizer, equalization, equalizador, equalização]
+definition: Aumenta algumas partes do som, como os agudos, e baixa outras.
+says:
+  - A música é só grave, sem brilho nenhum.
+  - O baixo é tão forte que não ouço o resto.
+  - Esta música parece apagada perto das outras.
+search: [menos grave e mais agudo, tirar o excesso de grave, dar mais brilho à música, aumentar o grave, som embolado, controles de cada frequência, voz abafada e sem brilho]
+prompt: >-
+  Use **EQ** na música, que está pesada: baixe a parte grave em **{value}**,
+  aumente a aguda na mesma medida e deixe a do meio como está. Compare com o
+  original no mesmo volume e pare antes que o som fique estridente.
+control: EQ
+adjust:
+  - A música ainda está pesada? Peça mais EQ, como 8 dB.
+  - Ficou fina e estridente? Peça menos EQ, como 4 dB.
+watch:
+  - { title: Copiar números, text: "Os números que serviram para uma música podem não servir para a sua. Mude um pouco, ouça e mude de novo." }
+  - { title: Cortar demais, text: "Cada parte dá ao som um pouco da personalidade dele. Se você tira muito, ela vai embora junto." }
+origin: É a abreviação de equalizer, ou equalizador. Os primeiros serviam para as linhas de telefone levarem igualmente bem os graves e os agudos da voz.

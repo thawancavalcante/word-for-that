@@ -1,0 +1,19 @@
+from: "7c3f3acb"
+aliases: [B-reel, imagens de apoio]
+definition: Trechos extras (planos) que cobrem um corte ou mostram o assunto.
+says:
+  - São cinco minutos de um rosto falando.
+  - Ele fala do produto, mas eu só vejo a cara dele.
+  - Dá para ver onde eu juntei dois pedaços da entrevista.
+search: [cobrir o corte da entrevista, imagens por cima da voz, mostrar o produto enquanto eu falo, vídeo só com uma pessoa falando, imagens de cobertura, colocar outro vídeo por cima da fala]
+prompt: >-
+  Coloque **B-roll** por cima da entrevista: quando a pessoa falar de uma coisa,
+  mostre essa coisa. Cubra também cada corte entre dois trechos. A voz continua
+  igual o tempo todo, e depois a imagem volta para a pessoa.
+adjust:
+  - O corte ainda aparece? Peça que o plano extra comece antes do corte e termine depois dele.
+  - As imagens não combinam com a fala? Peça planos que mostrem o que é dito naquele momento.
+watch:
+  - { title: Planos que acabam cedo demais, text: "Grave cada plano extra por mais tempo do que precisa. Se ele for curto, pode não cobrir o corte." }
+  - { title: Não ter o que mostrar, text: "Escolha os planos extras antes de gravar. Depois da entrevista, muitas vezes já é tarde." }
+origin: No começo de Hollywood, os filmes tinham um rolo A, com os planos principais, e um segundo rolo, o B, com os extras.

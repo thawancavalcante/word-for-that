@@ -1,0 +1,22 @@
+from: "34cf6aab"
+aliases: [desfoque de movimento]
+definition: O que é rápido deixa um borrão no caminho por onde passa.
+says:
+  - Parece travado quando se move rápido.
+  - O carro não parece rápido.
+  - A bola pula de um lugar para outro.
+search: [borrão de velocidade, borrar o que se move rápido, sensação de velocidade, efeito de velocidade, movimento picotado, imagem borrada no movimento]
+prompt: >-
+  Adicione **motion blur** aos objetos rápidos: borre cada um ao longo do caminho, em
+  **{value}** da distância que ele anda em um quadro. Mantenha os menus nítidos, e crie
+  uma opção para desligar o efeito.
+control: Motion blur
+adjust:
+  - Está difícil ver o que se move? Peça menos motion blur, como 20%.
+  - Ainda parece travado? Peça mais, como 80%.
+watch:
+  - { title: Borrar tudo, text: "Os menus e as coisas lentas devem continuar nítidos." }
+  - { title: Sem opção para desligar, text: "Alguns jogadores passam mal ou não conseguem acompanhar o jogo com esse efeito." }
+origin: "As câmeras de cinema fazem isso sozinhas: o obturador, a peça que deixa a luz entrar, costuma ficar aberto durante metade de cada quadro, ou seja, de cada imagem do filme. Por isso, 50% parece um filme."
+related:
+  Frame: Cada uma das imagens paradas que formam um vídeo ou um jogo em movimento.

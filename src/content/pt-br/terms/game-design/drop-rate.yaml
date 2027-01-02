@@ -1,0 +1,19 @@
+from: "b1c47065"
+aliases: [drop chance, taxa de drop]
+definition: A chance de um item aparecer.
+says:
+  - A melhor espada já sai no primeiro baú.
+  - No meu jogo, item raro não tem nada de raro.
+  - Todo inimigo deixa a mesma coisa quando morre.
+search: [loot table, chance de cair item, deixar um item raro, itens aleatórios no baú, item cai toda hora, porcentagem de cada item]
+prompt: >-
+  Dê ao item mais raro uma **drop rate** de **{value}**: cada baú ou inimigo tem
+  essa chance de trazer o item. As tentativas anteriores nunca mudam a chance da
+  próxima. Ponha as chances de todos os itens em uma lista e mostre ao jogador.
+control: Drop rate
+adjust:
+  - O item não parece especial? Peça uma drop rate menor, como 5%.
+  - Os jogadores desistem antes de achar? Peça uma drop rate maior, como 20%.
+watch:
+  - { title: Achar que 1% são 100 tentativas, text: "Cada tentativa é uma chance nova, e 100 delas não garantem nada. Com 1%, cerca de 37 em cada 100 jogadores continuam sem o item depois de 100 tentativas." }
+  - { title: Esconder a chance e cobrar, text: "Se as pessoas pagam com dinheiro de verdade por itens aleatórios, mostre as chances antes. Em alguns países, a lei exige." }

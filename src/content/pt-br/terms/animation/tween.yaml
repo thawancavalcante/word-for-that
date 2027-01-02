@@ -1,0 +1,20 @@
+from: "237b9caf"
+aliases: [inbetween, interpolation, interpolação]
+definition: O computador faz os quadros (imagens) que ficam entre duas poses.
+says:
+  - Desenhei o começo e o fim, e não quero desenhar o resto.
+  - De repente, já está no outro lugar.
+  - Dá para desenhar o que falta para mim?
+search: [preencher entre uma pose e outra, desenhos do meio, quadros que faltam, criar imagens intermediárias, completar a animação sozinho, intervalação]
+prompt: >-
+  Adicione um **tween** da primeira pose à segunda: faça **{value}** quadros entre
+  elas, para o movimento não pular. Não mude as duas poses. O movimento inteiro tem
+  que durar o mesmo que antes.
+control: Tween
+adjust:
+  - Ainda pula? Peça mais quadros no meio, como 15.
+  - Devia parecer desenhado à mão? Peça menos quadros no meio, como 5.
+watch:
+  - { title: Mais quadros podem deixar o movimento lento, text: "Se cada quadro fica na tela pelo mesmo tempo, mais quadros dão um movimento mais longo. Diga quanto ele tem que durar." }
+  - { title: Dois tweens na mesma coisa, text: "Se dois deles movem a mesma coisa ao mesmo tempo, brigam pelo lugar dela. Pare o primeiro antes de começar o segundo." }
+origin: "Vem de “in-betweening”: desenhar as imagens que ficam entre duas principais."

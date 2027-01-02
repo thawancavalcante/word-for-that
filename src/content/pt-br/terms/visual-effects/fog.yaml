@@ -1,0 +1,20 @@
+from: "012ea743"
+aliases: [distance fog, depth fog, neblina]
+definition: O que está longe vai se apagando até virar uma cor só.
+says:
+  - Os morros do fundo parecem perto demais.
+  - Dá para ver onde o mundo acaba de repente.
+  - Quero as montanhas sumindo aos poucos no céu.
+search: [neblina ao longe, coisas distantes mais claras, esconder o fim do mapa, montanha sumindo no horizonte, névoa no fundo, o mapa acaba do nada]
+prompt: >-
+  Adicione **fog** ao fundo: quanto mais longe uma coisa está, mais ela se apaga em
+  uma cor só, até **{value}** nas mais distantes. Use a cor do céu, para tudo se
+  misturar. Deixe nítido o que está perto da câmera.
+control: Fog
+adjust:
+  - As coisas distantes ainda parecem perto? Peça mais fog, como 80%.
+  - Está difícil ver para onde ir? Peça menos fog, como 30%.
+watch:
+  - { title: Cor que não combina, text: "Se o céu tem outra cor, as coisas distantes parecem recortes de papel na frente dele. Peça a mesma cor nos dois." }
+  - { title: Faixas de cor, text: "Uma fog forte pode mostrar faixas em vez de uma mudança suave. Procure por elas no céu e, se aparecerem, peça uma transição mais lisa." }
+origin: Muitos jogos dos anos 1990 usavam fog para esconder que não conseguiam desenhar as coisas distantes.

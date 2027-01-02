@@ -1,0 +1,20 @@
+from: "b08c1800"
+aliases: [stereo panning]
+definition: Colocar um som mais para a esquerda ou mais para a direita.
+says:
+  - O carro está à direita, mas o som vem do meio.
+  - Não dá para ouvir de que lado está o inimigo.
+  - No fone, tudo sai do mesmo lugar.
+search: [som só de um lado, som na esquerda ou na direita, som em um ouvido só, som acompanha o personagem na tela, passos de um lado só, separar o som no fone]
+prompt: >-
+  Use **panning** para cada som vir do lado em que o personagem ou objeto aparece:
+  leve o som **{value}** para esse lado. 0% é o meio, e 100% é uma caixa de som
+  sozinha. Deixe no meio os sons graves, como o baixo ou um tambor grande.
+control: Panning
+adjust:
+  - O som ainda parece vir do meio? Peça mais panning, como 80%.
+  - Um dos ouvidos não ouve quase nada? Peça menos panning, como 40%.
+watch:
+  - { title: Ouvir só em estéreo, text: "Muitas caixas pequenas juntam a esquerda e a direita em um som só. Nelas, um som muito para o lado fica mais fraco. Teste ali também." }
+  - { title: Tirar os graves do meio, text: "Levar o baixo ou um tambor grande muito para o lado exige um bom motivo. Deixe no meio." }
+origin: Vem de panorama, uma vista ampla, como a de uma câmera que gira de um lado para o outro.

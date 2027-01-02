@@ -1,0 +1,19 @@
+from: "a2e436f2"
+aliases: [colour grading]
+definition: Mudar as cores do vídeo para criar um clima.
+says:
+  - A parte triste parece tão alegre quanto a festa.
+  - Quero tudo com cara de fim de tarde de verão.
+  - A imagem está sem vida, do jeito que saiu da câmera.
+search: [deixar o vídeo com cara de filme, deixar as cores mais quentes, filtro de cor no vídeo, mudar o clima com a cor, vídeo com cores lavadas, dar um tom triste ao vídeo, sombras azuis e pele laranja]
+prompt: >-
+  Primeiro, deixe as cores dos planos (trechos sem corte) parecidas e naturais.
+  Depois, aplique **color grading** com força de **{value}**: cores quentes na parte
+  feliz, escuras e apagadas na triste. A pele deve parecer real.
+control: Color grading
+adjust:
+  - Quase não dá para sentir o clima? Peça um color grading mais forte, como 70%.
+  - As cores parecem falsas? Peça um color grading mais fraco, como 30%.
+watch:
+  - { title: Criar o clima antes de igualar as cores, text: "Primeiro corrija as cores dos planos, para ficarem naturais e parecidas. Essa etapa se chama color correction." }
+  - { title: Coisas com a cor errada, text: "Todo mundo conhece a cor da pele e a da placa de pare. Se elas mudam demais, o vídeo parece falso." }

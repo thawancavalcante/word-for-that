@@ -1,0 +1,17 @@
+from: "4b28b3d3"
+definition: Voltar para a última versão que funcionava.
+says:
+  - Desde a atualização de hoje cedo, ninguém consegue entrar.
+  - A versão nova está quebrada. Quero a antiga.
+  - Dá para desfazer o que acabei de colocar no ar?
+search: [desfazer uma atualização, voltar à versão antiga do site, o site quebrou depois da atualização, desfazer deploy, restaurar a versão anterior, voltar atrás em produção]
+prompt: >-
+  Faça um **rollback**: traga de volta a última versão que funcionava. Antes,
+  confira o que mudou no banco de dados e nas configurações desde então, e diga
+  se ela ainda funciona com isso. Não apague a versão com erro nem nenhum dado.
+adjust:
+  - A versão antiga também falha? Pergunte o que mais mudou, como o banco de dados, uma configuração ou outro serviço.
+  - Voltar demora demais? Peça um jeito de fazer isso em um passo só, com as últimas versões sempre prontas.
+watch:
+  - { title: Esperar que os dados também voltem, text: "Só o código volta. O banco de dados, as configurações e os outros serviços ficam como estão agora, e a versão antiga tem que funcionar com eles." }
+  - { title: Confundir dois rollbacks, text: "Em um banco de dados, ROLLBACK cancela uma transaction, um grupo de mudanças, que ainda não terminou. Aqui, é o app inteiro que volta para uma versão mais antiga." }

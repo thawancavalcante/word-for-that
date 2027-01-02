@@ -1,0 +1,18 @@
+from: "fb5f29c1"
+aliases: [core gameplay loop]
+definition: As poucas ações que o jogador repete o jogo inteiro.
+says:
+  - É divertido por cinco minutos, depois não tem o que fazer.
+  - O jogador junta moedas, mas nunca usa.
+  - O jogo tem muitas partes, e nada liga uma à outra.
+search: [loop de gameplay, ciclo do jogo, o que o jogador faz o tempo todo, sem motivo para continuar jogando, "lutar, ganhar moedas e melhorar", atividade principal do jogo, o que o jogador mais repete]
+prompt: >-
+  Defina o **core loop** do meu jogo em três passos: o que o jogador faz, o que
+  ele ganha e como isso ajuda a fazer tudo de novo. Construa só isso primeiro,
+  para eu testar se é divertido.
+adjust:
+  - Fica chato? Peça algo novo a cada volta, como um inimigo diferente.
+  - Parece sem sentido? Pergunte para que serve o prêmio.
+watch:
+  - { title: Prêmio sem uso, text: "Se as moedas não compram nada, não há motivo para dar mais uma volta." }
+  - { title: Construir o resto primeiro, text: "Menus, mapas e histórias não salvam um core loop sem graça." }

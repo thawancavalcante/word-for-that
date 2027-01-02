@@ -1,0 +1,17 @@
+from: "b760816a"
+definition: Uma marca pequena que mostra um número ou um estado.
+says:
+  - Tenho que abrir as mensagens só para ver se há novas.
+  - Mostre no ícone quantas coisas estão me esperando.
+  - Quero ver quem está online sem abrir o chat.
+search: [bolinha vermelha no ícone, número em cima do sininho, contador de mensagens não lidas, bolinha de notificação, pontinho verde de quem está online, etiqueta de novo no menu]
+prompt: >-
+  Coloque um **badge** no ícone: uma marca redonda e pequena no canto de cima, à
+  direita, com o número de novidades. Acima de 99, escreva 99+. Se for zero, não mostre
+  nada. Quando o número não importar, use só um ponto.
+adjust:
+  - Cobre o ícone? Peça uma marca menor, com metade para fora do canto.
+  - Números demais na tela? Peça só um ponto onde a quantidade não importa.
+watch:
+  - { title: O único aviso de algo importante, text: "Uma marca pequena passa despercebida. Se for importante, avise também na página." }
+  - { title: Um ponto que ninguém entende, text: "O badge sem número se chama dot badge. Use só onde o sentido do ponto é claro. Se não for, escreva um número ou uma palavra." }

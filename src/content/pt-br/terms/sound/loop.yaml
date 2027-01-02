@@ -1,0 +1,18 @@
+from: "b98b09ba"
+aliases: [audio loop]
+definition: Um som que recomeça tão bem que você não percebe a emenda.
+says:
+  - Ouço um clique toda vez que a chuva recomeça.
+  - O som de fundo tem um buraco a cada poucos segundos.
+  - O motor tem que roncar sem fim com um arquivo curto.
+search: [repetir um som sem parar, clique quando a música recomeça, som de fundo infinito, emenda do som aparece, música que não acaba, silêncio quando o áudio repete]
+prompt: >-
+  Transforme este som em um **loop**: quando ele acabar, comece de novo na hora,
+  sem silêncio nem clique entre o fim e o começo. Os dois precisam ter o mesmo
+  volume e se encaixar. Pare o som quando a cena terminar.
+adjust:
+  - Dá para ouvir um clique quando o som recomeça? Peça para juntar o fim e o começo com um crossfade bem curto.
+  - Há um buraco quando o som recomeça? Peça para tirar o silêncio das duas pontas do arquivo.
+watch:
+  - { title: Cortar em qualquer lugar, text: "Se o fim e o começo da onda não se encontram, ela dá um salto ali, e você ouve um clique." }
+  - { title: Salvar em MP3, text: "As pontas podem deixar de se encaixar. Salve o som em um formato que não perde nada, como WAV." }

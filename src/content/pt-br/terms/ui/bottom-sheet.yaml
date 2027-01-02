@@ -1,0 +1,19 @@
+from: "e9536d3e"
+definition: Um painel que sobe da parte de baixo da tela.
+says:
+  - Quando toco em um lugar, o mapa some.
+  - Quero puxar os detalhes por cima do mapa.
+  - Mostre um pouco, e mais quando eu puxar.
+search: [painel que sobe de baixo no celular, detalhes embaixo do mapa, cartão que desliza de baixo para cima, menu de compartilhar do celular, puxar para cima para ver mais, janela que sobe na tela do celular]
+prompt: >-
+  No celular, use um **bottom sheet** para mostrar os detalhes do que foi tocado: um
+  painel que sobe da borda de baixo e cobre **{value}** da tela. Uma alça pequena no
+  topo serve para arrastar o painel. A página acima dele continua funcionando.
+  Coloque também um botão de fechar.
+control: Bottom sheet
+adjust:
+  - Esconde o que está atrás? Peça um painel mais baixo, como 40%.
+  - Cabe pouca coisa para ler? Peça um painel mais alto, como 60%.
+watch:
+  - { title: Fechar só com um gesto, text: "Muitas pessoas não descobrem que dá para arrastar o painel. Coloque um botão de fechar bem visível." }
+  - { title: Páginas longas dentro dele, text: "Ele serve para uma olhada rápida. Se há muito para ler ou muitos passos, abra uma página inteira." }

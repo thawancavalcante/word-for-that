@@ -1,0 +1,19 @@
+from: "d5eafd64"
+aliases: [mutex]
+definition: Enquanto uma tarefa usa alguma coisa, as outras esperam.
+says:
+  - Alguém salvou, e o que eu mudei sumiu.
+  - Dois programas estragam o mesmo arquivo.
+  - Só uma pessoa por vez deveria editar isto.
+search: [um de cada vez, duas pessoas editando a mesma coisa, fazer os outros esperarem, bloquear arquivo enquanto alguém edita, alguém salvou por cima do meu, travar o registro durante a edição]
+prompt: >-
+  Use um **lock** aqui: enquanto uma tarefa muda este arquivo ou esta linha, as
+  outras esperam e leem a versão nova antes de mudar. Libere o lock no fim da
+  tarefa, mesmo se der erro. Se uma tarefa esperar demais, pare e mostre uma
+  mensagem.
+adjust:
+  - As outras esperam demais? Peça um lock só no arquivo ou na linha que muda, não em tudo.
+  - Uma tarefa espera e nunca continua? Peça um limite para a espera, como 5 s, e depois uma mensagem.
+watch:
+  - { title: Duas tarefas que esperam uma pela outra, text: "A tarefa A está com o arquivo e quer a foto. A tarefa B está com a foto e quer o arquivo. As duas esperam para sempre. Peça que toda tarefa pegue primeiro o arquivo e depois a foto." }
+  - { title: Deixar fechado enquanto a pessoa pensa, text: "Se alguém abre um formulário e vai almoçar, todos os outros esperam. Peça para usar o lock só na hora de salvar e para conferir antes se ninguém mais mudou nada." }

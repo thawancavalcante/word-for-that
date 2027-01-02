@@ -1,0 +1,19 @@
+from: "febea1bb"
+aliases: [percent-done indicator, barra de progresso]
+definition: Uma barra que vai enchendo e mostra quanto falta.
+says:
+  - Não faço ideia de quanto esse envio vai demorar.
+  - Está nisso há um minuto. Já está acabando?
+  - Diga quantos dos meus arquivos já foram.
+search: [barra que enche enquanto envia o arquivo, mostrar a porcentagem pronta, quanto falta do download, barrinha de carregamento, barra de porcentagem, quanto tempo falta para terminar]
+prompt: >-
+  Mostre uma **progress bar** enquanto uma tarefa longa roda: uma barra que enche da
+  esquerda para a direita e nunca volta. Ela segue o trabalho real: com **{value}**
+  pronto, a mesma parte da barra está cheia. Escreva a porcentagem ao lado.
+control: Trabalho pronto
+adjust:
+  - A barra corre até o fim e fica esperando lá? Peça que ela só cresça quando uma parte do trabalho fica pronta.
+  - Não dá para parar uma tarefa longa? Peça um botão Cancelar ao lado da barra.
+watch:
+  - { title: Uma progress bar para uma espera curta, text: "Use uma progress bar para esperas de 10 s ou mais. Para poucos segundos, basta um spinner, o círculo que gira. Para uma página que carrega, use uma skeleton screen, com blocos no lugar do conteúdo." }
+  - { title: Uma barra com velocidade inventada, text: "Se o app não consegue medir o trabalho, a barra mente. Use um spinner e diga em palavras o que está acontecendo." }

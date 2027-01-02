@@ -1,0 +1,20 @@
+from: "a61a94e4"
+aliases: [catch-up, rubber-band AI]
+definition: Quem está atrás recebe ajuda para alcançar os outros.
+says:
+  - Um erro no começo e a corrida está perdida.
+  - Um carro dispara na frente e a corrida perde a graça.
+  - Quero que o último ainda tenha chance.
+search: [manter a corrida disputada, ajuda para quem está em último, carro lento ganha velocidade, carro do computador sempre na minha cola, adversário me alcança do nada, elástico na corrida]
+prompt: >-
+  Adicione **rubber banding**: em cada volta ou rodada, quem está atrás recebe uma
+  ajuda que tira cerca de **{value}** da diferença. A ajuda diminui junto com a
+  diferença e nunca dá o primeiro lugar a ninguém. Evite saltos de velocidade.
+control: Diferença tirada por volta
+adjust:
+  - Um erro ainda decide a corrida? Peça mais ajuda, como 60%.
+  - Não adianta estar na frente? Peça menos ajuda, como 20%.
+watch:
+  - { title: Vantagem que não vale nada, text: "Quem joga bem e sempre perde a vantagem se sente enganado. Alguns até ficam em segundo lugar de propósito, para receber a ajuda." }
+  - { title: Confundir com conexão lenta, text: "Em jogos online, rubber banding também é quando a conexão ruim puxa o personagem de volta para um lugar anterior." }
+origin: Vem da imagem de um elástico (rubber band, em inglês) que prende dois carros um ao outro.

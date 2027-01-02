@@ -1,0 +1,18 @@
+from: "90b5e141"
+aliases: [stacking]
+definition: Vários sons tocados juntos para formar um só.
+says:
+  - Minha explosão é só um estalinho fraco.
+  - O soco faz um barulho seco, mas não tem peso.
+  - Uma gravação sozinha não tem força.
+search: [deixar o efeito sonoro maior, juntar vários sons em um, efeito sonoro fraco, sons em camadas, explosão sem força, dar mais peso ao som]
+prompt: >-
+  Crie este som com **layering**: toque três sons que começam no mesmo instante,
+  para parecerem um só. Cada um tem a sua função: um começo seco, um corpo grave
+  e um final longo. Se o resultado ficar alto demais, baixe os três.
+adjust:
+  - O resultado ainda parece fraco? Peça para aumentar a camada grave.
+  - Você ouve três sons, e não um? Peça que todos comecem no mesmo instante.
+watch:
+  - { title: Dois sons graves ao mesmo tempo, text: "Um cobre o outro. Fique com um deles e dê uma função diferente a cada uma das outras camadas." }
+  - { title: Somar sons sem motivo, text: "Cada camada deixa o resultado mais alto, até os picos serem cortados. Quase todo som forte precisa só de 2 a 4 camadas." }

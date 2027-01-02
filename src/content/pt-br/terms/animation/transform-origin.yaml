@@ -1,0 +1,17 @@
+from: "4d337d7b"
+definition: O ponto de onde uma coisa cresce ou em torno do qual ela gira.
+says:
+  - O menu cresce do meio, e não do botão.
+  - O ponteiro do relógio gira pelo meio.
+  - Tinha que abrir do canto em que eu cliquei.
+search: [cresce do lugar errado, gira no ponto errado, abrir a partir do canto, ponto de giro, menu sai do botão, mudar o eixo de rotação]
+prompt: >-
+  Quando um menu abrir, coloque o **transform origin** dele no canto junto ao botão.
+  Esse canto fica parado enquanto o resto cresce, e o menu parece sair do botão.
+  Comece perto do tamanho final, não do zero.
+adjust:
+  - Parece vir do nada? Peça o ponto mais perto do botão.
+  - Gira em torno do lugar errado? Peça um giro em torno de uma ponta, como uma porta.
+watch:
+  - { title: Ninguém escolheu o ponto, text: "Em uma página da web, quase tudo cresce do próprio meio se você não disser nada. Isso serve para uma janela no centro da tela, não para um menu." }
+  - { title: Crescer do zero, text: "Aí o menu parece surgir do nada. Comece com cerca de 90% do tamanho. A figura começa menor, para você ver de onde ele cresce." }

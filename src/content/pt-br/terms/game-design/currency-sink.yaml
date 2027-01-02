@@ -1,0 +1,19 @@
+from: "f17a98af"
+aliases: [gold sink]
+definition: Algo que tira dinheiro do jogo, para o que sobra não perder valor.
+says:
+  - Todo mundo é rico, então o ouro não vale nada.
+  - Os preços entre jogadores sobem toda semana.
+  - Uns têm milhões, e quem chega não compra nada.
+search: [inflação no jogo, moedas demais no jogo, fazer o jogador gastar dinheiro, custo de conserto, taxas e impostos no jogo, economia do jogo quebrada, tirar moedas da economia]
+prompt: >-
+  Adicione um **currency sink**: consertos, taxas e coisas legais para comprar tiram
+  cerca de **{value}** das moedas que os jogadores ganham. Elas saem do jogo, sem ir
+  para outro jogador. Me mostre quantas entram e saem por dia.
+control: Moedas retiradas
+adjust:
+  - Os preços ainda sobem rápido? Peça para tirar mais moedas, como 90%.
+  - Ninguém consegue juntar para nada? Peça para tirar menos moedas, como 50%.
+watch:
+  - { title: Contar vendas entre jogadores, text: "Quando um jogador paga outro, as moedas só mudam de mão. Elas continuam no jogo." }
+  - { title: Taxa com cara de castigo, text: "Se cada luta custa mais do que paga, as pessoas param de jogar. Coisas que o jogador quer comprar também tiram moedas." }

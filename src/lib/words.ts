@@ -44,7 +44,8 @@ export const english: Grammar = { fillers: FILLERS, root, equivalents: equivalen
 const FILLERS_PT = new Set(
   ('a o as os um uma uns umas e ou de do da dos das em no na nos nas num numa por pelo pela pelos pelas pra pras pro pros para com que se ao aos ' +
   'eu ele ela eles elas voce voces me te lhe meu minha meus minhas seu sua seus suas dele dela deles delas isso isto esse essa esses essas este esta estes estas aquele aquela aquilo ' +
-  'eh ser sao foi era esta estao estou estava ta to tem tenho ter tinha vai vou vao quero queria quer faz fazer faco nao mas como quando onde qual ja so ate la ai entao tambem').split(' '),
+  'eh ser sao foi era esta estao estou estava ta to tem tenho ter tinha vai vou vao quero queria quer faz fazer faco nao mas como quando onde qual ja so ate la ai entao tambem ' +
+  'preciso precisa gostaria pode podia dever devia sem ninguem alguem cada coisa coisas jeito tipo q qdo qto dps pq vc vcs tb tbm dai aqui ali nele nela neles nelas').split(' '),
 );
 
 const EQUIVALENTS_PT = [
@@ -53,12 +54,20 @@ const EQUIVALENTS_PT = [
   'pequeno minusculo', 'grande enorme gigante', 'dificil complicado', 'facil simples', 'errado incorreto', 'estranho esquisito', 'chato entediante',
   'imagem foto figura', 'celular telefone', 'conserta arruma corrige', 'escolhe seleciona', 'fala conversa',
   'pula salta', 'cai queda', 'bate acerta', 'golpe pancada porrada soco', 'refaz repete', 'inteiro todo', 'treme balanca sacode', 'aperta pressiona clica', 'trava congela', 'parede muro', 'personagem boneco',
+  'digita escreve', 'pesquisa busca', 'pedido requisicao', 'salva guarda', 'aparece surge', 'fase nivel', 'linha risco traco', 'junta soma', 'igual mesmo', 'sozinho automatico',
+  'computador pc', 'briga luta', 'musica trilha', 'embacado borrado desfocado', 'apagado escuro', 'menu lista', 'compra pagamento', 'caminho rota', 'texto letra',
 ];
+
+/** Words that end like a small form and are not one. */
+const NOT_SMALL = /^(caminho|carinho|vizinh[oa]|sozinh[oa]|cozinha|rainha|farinha|galinha|campainha|adivinha|espinho|marinha)$/;
 
 /** The same for Portuguese: "pula", "pular", "pulando", "pulou" and "pulei" give "pul", and so does "pulos". */
 export function rootPt(word: string) {
   if (word.length < 4) return word;
   const one = word.replace(/oes$/, 'ao').replace(/(..)ais$/, '$1al').replace(/ns$/, 'm').replace(/([rz])es$/, '$1').replace(/([^s])s$/, '$1');
+  // A small form is the word itself: "letrinha" is "letra", and "botaozinho" is "botao".
+  const small = NOT_SMALL.test(one) ? one : one.replace(/^(.{3,})zinh[oa]$/, '$1').replace(/^(.{3,})inh([oa])$/, '$1$2');
+  if (small !== one) return rootPt(small);
   // "cair", "caiu" and "caindo" are short: what is left is "cai".
   const fall = one.match(/^(.{1,2}ai)(?:r|u|ndo|ram|d[oa])$/)?.[1];
   if (fall) return fall;

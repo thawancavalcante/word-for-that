@@ -1,0 +1,19 @@
+from: "c98e944d"
+aliases: [onion skin]
+definition: Ver fraquinhos os desenhos de antes e de depois enquanto você faz um.
+says:
+  - Não vejo o último desenho ao fazer outro.
+  - A cada desenho, ele muda de tamanho.
+  - Quero ver a última pose por baixo da nova.
+search: [ver o desenho anterior por baixo, folha transparente para animar, casca de cebola, papel vegetal para desenhar por cima, quadro anterior transparente, copiar por cima do último desenho]
+prompt: >-
+  Adicione **onion skinning** ao editor: mostre fraquinhos, quase transparentes, os
+  quadros antes e depois deste, cada lado com sua cor. Eles não aparecem ao tocar a
+  animação nem no arquivo exportado. Coloque um botão para desligar.
+adjust:
+  - Linhas demais para entender? Peça só o quadro anterior.
+  - Não dá para avaliar o movimento inteiro? Peça mais quadros de cada lado, mais claros quanto mais longe.
+watch:
+  - { title: Antes e depois iguais, text: "Com uma cor só para os dois, você não sabe para que lado a coisa está indo. Dê uma cor a cada lado." }
+  - { title: Cópias no resultado, text: "As cópias claras só ajudam enquanto você trabalha. Confira se elas não aparecem na animação exportada." }
+origin: Onion skin, “casca de cebola”, é um papel bem fino. Os animadores enxergavam através dele e desenhavam por cima do desenho de baixo.

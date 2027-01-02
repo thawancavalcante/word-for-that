@@ -1,0 +1,20 @@
+from: "d602b97e"
+aliases: [throttling]
+definition: Agir no máximo uma vez por intervalo, mesmo se os cliques ou teclas continuarem.
+says:
+  - A página fica lenta enquanto eu rolo.
+  - Arrastar roda o código centenas de vezes.
+  - Devia mudar enquanto mexo, mas menos vezes.
+search: [rodar menos vezes durante a rolagem, limitar quantas vezes a função roda, no máximo uma vez por segundo, rodar em intervalos fixos, ignorar cliques repetidos, scroll travando a página]
+prompt: >-
+  Use **throttle** no código que roda ao rolar ou arrastar: na primeira vez, rode na
+  hora; depois, no máximo uma vez a cada **{value}**. Se algo mudar durante a
+  espera, rode de novo no fim dela, para não perder a última posição.
+control: Throttle
+adjust:
+  - Anda aos pulos? Peça um throttle mais curto, como 100 ms.
+  - Continua lento? Peça um throttle mais longo, como 300 ms.
+watch:
+  - { title: Quando só o fim importa, text: "Em um campo de busca, você quer uma busca só, depois que a digitação para. Isso é debounce, não throttle." }
+  - { title: Perder o último passo, text: "Se o último passo vem durante uma espera e é ignorado, a página termina no lugar errado." }
+origin: Em inglês, a palavra quer dizer reduzir a passagem de um fluido, fechando parte do caminho dele.

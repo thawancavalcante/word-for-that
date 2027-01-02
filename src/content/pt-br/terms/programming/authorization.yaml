@@ -1,0 +1,19 @@
+from: "570d4bb4"
+aliases: [access control, autorização, controle de acesso]
+definition: Conferir o que cada pessoa tem permissão para fazer.
+says:
+  - Mudei o link e vi a nota fiscal de outro.
+  - Qualquer um que entra consegue apagar tudo.
+  - Só o chefe deveria conseguir abrir esta página.
+search: [quem pode ver ou mudar cada coisa, permissões de usuário, só o admin pode fazer isso, uma pessoa vê os dados da outra, níveis de acesso, bloquear página para quem não pode]
+prompt: >-
+  Adicione **authorization** a este app: cada vez que alguém quiser ver ou mudar
+  um item, como uma foto, o servidor confere se essa pessoa pode fazer isso, e
+  não só se ela fez login. Se nenhuma regra permitir, recuse. Esconder o botão
+  não basta.
+adjust:
+  - As pessoas veem os itens umas das outras? Peça que o servidor confira, a cada vez, se o item é de quem quer ver.
+  - Alguém não consegue abrir o que precisa? Peça uma regra que permita isso, sem tirar a conferência.
+watch:
+  - { title: Confundir com authentication, text: "Authentication, ou autenticação, confere quem você é, por exemplo com uma senha. Authorization vem depois e confere o que você pode fazer." }
+  - { title: Conferir só no navegador, text: "Esconder um botão não impede ninguém, porque a requisição, o pedido ao servidor, pode ser enviada sem ele. Quem tem que conferir é o servidor." }

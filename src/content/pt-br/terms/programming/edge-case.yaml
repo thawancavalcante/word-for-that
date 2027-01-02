@@ -1,0 +1,19 @@
+from: "50fd97f4"
+aliases: [caso de borda]
+definition: Uma situação rara ou extrema que é fácil esquecer no código.
+says:
+  - Para mim funciona, mas para um cliente dá erro.
+  - A página quebra quando a lista está vazia.
+  - Ninguém pensou em um nome tão comprido.
+search: [caso raro que quebra o código, valor estranho dá erro, funciona quase sempre, testar com lista vazia, situações que ninguém testou, texto grande demais quebra a tela, emoji no nome dá erro]
+prompt: >-
+  Liste cada **edge case** deste recurso: nenhum item, um item só, o texto mais longo, o
+  menor e o maior número, uma data como 29 de fevereiro. Diga o que deve
+  acontecer em cada um. Depois, faça o código cuidar de todos e crie um teste
+  para cada.
+adjust:
+  - Ainda quebra para uma pessoa? Peça um teste com exatamente o que ela digitou.
+  - O código se encheu de regras para casos raros? Peça uma regra só que resolva vários deles.
+watch:
+  - { title: Testar só valores normais, text: "Assim, tudo parece certo. Teste também o menor e o maior valor, e valores errados." }
+  - { title: Confundir com corner case, text: "Um corner case junta vários extremos ao mesmo tempo, como o nome mais longo na menor tela. Muitas pessoas usam os dois termos para a mesma coisa." }

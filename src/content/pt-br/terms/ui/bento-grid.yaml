@@ -1,0 +1,19 @@
+from: "99434bea"
+definition: Caixas de tamanhos diferentes que se encaixam em um só bloco.
+says:
+  - As caixas da página parecem todas iguais.
+  - Quero encaixar cartões grandes e pequenos.
+  - Mostre o que o app faz, mas não em lista.
+search: [layout igual marmita japonesa, cartões de tamanhos diferentes, caixas igual no site da apple, blocos que encaixam como quebra-cabeça, mosaico de caixas, grade com quadrados grandes e pequenos]
+prompt: >-
+  Organize estas partes em um **bento grid**: caixas de tamanhos diferentes que
+  preenchem um bloco, com o mesmo espaço pequeno entre elas. A maior fica com a
+  parte mais importante, e cada caixa tem uma ideia só. No celular, coloque todas
+  em uma coluna.
+adjust:
+  - Nada se destaca? Peça uma caixa bem maior que as outras.
+  - O bloco parece cheio demais? Peça menos caixas, com uma imagem, um número ou uma frase curta em cada uma.
+watch:
+  - { title: Coisa demais em um bloco, text: "Com muitas caixas cheias de texto, ninguém sabe para onde olhar. Nove caixas ou menos já bastam." }
+  - { title: Uma ordem que só funciona para os olhos, text: "Há quem ouça a página em voz alta ou passe por ela com o teclado. Peça a mesma ordem para essas pessoas, com a caixa mais importante primeiro." }
+origin: O nome vem do bento, a marmita japonesa com um lugar separado para cada comida.

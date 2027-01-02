@@ -1,0 +1,19 @@
+from: "dea5511e"
+aliases: [panning shot, panorâmica]
+definition: A câmera vira para o lado sem sair do lugar.
+says:
+  - Ele olha para a direita, e nunca vemos o quê.
+  - A vista é larga demais para caber em uma imagem só.
+  - Quero ir do rosto dela até a porta sem corte.
+search: [virar a câmera para o lado, câmera no tripé girando, whip pan, mostrar a paisagem de um lado ao outro, girar a câmera devagar]
+prompt: >-
+  Faça uma **pan** da pessoa até aquilo que ela olha. A câmera fica no lugar e só
+  vira para o lado, devagar e sempre na mesma velocidade. Comece e termine com a
+  imagem parada por um momento.
+adjust:
+  - Está difícil ver o que passa? Peça uma pan mais lenta.
+  - A pan termina no nada? Peça que ela pare em uma coisa clara e fique ali.
+watch:
+  - { title: Não planejar o começo e o fim, text: "Escolha a primeira e a última imagem antes de gravar. Sem elas, a câmera parece perdida." }
+  - { title: Câmera que sai do lugar, text: "Se a própria câmera anda, é um tracking shot, e o resultado é outro." }
+origin: Vem de “panorama”, uma vista muito larga.

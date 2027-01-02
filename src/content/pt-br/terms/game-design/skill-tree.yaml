@@ -1,0 +1,19 @@
+from: "71ee03fc"
+aliases: [talent tree, árvore de habilidades, árvore de talentos]
+definition: Um mapa de melhorias em que cada uma abre a próxima.
+says:
+  - Todo jogador termina com os mesmos poderes.
+  - Quero escolher no que o personagem melhora.
+  - Todo mundo compra logo a melhoria mais forte.
+search: [gastar pontos em melhorias, uma melhoria libera a outra, escolher entre força e magia, pontos de habilidade, desbloquear habilidades com pontos, subir de nível e escolher poder]
+prompt: >-
+  Adicione uma **skill tree** com 3 ramos de 3 melhorias: cada uma custa 1 ponto e
+  abre a próxima. Pontos para gastar no jogo inteiro: **{value}**. Mostre as
+  compradas, abertas e fechadas. Todas têm que ser úteis, não só as últimas.
+control: Pontos para gastar
+adjust:
+  - Dá para comprar quase tudo? Peça menos pontos, como 3.
+  - Poucas melhorias para testar? Peça mais pontos, como 6.
+watch:
+  - { title: Só as últimas importam, text: "Se as primeiras melhorias não fazem quase nada, o jogador sente que joga pontos fora para chegar às boas." }
+  - { title: Melhorias que não combinam, text: "Se comprar uma não deixa outra mais útil, há pouco para planejar." }

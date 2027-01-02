@@ -1,0 +1,18 @@
+from: "e8e1691b"
+aliases: [caching]
+definition: Uma cópia guardada por perto, para a próxima vez ser mais rápida.
+says:
+  - As mesmas fotos carregam de novo em toda visita.
+  - Ele pede a mesma coisa ao servidor toda hora.
+  - Voltar para uma página deveria ser na hora.
+search: [guardar uma cópia para carregar mais rápido, não baixar a mesma coisa duas vezes, guardar a resposta para depois, continua mostrando dados antigos, mudei o site e aparece a versão velha, dados salvos no navegador]
+prompt: >-
+  Adicione um **cache** para os dados que são lidos toda hora e mudam pouco. Na
+  primeira vez, busque na origem e guarde uma cópia por perto. Depois, use a
+  cópia. Busque uma nova quando os dados mudarem ou a cópia ficar velha demais.
+adjust:
+  - As pessoas veem dados antigos? Peça cópias que vençam mais cedo, como depois de 1 minuto.
+  - A segunda vez ainda é lenta? Peça que cada cópia fique guardada por mais tempo.
+watch:
+  - { title: Mostrar dados antigos, text: "A cópia não muda quando o original muda. Decida quanto tempo ela pode durar e o que precisa ser sempre novo." }
+  - { title: Compartilhar páginas pessoais, text: "Se muitas pessoas usam a mesma cópia, uma pode ver a página da outra. Deixe os dados pessoais fora de um cache compartilhado." }

@@ -1,0 +1,21 @@
+from: "0738205e"
+aliases: [grain, noise, granulação]
+definition: Pontinhos finos que mudam sem parar, como em filme antigo.
+says:
+  - Meu vídeo está limpo demais, parece plástico.
+  - Quero pontinhos piscando, como filme antigo.
+  - A imagem é tão lisa que parece falsa.
+search: [efeito de filme antigo, pontinhos no vídeo todo, textura na imagem, chiado na imagem, vídeo com cara de cinema, ruído no vídeo]
+prompt: >-
+  Adicione **film grain** à imagem toda: pontinhos finos e irregulares, uns mais
+  escuros e outros mais claros, com intensidade de **{value}**. Troque todos a cada
+  quadro, para nenhum padrão ficar parado. Mantenha o brilho da imagem, e deixe menus
+  e textos limpos.
+control: Film grain
+adjust:
+  - Os pontinhos chamam a atenção? Peça menos film grain, como 10%.
+  - A imagem ainda parece limpa demais? Peça mais film grain, como 50%.
+watch:
+  - { title: Pontinhos parados, text: "Se eles nunca mudam, parecem sujeira no vidro. Peça pontinhos novos a cada quadro, ou seja, a cada imagem do vídeo." }
+  - { title: Efeito forte demais, text: "Pontinhos fortes deixam a imagem suja e cansam os olhos. Peça que sejam mais fracos nas partes claras." }
+origin: A imagem em um filme é feita de pedacinhos de prata ou de corante. Eles aparecem quando ela é muito ampliada.

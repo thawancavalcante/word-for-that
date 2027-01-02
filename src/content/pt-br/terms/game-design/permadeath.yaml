@@ -1,0 +1,18 @@
+from: "c227b70d"
+aliases: [permanent death, morte permanente]
+definition: Quando o personagem morre, ele some para sempre.
+says:
+  - Morreu? É só carregar o jogo de novo.
+  - Perder um herói tinha que doer de verdade.
+  - Ninguém tem medo de morrer no meu jogo.
+search: [personagem morto não volta, uma vida só, começar do zero quando morre, modo hardcore, perder tudo ao morrer, morrer sem voltar]
+prompt: >-
+  Adicione **permadeath**: quando um personagem morre, ele some para sempre, com o
+  nível e os itens. Salve o jogo nessa hora, para que um jogo salvo antes não o
+  traga de volta. Avise o jogador antes da primeira partida e faça partidas curtas.
+adjust:
+  - Cruel demais para os seus jogadores? Peça para guardar uma coisa depois da morte, como as moedas.
+watch:
+  - { title: Tempo demais perdido, text: "Se um erro joga fora muitas horas, muitas pessoas param de jogar." }
+  - { title: Ninguém arrisca mais, text: "Com tanto a perder, as pessoas vão devagar e repetem as partes seguras." }
+origin: Junta “permanent” e “death”, morte permanente em inglês. O jogo Rogue apagava o seu jogo salvo assim que você o carregava.

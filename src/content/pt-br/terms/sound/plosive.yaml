@@ -1,0 +1,19 @@
+from: "d0b9c808"
+aliases: [p-pop, mic pop, plosiva]
+definition: O sopro de um P ou de um B que bate no microfone.
+says:
+  - Dá um estouro toda vez que eu falo P.
+  - Meu sopro bate no microfone em algumas palavras.
+  - A palavra ‘bom’ estoura na minha gravação.
+search: [p estourando no microfone, b estourando na gravação, estouro na letra p, ar batendo no microfone, sopro na gravação, puf no microfone]
+prompt: >-
+  Corrija cada **plosive** desta gravação de voz: o ar de um P ou de um B faz um
+  estouro grave no começo da palavra. Baixe só essa parte grave, e só nesse
+  momento. Vá aos poucos e deixe o resto da voz como está.
+adjust:
+  - Ainda dá para ouvir um estouro? Peça para baixar um pouco mais a parte grave desse momento.
+  - A voz ficou fina? Peça para mexer só nos momentos com estouro.
+watch:
+  - { title: Gravar sem uma tela, text: "Aí cada P e cada B precisa de correção. Uma tela fina na frente do microfone, chamada pop filter, segura o ar antes disso." }
+  - { title: "Uma correção só, muito forte", text: "Ela também leva embora uma parte da voz. Várias correções pequenas soam mais naturais." }
+origin: No estudo da fala, plosive é um som que prende o ar na boca e depois solta tudo de uma vez.

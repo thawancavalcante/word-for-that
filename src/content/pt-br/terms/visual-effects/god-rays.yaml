@@ -1,0 +1,21 @@
+from: "5b52be93"
+aliases: [light shafts, sunbeams, crepuscular rays]
+definition: Feixes de luz que dá para ver no ar.
+says:
+  - O sol entra, mas o ar parece vazio.
+  - Quero faixas de sol entre as árvores.
+  - Quero aquela luz de igreja antiga.
+search: [luz entrando pela janela, sol entre as nuvens, luz no ar com poeira, raios de sol na floresta, feixe de luz no ar, raio de luz visível]
+prompt: >-
+  Adicione **god rays** onde uma luz forte passa por aberturas, como janelas, folhas
+  ou nuvens: feixes suaves lado a lado, com intensidade de **{value}** e ar mais
+  escuro entre eles. Ponha um pouco de poeira ou névoa. O que está atrás dos feixes
+  continua fácil de ver.
+control: God rays
+adjust:
+  - Os feixes escondem o que está atrás? Peça god rays mais fracos, como 30%.
+  - Quase não dá para notar os feixes? Peça god rays mais fortes, como 70%.
+watch:
+  - { title: Feixes no ar limpo, text: "A luz só aparece no ar quando bate em poeira, fumaça ou névoa. Peça também um pouco disso." }
+  - { title: Nada na frente da luz, text: "Para formar feixes, a luz precisa passar por algo com aberturas. Peça uma janela, galhos ou nuvens." }
+origin: Outro nome, crepuscular rays, vem da palavra em latim para crepúsculo.

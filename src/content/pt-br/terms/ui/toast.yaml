@@ -1,0 +1,21 @@
+from: "bf8cc9ea"
+aliases: [snackbar]
+definition: Uma mensagem curta que aparece sobre a página e some sozinha.
+says:
+  - Salvei e não aconteceu nada.
+  - Funcionou?
+  - Não me interrompa só para dizer que salvou.
+search: [mostrar uma mensagenzinha quando salva, mensagem que some sozinha, avisozinho no canto da tela, popup rápido no canto, aviso de que salvou, notificação que desaparece]
+prompt: >-
+  Mostre um **toast** quando o arquivo for salvo: uma mensagem pequena no canto que
+  diz “Salvo”, fica **{value}** e some sozinha. A página continua funcionando
+  embaixo dela, e os leitores de tela leem a mensagem em voz alta.
+control: Toast
+adjust:
+  - Some antes de dar tempo de ler? Peça mais tempo, como 8 s.
+  - Cobre alguma coisa por tempo demais? Peça menos tempo, como 3 s.
+watch:
+  - { title: Erros, text: "Uma mensagem que some sozinha pode passar sem ninguém ver. Deixe os erros na página até alguém ler." }
+  - { title: Botões dentro dele, text: "Há quem precise de mais tempo para chegar até eles. Ofereça a mesma ação também em outro lugar." }
+related:
+  Screen reader: Programa que lê a página em voz alta para quem não consegue enxergar.

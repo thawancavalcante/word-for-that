@@ -1,0 +1,19 @@
+from: "1141d69d"
+aliases: [telegraph, wind-up, attack signal]
+definition: O inimigo mostra o ataque antes de acertar.
+says:
+  - O chefe me acerta do nada.
+  - Nunca vejo o golpe chegando.
+  - Não dá tempo de sair da frente.
+search: [aviso antes do ataque, círculo vermelho no chão, golpe telegrafado, tempo para desviar, ataque injusto do chefe, inimigo ataca sem avisar, monstro levanta a arma antes de bater]
+prompt: >-
+  Adicione **telegraphing** a todo ataque inimigo: **{value}** antes do golpe, o
+  inimigo faz uma pose clara e uma marca mostra onde o golpe vai cair. Cada ataque
+  tem a sua pose, sempre a mesma. O golpe nunca passa da marca.
+control: Telegraphing
+adjust:
+  - Ninguém escapa a tempo? Peça um aviso mais longo, como 800 ms.
+  - Está fácil demais escapar? Peça um aviso mais curto, como 400 ms.
+watch:
+  - { title: A mesma pose para dois ataques, text: "Se o jogador não sabe qual ataque vem, o aviso não ajuda." }
+  - { title: Tarde demais para ajudar, text: "As pessoas precisam de tempo para ver o aviso e de tempo para se mexer. Se só dá para uma das duas coisas, o golpe ainda parece injusto." }

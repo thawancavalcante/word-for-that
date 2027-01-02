@@ -1,0 +1,19 @@
+from: "e8b03fa4"
+aliases: [arcs, arco]
+definition: O caminho em curva de um movimento natural, em vez de uma linha reta.
+says:
+  - A mão dele vai até o copo como a de um robô.
+  - No pulo, ele parece deslizar em uma régua.
+  - A cabeça dela vira como em um trilho.
+search: [movimento em curva, caminho curvo, trajetória reta demais, fazer a curva do pulo, braço se mexe em linha reta, objeto jogado faz uma curva]
+prompt: >-
+  Faça o movimento seguir um **arc**, não uma linha reta: no meio do caminho, ele
+  passa a **{value}** da reta entre o início e o fim. Use uma curva só, suave e sem
+  cantos. Faça o mesmo com mãos, cabeças e tudo o que for jogado.
+control: Altura do arc
+adjust:
+  - Parece flutuar? Peça uma curva mais baixa, como 40 px.
+  - Ainda parece duro? Peça uma curva mais alta, como 80 px.
+watch:
+  - { title: Máquinas em curva, text: "Um elevador e uma gaveta andam em linha reta. Em curva, parecem vivos." }
+  - { title: Velocidade é outra coisa, text: "O arc é a forma do caminho. O jeito como a velocidade muda nesse caminho se chama easing. Passar do fim e voltar é overshoot ou spring." }

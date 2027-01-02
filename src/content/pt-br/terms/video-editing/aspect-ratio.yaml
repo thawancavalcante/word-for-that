@@ -1,0 +1,18 @@
+from: "ab17c03c"
+aliases: [proporção de tela]
+definition: "O formato da imagem: a largura comparada com a altura."
+says:
+  - No celular, aparecem barras pretas em cima e embaixo.
+  - Preciso de uma versão em pé deste vídeo deitado.
+  - Quando eu posto quadrado, os lados somem.
+search: ["16:9 ou 9:16", vídeo vertical, vídeo deitado ou em pé, tirar as barras pretas, formato de vídeo para reels, tamanho de vídeo para stories, deixar o vídeo quadrado]
+prompt: >-
+  Deixe este vídeo no **aspect ratio** 9:16, para celular. Em cada plano (trecho sem
+  corte), mova a imagem para a pessoa principal aparecer inteira, e preencha a tela
+  toda. Não estique a imagem nem coloque barras pretas.
+adjust:
+  - O vídeo é para TV ou computador? Peça 16:9.
+  - Alguém ficou cortado na lateral? Peça para mover a imagem até a pessoa aparecer inteira.
+watch:
+  - { title: Escolher o formato depois de gravar, text: "Antes de gravar, decida onde as pessoas vão assistir. Assim, tudo o que importa cabe na imagem." }
+  - { title: Confundir formato com tamanho, text: "Um vídeo pequeno e um grande podem ser 16:9. Os números dizem só o formato." }

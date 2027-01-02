@@ -1,0 +1,19 @@
+from: "b4a3755a"
+aliases: [breadcrumb trail, navigation path, migalhas de pão]
+definition: Uma trilha de links que mostra em que parte do site você está.
+says:
+  - Não sei onde esta página fica no site.
+  - Quero subir um nível a partir daqui.
+  - Mostre a que seção esta página pertence.
+search: [links pequenos no topo tipo início calçados botas, caminho até esta página, onde estou no site, caminho de categorias da loja, links separados por setinha, voltar para a categoria de cima]
+prompt: >-
+  Coloque **breadcrumbs** no alto de todas as páginas: uma trilha pequena de links,
+  da página inicial até a atual. O último nome é a própria página e não é um link.
+  Mostre os níveis do site, não as páginas que a pessoa visitou.
+adjust:
+  - A trilha não cabe no celular? Peça só o link para o nível de cima.
+  - Parece um segundo menu? Peça um texto menor, em uma linha discreta.
+watch:
+  - { title: Mostrar as páginas visitadas, text: "O botão Voltar do navegador já faz isso. A trilha mostra onde a página fica no site, até para quem chegou por uma busca." }
+  - { title: Usar como único menu, text: "Esses links só levam para cima. As pessoas ainda precisam de um menu principal para chegar às outras seções." }
+origin: Vem do conto de João e Maria, em que migalhas de pão marcam o caminho de volta para casa.

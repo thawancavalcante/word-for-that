@@ -1,0 +1,18 @@
+from: "acb62c22"
+definition: Um aviso largo que fica na tela até você resolver o problema.
+says:
+  - Ninguém percebeu que o cartão tinha vencido.
+  - O aviso some antes de as pessoas lerem.
+  - Isto tem que ficar à vista até resolver.
+search: [aviso no topo da página, faixa de aviso no site, alerta que não some sozinho, barra que diz que algo deu errado, faixa colorida em cima do site]
+prompt: >-
+  Quando algo pedir atenção, como um cartão vencido, mostre um **banner**: um aviso
+  largo embaixo da barra do topo, que empurra a página para baixo e não cobre nada.
+  Ele tem um texto curto e um botão, e fica até o problema ser resolvido. Nunca
+  mostre dois ao mesmo tempo.
+adjust:
+  - Cobre o alto da página? Peça que o aviso empurre a página para baixo.
+  - Continua lá depois que o problema foi resolvido? Peça que ele saia na mesma hora.
+watch:
+  - { title: Mais de um, text: "Dois ou três empilhados empurram a página para fora da tela, e as pessoas param de ler. Mostre só o mais importante." }
+  - { title: Um botão de fechar em um problema sério, text: "Um clique errado esconde o aviso de vez. Se for sério, deixe na tela até o problema ser resolvido." }

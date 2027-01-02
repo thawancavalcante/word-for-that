@@ -1,0 +1,20 @@
+from: "4bc645e5"
+aliases: [AO, SSAO, oclusão de ambiente]
+definition: Sombra suave onde algo encosta.
+says:
+  - Meus móveis parecem flutuar acima do chão.
+  - Os cantos da sala 3D são claros demais.
+  - Não sei se a caixa está encostada no chão.
+search: [canto escuro na sala 3d, objeto parece flutuar, sombra embaixo dos objetos, sombra suave nos cantos, sombra onde as coisas encostam, móvel solto no ar]
+prompt: >-
+  Adicione **ambient occlusion** com intensidade de **{value}**: uma sombra suave
+  nos cantos, nos vãos e onde as coisas se encostam. Ela é curta e não depende de
+  onde vem a luz. Deixe claras as áreas planas e abertas.
+control: Ambient occlusion
+adjust:
+  - As coisas ainda parecem flutuar? Peça mais ambient occlusion, como 70%.
+  - Os cantos parecem sujos? Peça menos ambient occlusion, como 30%.
+watch:
+  - { title: Sombra que nunca aparece, text: "Ela só escurece a luz fraca que vem de todos os lados. Se a única luz for uma lâmpada forte, nada muda. Peça também um pouco de luz vinda de todos os lados." }
+  - { title: Faixas escuras em volta de tudo, text: "Com a sombra forte demais, as pessoas olham para as faixas, e não para a cena. Peça uma sombra mais fraca." }
+origin: Em 2007, o estúdio de jogos Crytek apresentou uma versão que trabalha só com o que a câmera vê.

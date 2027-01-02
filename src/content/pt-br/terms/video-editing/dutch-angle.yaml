@@ -1,0 +1,20 @@
+from: "e511438d"
+aliases: [Dutch tilt, canted angle, ângulo holandês, plano holandês]
+definition: A câmera fica inclinada, e a imagem causa desconforto.
+says:
+  - Tem algo errado aqui, mas tudo parece calmo.
+  - Quero dar tontura, como se o mundo caísse.
+  - Ele está enlouquecendo, e as paredes continuam retas.
+search: [câmera torta, câmera inclinada para o lado, horizonte torto de propósito, imagem torta em filme de terror, deixar a cena estranha, enquadramento torto]
+prompt: >-
+  Use um **Dutch angle** quando algo parece errado: incline a câmera **{value}**
+  para um lado, até o horizonte ficar torto. Nos planos calmos (trechos sem corte),
+  deixe a câmera reta.
+control: Dutch angle
+adjust:
+  - A inclinação parece um erro? Peça um ângulo maior, como 25°.
+  - As pessoas reparam mais na inclinação que na história? Peça um ângulo menor, como 15°.
+watch:
+  - { title: Todos os planos tortos, text: "Logo ninguém sente mais desconforto, e as pessoas só reparam na câmera. Guarde a inclinação para quando algo está errado." }
+  - { title: Câmera que olha para cima ou para baixo, text: "Isso se chama tilt, e o horizonte continua reto. No Dutch angle, a câmera se inclina para um lado." }
+origin: "Ninguém tem certeza. “Dutch” quer dizer “holandês”, mas o nome provavelmente vem de “Deutsch”, a palavra alemã para “alemão”: filmes mudos antigos da Alemanha usavam esse ângulo."

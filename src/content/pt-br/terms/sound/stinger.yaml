@@ -1,0 +1,18 @@
+from: "e3ac6686"
+aliases: [sting, sounder]
+definition: Um som curto que marca um momento.
+says:
+  - Quero um ‘tcharam’ ao achar um segredo.
+  - Achar o tesouro não parece especial.
+  - Você ganha, e a música continua igual.
+search: [som de tcharam, som curto de vitória, som de achar um segredo, música para um grande momento, som dramático, tan tan tan, vinheta curta]
+prompt: >-
+  Adicione um **stinger** aos grandes momentos, como achar um tesouro: poucas
+  notas rápidas, cerca de 1 segundo, bem na hora. A música continua por baixo, e
+  as notas dos dois têm que combinar. Eventos pequenos não têm stinger.
+adjust:
+  - O momento ainda parece pequeno? Peça um stinger mais alto.
+  - Não combina com a música? Peça um stinger no mesmo tom da música.
+watch:
+  - { title: Notas que brigam, text: "O stinger toca por cima da música. Se as notas dos dois não combinam, parece erro." }
+  - { title: Um sentimento pouco claro, text: "Quem ouve tem que saber na hora se aconteceu algo bom ou ruim. Faça a vitória soar alegre, e a derrota, triste." }

@@ -1,0 +1,20 @@
+from: "88000592"
+aliases: [delay, eco]
+definition: Uma cópia do som que volta depois de um tempo e é ouvida separada.
+says:
+  - Ele grita no cânion e nada volta.
+  - Quero a última palavra se repetindo, cada vez mais baixa.
+  - As montanhas tinham que responder a ela.
+search: [som que se repete, voz que volta da montanha, grito em um cânion, repetir a voz cada vez mais baixo, som que bate e volta]
+prompt: >-
+  Adicione um **echo** a este som: toque uma cópia depois de **{value}** e mais
+  duas com o mesmo intervalo, cada uma com metade do volume da anterior.
+  Mantenha o primeiro som limpo e deixe silêncio entre as cópias.
+control: Echo
+adjust:
+  - As cópias se misturam? Peça um intervalo maior entre elas, como 500 ms.
+  - As cópias demoram demais? Peça um intervalo menor entre elas, como 250 ms.
+watch:
+  - { title: Cópias que chegam cedo demais, text: "Com menos de uns 100 ms, ninguém ouve uma cópia, só um som mais longo." }
+  - { title: Usar para uma sala, text: "O echo é uma cópia que dá para contar. Para o som que se espalha em uma sala e some aos poucos, peça reverb." }
+origin: Em um mito grego, Eco é uma ninfa que só consegue repetir as últimas palavras dos outros.

@@ -1,0 +1,19 @@
+from: "7bc9ab56"
+aliases: [close]
+definition: O rosto, ou um detalhe, ocupa quase toda a imagem.
+says:
+  - Ela está chorando, mas de longe não dá para ver.
+  - O anel é importante na história, e ninguém repara nele.
+  - Quero ver só o rosto dele quando ele recebe a notícia.
+search: [filmar só o rosto, chegar a câmera mais perto, mostrar um detalhe bem grande, rosto ocupando a tela toda, aproximar da pessoa, filmar só os olhos, filmar o rosto bem de perto]
+prompt: >-
+  Quando o sentimento importar, corte para um **close-up**: o rosto ocupa
+  **{value}** da altura da imagem, com pouco em volta. Depois, volte ao plano
+  (trecho sem corte) de mais longe.
+control: Close-up
+adjust:
+  - O lugar em volta ainda chama mais atenção que o rosto? Peça um rosto maior, como 90%.
+  - O rosto parece perto demais? Peça um rosto menor, como 60%.
+watch:
+  - { title: Close-up sem motivo, text: "Guarde para um sentimento ou uma pista. Se todos os planos são de perto, nenhum parece importante." }
+  - { title: Só os olhos na imagem, text: "Isso é um extreme close-up. Afaste a câmera até o rosto inteiro aparecer." }

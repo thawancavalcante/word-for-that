@@ -1,0 +1,20 @@
+from: "6d65bf8f"
+aliases: [vignetting, vinheta]
+definition: Os cantos da imagem ficam mais escuros.
+says:
+  - Meu olho vai para as bordas, e não para o meio.
+  - Quero bordas escuras, como em foto antiga.
+  - A imagem tem o mesmo brilho em tudo, e nada se destaca.
+search: [escurecer as bordas, sombra em volta da imagem, foto com canto escuro, preto entrando pelos lados, borda escura para focar no centro, escurecer os cantos]
+prompt: >-
+  Adicione uma **vignette** à imagem: escureça aos poucos na direção das bordas, até
+  **{value}** nos cantos. Deixe o meio como está, sem nenhum anel visível. Ponha menus
+  e textos por cima, para continuarem claros.
+control: Vignette
+adjust:
+  - Está difícil ver as coisas nos cantos? Peça menos vignette, como 20%.
+  - O olho ainda foge para as bordas? Peça mais vignette, como 70%.
+watch:
+  - { title: Cantos pretos, text: "Forte demais, ela faz a imagem parecer vista por um cano. A pessoa deve sentir o efeito, sem notar que ele está ali." }
+  - { title: Anel visível, text: "Se a parte escura começa de repente, aparece um oval. Peça um começo mais suave." }
+origin: No começo, vignette era uma borda enfeitada nos livros. Depois, virou um retrato que some aos poucos nas bordas.

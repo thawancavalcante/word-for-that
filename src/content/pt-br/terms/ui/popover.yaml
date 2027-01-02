@@ -1,0 +1,17 @@
+from: "397405ab"
+definition: Um painel pequeno que abre junto do botão clicado.
+says:
+  - As opções cobrem o que eu estou mudando.
+  - Para uma escolha pequena, tenho que ir a outra página.
+  - Abra as opções bem perto do botão.
+search: [caixinha presa no botão, opções que abrem do lado do botão, balãozinho com opções, janelinha que abre perto do clique, menuzinho ao clicar no botão]
+prompt: >-
+  Quando a pessoa clicar no botão, abra um **popover**: um painel pequeno junto dele,
+  com uma setinha voltada para o botão. A página continua clara e funcionando. Um
+  clique fora ou a tecla Esc fecha o painel. Coloque nele só poucas opções simples.
+adjust:
+  - Não dá para ver de qual botão ele saiu? Peça que encoste no botão, com uma setinha voltada para ele.
+  - Cortado pela borda da tela? Peça que abra do lado em que há espaço.
+watch:
+  - { title: Coisa demais dentro, text: "Um formulário longo em um painel pequeno é ruim de usar, e um clique fora fecha tudo. Para tarefas longas, use uma página ou um modal." }
+  - { title: Um dentro do outro, text: "É fácil se perder em um segundo painel que abre a partir do primeiro. Deixe todas as opções em um só." }

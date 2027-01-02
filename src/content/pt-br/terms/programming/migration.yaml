@@ -1,0 +1,18 @@
+from: "4a73b1f9"
+aliases: [database migration, migração de banco de dados]
+definition: Um passo salvo que muda a estrutura do banco de dados.
+says:
+  - Quero outra coluna em uma tabela já cheia.
+  - O app no ar diz que falta uma coluna.
+  - Alguém mudou uma tabela na mão, mas como?
+search: [mudar a tabela sem perder os dados, adicionar coluna na tabela, mudar a estrutura do banco, coluna não existe no banco, atualizar o banco de produção, histórico de mudanças do banco]
+prompt: >-
+  Faça esta mudança no banco de dados com uma **migration**, um arquivo salvo com o
+  código. Mantenha todos os dados, mesmo se uma coluna mudar de nome. Mostre o
+  arquivo antes de rodar e diga se dá para desfazer.
+adjust:
+  - A coluna nova está vazia nas linhas antigas? Pergunte que valor elas devem receber.
+  - A mudança estava errada? Peça um passo novo que corrija, e não uma mudança na mão.
+watch:
+  - { title: Rodar um passo sem ler, text: "Para mudar o nome de uma coluna, a ferramenta pode apagar a antiga e criar uma vazia, e os dados se perdem. Antes de rodar um passo com dados reais, leia o arquivo e pergunte se dá para desfazer. Nem sempre dá." }
+  - { title: Confundir com trocar de servidor, text: "Levar os dados ou um sistema inteiro para outro servidor também se chama migration. Diga qual das duas você quer." }

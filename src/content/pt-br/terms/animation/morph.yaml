@@ -1,0 +1,20 @@
+from: "5587c75d"
+aliases: [morphing]
+definition: Uma forma que vira outra aos poucos, sem sumir no caminho.
+says:
+  - As linhas do menu deviam virar um X.
+  - Quero ver o coração virar uma estrela.
+  - O play só é trocado pela pausa, e pronto.
+search: [ícone vira outro ícone, mudar de forma, transformar um desenho em outro, menu que vira x, metamorfose, botão de play que vira pausa, quadrado virando círculo]
+prompt: >-
+  Quando o ícone mudar, faça um **morph**: mova os cantos da primeira forma até
+  criarem a segunda. Cada canto vai para o mais próximo na forma nova, e nada gira
+  nem se cruza. A mudança tem que ser rápida, e não faça uma imagem sumir enquanto a
+  outra aparece.
+adjust:
+  - Torce no caminho? Peça para levar cada canto ao mais próximo na forma nova.
+  - Quase não dá para notar? Peça uma mudança mais lenta.
+watch:
+  - { title: Cantos que se cruzam, text: "Se um canto vai para o lado errado, a forma gira ou se dobra no caminho. Olhe o meio do movimento, não só o fim." }
+  - { title: Um fade sem querer, text: "No fade, uma imagem vai sumindo enquanto a outra aparece. No morph, há uma forma só o tempo todo, e as bordas dela se movem." }
+origin: De “metamorfose”, palavra grega para mudança de forma. O verbo em inglês é dos anos 1980, com a animação por computador.

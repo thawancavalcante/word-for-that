@@ -1,0 +1,8 @@
+"A panel slides across a track.": "Um painel desliza por um trilho."
+"Copies at equal moments are far apart at the start and close together at the end.": "Cópias dele, feitas em intervalos iguais, ficam afastadas no começo e juntas no fim."
+"Fast, then slower until it stops, in # ms.": "Começa rápido e vai freando até parar, em # ms."
+"The time between copies is always the same.": "O tempo entre as cópias é sempre o mesmo."
+"Without it, the panel stops suddenly after # ms.": "Sem isso, o painel para de repente depois de # ms."
+"fast": "rápido"
+"slows down": "vai freando"
+"same speed": "ritmo igual"

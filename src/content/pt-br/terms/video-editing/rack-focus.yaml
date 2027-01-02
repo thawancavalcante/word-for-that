@@ -1,0 +1,18 @@
+from: "4515ecbf"
+aliases: [focus pull]
+definition: O foco muda de alvo no mesmo plano (trecho sem corte).
+says:
+  - Primeiro o celular dela, depois o homem atrás.
+  - O homem do fundo fica importante, mas segue desfocado.
+  - Quero levar o olhar da frente para o fundo, sem corte.
+search: [mudar o foco durante a cena, foco vai da frente para o fundo, passar o foco de uma pessoa para outra, puxar o foco, o que está perto fica borrado, fundo fica nítido depois, chamar atenção para quem está atrás]
+prompt: >-
+  Use um **rack focus**, sem corte: comece com a coisa de perto nítida e a de longe
+  desfocada. Quando a de longe ficar importante, passe o foco para ela aos poucos. A
+  câmera fica parada.
+adjust:
+  - As pessoas demoram a olhar para a coisa de longe? Peça que o foco chegue logo antes de ela se mexer ou falar.
+  - Quase não dá para ver a mudança? Peça mais desfoque no que está fora de foco.
+watch:
+  - { title: Mudar o foco sem motivo, text: "As pessoas reparam na câmera, e não na história. Mude o foco quando algo novo importa, como um som ou alguém que entra." }
+  - { title: Deixar no foco automático, text: "A câmera pode escolher a coisa errada ou a hora errada. Ajuste o foco à mão." }

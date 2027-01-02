@@ -1,0 +1,19 @@
+from: "3e3fcf36"
+aliases: [room tone, atmosphere, ambient sound, som ambiente]
+definition: O som baixo, ao fundo, que mostra em que lugar você está.
+says:
+  - Quando ninguém fala, a cena parece morta.
+  - Vejo uma floresta, mas só ouço os passos dele.
+  - Entre uma fala e outra, o som some de vez.
+search: [som de fundo de um lugar, vento e passarinhos na cena, silêncio estranho entre as falas, barulho de floresta, barulho de rua ao fundo, cena sem som nenhum quando ninguém fala]
+prompt: >-
+  Adicione uma **ambience** a esta cena: um som longo e baixo do lugar, como
+  vento e pássaros em uma floresta. Ele nunca para, mesmo quando ninguém fala, e
+  fica bem mais baixo que as vozes e os passos. Quando o lugar mudar, troque o
+  som.
+adjust:
+  - Ela chama mais atenção que as vozes? Peça uma ambience mais baixa.
+  - Ainda há buracos entre as falas? Peça uma ambience sem nenhuma pausa.
+watch:
+  - { title: Gravar pouco, text: "Fique no lugar e grave de 30 a 60 s sem ninguém falar. Você vai precisar desse som para tapar os buracos." }
+  - { title: Usar o som de outro lugar, text: "Cada lugar tem um som próprio. Com o fundo de outra sala, dá para perceber a edição." }

@@ -1,0 +1,19 @@
+from: "6036f537"
+aliases: [ribbon trail, weapon trail, rastro]
+definition: Um rastro de luz que segue uma coisa rápida.
+says:
+  - Não dá para ver por onde a espada passou.
+  - O golpe acaba antes de eu perceber.
+  - Quero uma linha de luz atrás da lâmina.
+search: [risco atrás da espada, linha brilhante que segue a bola, rastro de luz da espada, mostrar o caminho da lâmina, efeito de corte da espada, luz que fica para trás]
+prompt: >-
+  Adicione um **trail** ao que se move rápido, como uma lâmina: um rastro brilhante
+  no caminho dos últimos **{value}**. Ele fica mais fino e mais fraco na ponta que
+  ficou para trás. Mantenha as curvas suaves, e não deixe rastro em coisas lentas.
+control: Trail
+adjust:
+  - O rastro cobre a ação? Peça um trail mais curto, como 60 ms.
+  - Ainda está difícil acompanhar o movimento? Peça um trail mais longo, como 200 ms.
+watch:
+  - { title: Curva cheia de cantos, text: "O rastro é feito de pontos ligados. Se são poucos, um golpe rápido parece feito de pedaços retos. Peça mais pontos." }
+  - { title: Rastros em tudo, text: "Se tudo que se move deixa um, ninguém sabe para onde olhar. Guarde o efeito para o que importa." }

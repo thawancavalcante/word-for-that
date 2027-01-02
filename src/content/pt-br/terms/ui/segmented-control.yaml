@@ -1,0 +1,17 @@
+from: "2c180e84"
+aliases: [segmented button, controle segmentado]
+definition: Botões grudados uns nos outros. Quase sempre, só um fica ligado.
+says:
+  - Não dá para saber qual desses botões está ligado.
+  - Abro um menu para escolher uma de três.
+  - Deixe as três juntas e marque a minha.
+search: [botões grudados, trocar entre dia semana e mês, fileira de opções com uma marcada, botões de escolher um só, botão dividido em partes, alternar entre lista e mapa, botões para mensal e anual]
+prompt: >-
+  Faça um **segmented control** com estas opções: dois a cinco botões grudados, um
+  sempre ligado. Um clique muda o destaque e o resultado na hora. Use até duas palavras em cada.
+adjust:
+  - Não dá para ver qual está ligado? Peça um destaque que preencha o botão inteiro.
+  - As palavras não cabem no celular? Peça palavras mais curtas ou um ícone em cada botão.
+watch:
+  - { title: Usar no lugar de tabs, text: "Use um segmented control para mudar um ajuste ou ver a mesma coisa de outro jeito. Use tabs para abrir outra parte da página." }
+  - { title: Botões demais na barra, text: "Com mais de cinco, as palavras ficam pequenas ou cortadas. Coloque uma lista longa de opções em um menu." }

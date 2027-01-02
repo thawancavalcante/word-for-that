@@ -1,0 +1,18 @@
+from: "1611a0a7"
+definition: Um botão pequeno que você toca para filtrar ou escolher.
+says:
+  - Tem coisa demais aqui, e eu só quero um tipo.
+  - Abro um menu para cada filtro que quero.
+  - Quero ligar e desligar um filtro com um toque.
+search: [botõezinhos de filtro, botões redondos em cima da lista, filtros rápidos, etiquetas que ligam e desligam, filtrar por categoria sem abrir menu, pílulas de filtro]
+prompt: >-
+  Em uma fileira em cima da lista, coloque um **chip** para cada filtro: um botão
+  pequeno de pontas redondas, com uma ou duas palavras. Um toque liga o filtro, e a
+  lista mostra só o que combina. Outro toque desliga. Marque os que estão ligados
+  com uma cor e um sinal de certo.
+adjust:
+  - Quer ver dois tipos juntos? Peça mais de um filtro ligado ao mesmo tempo.
+  - Difícil de tocar no celular? Peça uma área de toque maior em volta de cada um.
+watch:
+  - { title: Um chip que só informa, text: "Use um chip quando a pessoa pode tocar nele para mudar alguma coisa. Para só mostrar um número ou um estado, use um badge." }
+  - { title: Chips para a ação principal, text: "Os chips aparecem e somem conforme o conteúdo. Algo como Salvar ou Pagar precisa de um botão normal, sempre no mesmo lugar." }

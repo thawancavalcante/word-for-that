@@ -1,0 +1,20 @@
+from: "5b0e9a1c"
+aliases: [spring animation, spring physics]
+definition: Movimento que puxa a coisa para o lugar, como uma mola de verdade.
+says:
+  - O cartão devia balançar quando eu solto.
+  - O botão devia tremer como gelatina.
+  - Quero uma sensação elástica, não de máquina.
+search: [efeito de mola, balança e vai parando, animação elástica, vai e volta até parar, botão de gelatina, movimento com quique]
+prompt: >-
+  Mova a coisa até o lugar dela como um **spring**: ela é puxada, passa do lugar e
+  volta, cada vez menos, até parar. Use um balanço de **{value}**. Ela tem que parar
+  logo e aceitar cliques enquanto balança.
+control: Balanço
+adjust:
+  - Balança por tempo demais? Peça menos balanço, como 30%.
+  - Duro demais? Peça mais balanço, como 60%.
+watch:
+  - { title: Balanço em tudo, text: "Quando todo painel balança, a página cansa. Guarde um balanço forte para os momentos divertidos." }
+  - { title: Nunca para, text: "Com um balanço de 100%, a coisa não para nunca. Fique bem abaixo disso." }
+origin: Spring é “mola” em inglês.

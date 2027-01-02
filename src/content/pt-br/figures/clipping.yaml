@@ -1,0 +1,8 @@
+"A sound drawn as a wave between two lines, the limit above and below.": "Um som desenhado como uma onda entre duas linhas, o limite em cima e embaixo."
+"The wave is too tall for them, so its tops are cut flat at the lines.": "A onda é alta demais para elas, e os picos são cortados bem nas linhas, com o topo reto."
+"The sound is # dB over the limit, so the tops that do not fit are cut flat.": "O som passa # dB do limite, e os picos que não cabem são cortados."
+"Only the loudest part sounds rough.": "Só a parte mais alta fica áspera."
+"Most of it sounds rough.": "A maior parte do som fica áspera."
+"Turned down by # dB, the whole sound fits inside the limit.": "Com # dB a menos, o som inteiro cabe no limite."
+"Its tops stay round, and it sounds clean.": "Os picos continuam redondos, e o som fica limpo."
+"limit": "limite"

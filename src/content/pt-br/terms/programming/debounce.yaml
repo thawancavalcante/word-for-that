@@ -1,0 +1,17 @@
+from: "c4e0ffbd"
+definition: Esperar a digitação ou os cliques pararem e só então agir, uma vez.
+says:
+  - Ele busca a cada letra que eu digito.
+  - Ele chama a API vezes demais.
+  - A página engasga enquanto eu digito.
+search: [buscar só quando eu parar de digitar, esperar uma pausa antes de enviar, pesquisa dispara a cada tecla, rodar uma vez quando a janela parar de mudar de tamanho, campo de busca lento ao digitar, autocompletar busca demais]
+prompt: >-
+  Use **debounce** no campo de busca: espere **{value}** depois da última tecla e
+  então busque uma vez só. Se vier outra tecla antes, comece a espera de novo.
+control: Debounce
+adjust:
+  - Demora para reagir? Peça um debounce mais curto, como 250 ms.
+  - Ainda busca vezes demais? Peça um debounce mais longo, como 500 ms.
+watch:
+  - { title: Esperar demais, text: "Se nada acontece depois da digitação, a página parece travada. Se ela precisa mudar enquanto a pessoa digita, use throttle." }
+  - { title: Respostas velhas, text: "A resposta de uma busca antiga pode chegar por último e ficar no lugar da nova." }

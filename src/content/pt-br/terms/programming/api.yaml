@@ -1,0 +1,18 @@
+from: "9b8dca83"
+aliases: [application programming interface]
+definition: O jeito combinado de um programa pedir alguma coisa a outro.
+says:
+  - Meu app precisa da previsão do tempo de outro serviço.
+  - Como eu trago os preços deles para o meu site?
+  - Eu copio na mão os dados do outro programa.
+search: [conectar meu app com outro serviço, fazer dois programas conversarem, puxar dados de outro site, integração com outro sistema, endpoint, pegar informações de outro programa]
+prompt: >-
+  Busque os dados do outro serviço pela **API** dele. Leia a documentação antes
+  e use só as requisições que estão nela. Se voltar um erro, mostre uma mensagem
+  clara.
+adjust:
+  - Não aparece nada? Peça para ver a requisição, que é o pedido enviado, e a resposta exata.
+  - Funcionava e parou? Peça para comparar a requisição com a documentação atual.
+watch:
+  - { title: Adivinhar como pedir, text: "Cada API tem as próprias regras. Dê à ferramenta de IA a página que explica como ela funciona." }
+  - { title: Confundir com biblioteca, text: "Uma biblioteca é código que você junta ao seu. Uma API é o jeito de pedir alguma coisa a um programa." }

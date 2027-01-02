@@ -50,7 +50,7 @@ test('every word in Portuguese has the texts of its figure, and every topic has 
 test('the shared texts are texts of a figure', () => {
   const code = globSync('src/demos/**/*.ts').map((path) => readFileSync(path, 'utf8')).join('\n');
   const pattern = (key: string) => new RegExp(key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replaceAll('#', '(?:[\\d.,]+|\\$\\{[^}]+\\})'));
-  expect(Object.keys(shared).filter((key) => !pattern(key).test(code) && !/^# \S+$/.test(key))).toEqual([]); // "# ms" comes from pageValue
+  expect(Object.keys(shared).filter((key) => !pattern(key).test(code) && !/^\+?#\s?\S*$/.test(key))).toEqual([]); // "# ms" comes from pageValue
 });
 
 test('each translation has the numbers of its key: all as #, or all as #1, #2...', () => {

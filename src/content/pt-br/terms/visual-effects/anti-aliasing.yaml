@@ -1,0 +1,18 @@
+from: "2517cbb6"
+aliases: [AA, antialiasing, suavização de serrilhado]
+definition: Deixa lisas as bordas inclinadas, que pareciam uma escadinha.
+says:
+  - Meu jogo tem degraus nas linhas inclinadas.
+  - Meu modelo 3D tem bordas cheias de dentes.
+  - Meu botão redondo parece feito de quadradinhos.
+search: [borda serrilhada, tirar o serrilhado, degraus na linha diagonal, msaa ou fxaa nas configurações do jogo, escadinha na borda, deixar a borda lisa]
+prompt: >-
+  Ligue o **anti-aliasing**, para as bordas inclinadas e redondas ficarem lisas, e
+  não em escadinha. Só os quadradinhos da borda recebem uma cor entre os dois
+  lados. Mantenha nítidos o texto e os detalhes pequenos, sem desfocar a imagem toda.
+adjust:
+  - Ainda aparecem degraus nas bordas? Peça um anti-aliasing mais forte.
+watch:
+  - { title: Imagem que fica desfocada, text: "Alguns tipos rápidos de anti-aliasing também desfocam os detalhes pequenos e podem deixar uma cópia fraca atrás do que se move. Peça um tipo que alise só as bordas das formas." }
+  - { title: Pixel art que perde a nitidez, text: "Nesse estilo, os quadradinhos bem marcados fazem parte do desenho. Peça à ferramenta para deixar a pixel art como está." }
+origin: O nome quer dizer “contra o aliasing”, que é o serrilhado das bordas.

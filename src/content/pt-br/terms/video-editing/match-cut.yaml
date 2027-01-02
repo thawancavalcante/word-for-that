@@ -1,0 +1,18 @@
+from: "23c9e337"
+definition: Um corte entre dois planos (trechos sem corte) parecidos na forma ou no movimento.
+says:
+  - As duas cenas não têm ligação nenhuma.
+  - Quero que a bola vire a lua.
+  - A mudança de lugar parece aleatória.
+search: [uma coisa redonda vira outra, mesma forma nas duas cenas, transição entre objetos parecidos, ligar duas cenas pela forma, alinhar o objeto nas duas cenas, um objeto vira outro no corte, mesma forma nos dois planos]
+prompt: >-
+  Faça um **match cut** da bola para a lua: na primeira imagem do próximo plano,
+  coloque a lua no mesmo lugar e no mesmo tamanho da bola. Corte direto, sem
+  transição.
+adjust:
+  - Ninguém percebe? Peça o mesmo lugar e o mesmo tamanho nos dois planos.
+  - Parece forçado? Peça para combinar o movimento, e não a forma.
+watch:
+  - { title: Quase igual, text: "Se o lugar ou o tamanho muda um pouco de um plano para o outro, parece erro." }
+  - { title: Sem motivo, text: As duas coisas também precisam ter uma ligação na história. }
+origin: "Um exemplo famoso está no filme “2001: Uma Odisseia no Espaço”: um osso jogado para o alto vira uma nave espacial."

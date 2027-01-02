@@ -1,0 +1,19 @@
+from: "c43557c4"
+aliases: [chyron, name strap, GC]
+definition: Texto na parte de baixo da tela que diz quem está falando.
+says:
+  - Quem é essa pessoa, e por que eu deveria ouvir?
+  - Coloque o nome e a profissão dele enquanto ele fala.
+  - O nome cobre o rosto dela na entrevista.
+search: [nome da pessoa na entrevista, tarja com o nome, legenda com nome e cargo, faixa com nome embaixo, identificar quem está falando, barra de nome no vídeo]
+prompt: >-
+  Quando uma pessoa falar pela primeira vez, mostre um **lower third**: uma faixa
+  pequena, na parte de baixo da tela, com o nome e a profissão. Deixe tempo para ler
+  e depois tire. Nunca cubra o rosto.
+adjust:
+  - O nome some antes de dar para ler? Peça que a faixa fique mais tempo.
+  - A faixa chama mais atenção que a pessoa? Peça uma faixa menor, de uma cor só.
+watch:
+  - { title: Texto demais, text: "Nome e profissão bastam. Ninguém consegue ler um texto longo e ouvir ao mesmo tempo." }
+  - { title: Cores demais, text: "Use um estilo simples, o mesmo para todas as pessoas do vídeo." }
+origin: "“Lower third” quer dizer “terço (1/3) de baixo”: a faixa costuma ficar na mais baixa de três partes iguais da tela."

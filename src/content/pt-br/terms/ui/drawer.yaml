@@ -1,0 +1,19 @@
+from: "2ef79417"
+aliases: [side sheet]
+definition: Um painel que entra deslizando pela lateral da tela.
+says:
+  - Os filtros ocupam espaço o tempo todo.
+  - Abro os filtros e, na volta, a lista está no começo.
+  - Deixe as opções extras escondidas no canto até eu pedir.
+search: [painel que vem da direita, menu que desliza da esquerda, menu lateral, menu hambúrguer, menu escondido do lado, painel do lado por cima da página]
+prompt: >-
+  Coloque as opções extras, como filtros, em um **drawer**: um painel da altura da
+  tela que desliza da borda direita e cobre **{value}** da largura. A página atrás
+  escurece e fica no mesmo lugar. Um botão de fechar, um clique fora e a tecla Esc
+  fecham o painel.
+control: Drawer
+adjust:
+  - Estreito demais para ler? Peça um painel mais largo, como 55%.
+  - Esconde demais a página? Peça um painel mais estreito, como 30%.
+watch:
+  - { title: Um drawer que nunca fecha no celular, text: "Um painel fixo ao lado da página não deixa espaço em uma tela pequena. No celular, abra por cima da página, e só quando a pessoa pedir." }

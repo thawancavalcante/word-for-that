@@ -1,0 +1,19 @@
+from: "04d0e2f1"
+aliases: [regra dos terços]
+definition: Dividir a imagem em três e pôr o que importa nas linhas.
+says:
+  - A pessoa está sempre no meio da imagem.
+  - Toda cena parece foto de documento.
+  - Ele olha para o lado, mas não tem espaço na frente dele.
+search: [onde colocar a pessoa na imagem, pessoa fora do centro, linhas na tela da câmera, grade da câmera, dividir a imagem em nove partes, enquadrar melhor, onde posicionar a pessoa na imagem]
+prompt: >-
+  Use a **rule of thirds** no plano (trecho sem corte): divida a largura e a altura
+  em três partes iguais e ponha os olhos da pessoa onde duas linhas se cruzam. Deixe
+  espaço livre para onde ela olha. Não desenhe as linhas.
+adjust:
+  - A pessoa olha para a borda mais próxima, sem espaço livre na frente? Peça que ela fique na linha do outro lado.
+  - O chão corta a imagem ao meio? Peça que ele fique na linha de baixo.
+watch:
+  - { title: É só um guia, text: "Deixar a pessoa no meio pode ser a escolha certa, quando você quer uma imagem calma ou estranha." }
+  - { title: Espaço do lado errado, text: "Com o espaço livre atrás, a pessoa parece olhar para a borda da imagem." }
+origin: Quem escreveu esse nome pela primeira vez foi John Thomas Smith, em 1797, no livro “Remarks on Rural Scenery”.

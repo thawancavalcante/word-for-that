@@ -7,7 +7,8 @@ says:
   - Uma beirada de nada acaba com o meu pulo.
 search: [cabeça bate na quina do bloco, pulo para no canto do bloco, personagem trava na quina, desviar do bloco durante o pulo, pulo interrompido por poucos pixels]
 prompt: >-
-  Adicione **corner correction**: se no máximo **{value}** do corpo baterem em uma quina, mova o personagem para o lado e continue o pulo. Uma batida maior ainda
+  Adicione **corner correction**: se no máximo **{value}** do corpo baterem em uma
+  quina, mova o personagem para o lado e continue o pulo. Uma batida maior ainda
   interrompe o pulo.
 control: Corner correction
 adjust:

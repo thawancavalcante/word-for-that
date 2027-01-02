@@ -1,0 +1,21 @@
+from: "9c9a6a45"
+aliases: [gate]
+definition: Baixa ou corta tudo o que está abaixo de um certo volume.
+says:
+  - Ouço um chiado quando ninguém fala.
+  - Meu ventilador aparece em toda pausa da gravação.
+  - Queria silêncio entre as minhas frases.
+search: [tirar chiado entre as palavras, ruído de fundo nas pausas, silêncio quando ninguém fala, barulho do ventilador na gravação, chiado do microfone, barulho quando eu paro de falar]
+prompt: >-
+  Coloque um **noise gate** nesta gravação de voz: baixe tudo o que estiver
+  abaixo de **{value}**, sendo 0 dB o volume máximo. Ele tem que pegar o ruído
+  das pausas, mas nenhuma palavra. Cada palavra passa inteira, do primeiro ao
+  último som.
+control: Noise gate
+adjust:
+  - Ainda dá para ouvir ruído nas pausas? Peça um noise gate mais alto, como −35 dB.
+  - Falta o fim das palavras? Peça um noise gate mais baixo, como −45 dB.
+watch:
+  - { title: Esperar que limpe as palavras, text: "Ele só age nas pausas. Enquanto alguém fala, o ruído por trás da voz continua." }
+  - { title: Silêncio total nas pausas, text: "Se o ruído some de vez e depois volta, dá para perceber. Só baixar bastante costuma soar mais natural." }
+origin: "Gate é portão em inglês: ele abre para o que é alto o bastante e fica fechado para o resto."

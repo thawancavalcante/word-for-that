@@ -1,0 +1,18 @@
+from: "75286177"
+aliases: [glow]
+definition: A luz das coisas brilhantes se espalha para fora da borda delas.
+says:
+  - A lâmpada não parece acesa.
+  - O letreiro de neon parece só pintado.
+  - O fogo parece apagado.
+search: [fazer a luz brilhar, luz suave em volta da lâmpada, brilho em volta da luz, efeito neon, luz vazando da lâmpada, lâmpada sem brilho]
+prompt: >-
+  Adicione **bloom** à cena: só as partes mais claras espalham uma luz suave em
+  volta, com intensidade de **{value}**. Mantenha rostos e textos nítidos.
+control: Bloom
+adjust:
+  - Parece que tem névoa em tudo? Peça menos bloom, como 20%.
+  - A lâmpada ainda parece apagada? Peça mais, como 70%.
+watch:
+  - { title: Tudo brilha, text: "Se paredes e camisas brancas também brilham, peça que só as luzes de verdade façam isso, e não tudo que é claro." }
+  - { title: Texto, text: "Letras com luz em volta são difíceis de ler. Peça menus sem bloom." }

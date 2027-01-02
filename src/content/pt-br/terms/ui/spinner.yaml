@@ -1,0 +1,18 @@
+from: "566d8aeb"
+aliases: [loader]
+definition: Um círculo que gira e pede para esperar, mas não diz o que vem.
+says:
+  - Cliquei e não sei se está funcionando ou travou.
+  - As pessoas clicam de novo porque a foto demora.
+  - Mostre que o app está ocupado, mesmo sem saber o tempo.
+search: [bolinha girando, círculo que fica rodando, rodinha de carregamento, ícone de carregando, rodinha que gira enquanto espero, sinal de que está ocupado]
+prompt: >-
+  Mostre um **spinner**, um círculo pequeno que gira, no lugar onde o conteúdo vai
+  aparecer, só quando a espera passar de 1 s. Tire o círculo quando o conteúdo
+  chegar e também se o carregamento falhar.
+adjust:
+  - Ainda parece travado? Peça algumas palavras ao lado do círculo, dizendo o que está carregando.
+  - A espera passa de 10 s? Peça uma progress bar no lugar dele.
+watch:
+  - { title: Um spinner em toda espera, text: "Use um spinner para uma parte pequena da página que demora mais ou menos de 2 a 10 s. Se a página inteira carrega e você já sabe a forma dela, uma skeleton screen diz mais." }
+  - { title: Um spinner que nunca acaba, text: "Se o carregamento falhar, o círculo tem que sair, e uma mensagem deve dizer o que deu errado." }

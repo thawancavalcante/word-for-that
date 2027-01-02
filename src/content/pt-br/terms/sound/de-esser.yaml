@@ -1,0 +1,20 @@
+from: "fba26c3e"
+aliases: [de-essing]
+definition: Baixa só o som do S, quando ele sai estridente.
+says:
+  - Cada S da minha gravação fura o ouvido.
+  - Ela assobia quando fala ‘isso’.
+  - A letra S sai muito mais alta que o resto.
+search: [s muito forte na voz, voz com s chiado, diminuir o som do s, sibilância, s assobiando na gravação, s e ch incomodando na narração]
+prompt: >-
+  Use um **de-esser** na voz: baixe cada S e CH estridente em **{value}**, e só
+  enquanto ele durar. Deixe os outros sons como estão. O S ainda precisa ser
+  fácil de ouvir, senão ninguém entende as palavras.
+control: De-esser
+adjust:
+  - O S ainda machuca? Peça para baixar cada S uns 8 dB.
+  - Ficou difícil entender as palavras? Peça para baixar cada S só uns 4 dB.
+watch:
+  - { title: Tirar demais, text: "Cada S fica fraco ou falhado, e é difícil entender as palavras." }
+  - { title: Baixar os agudos o tempo todo, text: "Assim a voz inteira fica abafada, do começo ao fim. O de-esser só age enquanto dura um S." }
+origin: Em inglês, a letra S se chama “ess”. O de-esser tira um pouco dela.

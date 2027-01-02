@@ -1,0 +1,19 @@
+from: "1cc2b5f1"
+aliases: [lap dissolve, fusão]
+definition: Um plano (trecho sem corte) vira o próximo aos poucos.
+says:
+  - De repente é noite, e não senti o tempo passar.
+  - A troca do rosto triste para a foto antiga é dura demais.
+  - Queria que uma imagem virasse a outra devagar.
+search: [passar de uma imagem para outra aos poucos, mostrar que o tempo passou, transição suave entre clipes, duas imagens misturadas por um instante, uma foto se transforma na outra, troca de cena suave, uma foto some enquanto a outra aparece]
+prompt: >-
+  Junte os dois planos com um **cross dissolve** de **{value}**: o primeiro some aos
+  poucos enquanto o segundo aparece por cima. Use só quando o tempo passa ou o lugar
+  muda. No resto, use cortes simples.
+control: Cross dissolve
+adjust:
+  - A troca ainda parece brusca? Peça um cross dissolve mais longo, como 2 s.
+  - As duas imagens ficam misturadas por tempo demais? Peça um cross dissolve mais curto, como 1 s.
+watch:
+  - { title: Usar em toda troca de plano, text: "Para quem assiste, ele costuma dizer que o tempo passou. Se não passou, use um corte simples." }
+  - { title: Vídeo sem sobra, text: "Os dois planos aparecem juntos durante a troca, então grave um pouco além do que precisa em cada um. Sem essa sobra, algumas imagens se repetem." }

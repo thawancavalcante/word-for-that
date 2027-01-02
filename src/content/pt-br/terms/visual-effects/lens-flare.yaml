@@ -1,0 +1,18 @@
+from: "7fe8a215"
+aliases: [flare]
+definition: Anéis e riscos de uma luz forte que bate na câmera.
+says:
+  - Filmei o sol e apareceram círculos na imagem.
+  - O farol do carro devia ofuscar quem assiste.
+  - Quero uma fila de círculos, como no cinema.
+search: [círculos do sol na foto, risco de luz comprido, câmera apontada para o sol, reflexo do sol na câmera, bolinhas de luz na foto, luz de filme de espaço]
+prompt: >-
+  Adicione um **lens flare** quando uma luz forte, como o sol, aparecer na imagem:
+  alguns anéis fracos, em uma linha que sai da luz e passa pelo meio, e um risco
+  fino. Se a luz se mover, os anéis vão para o lado oposto. Se algo cobrir a luz,
+  tire o efeito.
+adjust:
+  - Os anéis cobrem algo importante? Peça menos anéis, e mais fracos.
+watch:
+  - { title: Anéis em toda lâmpada, text: "Eles logo cansam. Guarde o efeito para uma luz forte só, e por pouco tempo." }
+  - { title: Foto sem cor, text: "Em uma câmera de verdade, a mesma luz também pode desbotar as cores. Faça sombra na frente da câmera, para o sol não bater nela." }

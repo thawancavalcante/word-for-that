@@ -1,0 +1,19 @@
+from: "36c0ff04"
+aliases: [fade]
+definition: O som vai ficando mais baixo até sumir.
+says:
+  - No fim do vídeo, a música para do nada.
+  - Quero que a música vá embora aos poucos no final.
+  - A última nota sai cortada.
+search: [terminar a música suavemente, baixar a música até o silêncio, música acaba de repente, final da música cortado, som sumindo aos poucos, diminuir o volume no final]
+prompt: >-
+  Termine a música com um **fade out**: nos últimos **{value}**, baixe o volume
+  aos poucos, até o silêncio. O silêncio chega junto com o fim da cena. Até o
+  fade out começar, mantenha o volume normal.
+control: Fade out
+adjust:
+  - O final ainda parece cortado? Peça um fade out mais longo, como 3 s.
+  - A música começa a sumir cedo demais? Peça um fade out mais curto, como 1 s.
+watch:
+  - { title: Usar entre duas músicas, text: "O fade out termina em silêncio. Se a próxima música deve começar sem pausa, peça um crossfade." }
+  - { title: Usar enquanto alguém fala, text: "Depois de um fade out, a música não volta. Para abrir espaço para quem fala, peça ducking." }

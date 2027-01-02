@@ -13,6 +13,12 @@ test('a word page in Portuguese speaks Portuguese, also after the slider moves a
 });
 
 test('the search in Portuguese finds a phrase, and marks a word that is in English', async ({ page }) => {
+  // Every word may have its translation, so the page gets a list where "Toast" has none.
+  await page.route('**/pt-br/search.json', async (route) => {
+    const response = await route.fetch();
+    const list = (await response.json()) as { name: string }[];
+    await route.fulfill({ response, json: list.map((t) => (t.name === 'Toast' ? { ...t, definition: '', href: '/ui/toast', names: ['Toast'], phrases: [], foreign: true } : t)) });
+  });
   await page.goto('/pt-br');
   await page.locator('#q').fill('pulo injusto');
   await expect(page.locator('#results a').first()).toHaveAttribute('href', '/pt-br/game-dev/coyote-time');

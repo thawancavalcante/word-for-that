@@ -1,0 +1,18 @@
+from: "a2a1f524"
+aliases: [following shot, travel shot, travelling]
+definition: A câmera anda junto com a pessoa ou a coisa que ela filma.
+says:
+  - Ele sai correndo da imagem em um segundo.
+  - Quero ir ao lado dela enquanto ela anda e fala.
+  - Quero sentir que estou correndo com ele.
+search: [câmera anda junto com a pessoa, câmera no trilho, filmar andando ao lado, dolly, cena com gimbal, seguir a pessoa com a câmera]
+prompt: >-
+  Grave um **tracking shot**: a câmera anda ao lado da pessoa, na mesma velocidade.
+  A pessoa fica sempre na mesma parte da imagem, e o fundo vai passando. Não vale só
+  virar a câmera sem sair do lugar.
+adjust:
+  - A pessoa escapa para a borda da imagem? Peça que a câmera mantenha a mesma velocidade dela.
+  - Parece longe demais da ação? Peça que a câmera ande mais perto da pessoa.
+watch:
+  - { title: Só virar a câmera, text: "Se a câmera fica no lugar e vira, é uma pan. Você vê a pessoa passar, mas não anda com ela." }
+  - { title: Dar zoom, text: "O zoom aumenta as coisas, mas a câmera continua no lugar." }

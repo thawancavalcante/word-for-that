@@ -1,0 +1,20 @@
+from: "090911f6"
+aliases: [HPF, low cut, filtro passa-alta]
+definition: Deixa passar a parte aguda de um som e tira a parte grave.
+says:
+  - Tem um ronco grave por trás da minha voz.
+  - Dá para ouvir os caminhões enquanto ela fala.
+  - O vento ronca na minha gravação.
+search: [tirar barulho grave, barulho de trânsito na gravação, barulho de vento no microfone, cortar os graves, ronco no fundo da voz, tirar tudo abaixo de uma frequência, barulho de ar-condicionado na gravação]
+prompt: >-
+  Coloque um **high-pass filter** na voz para tirar o ronco grave por trás dela,
+  como trânsito ou vento. Comece pelos sons mais graves, tire um pouco mais por
+  vez e pare antes que a voz fique fina. Não use em sons que precisam dos
+  graves, como um tambor.
+adjust:
+  - Ainda dá para ouvir o ronco? Peça para tirar um pouco mais da parte grave.
+  - A voz ficou fina? Peça para tirar menos da parte grave.
+watch:
+  - { title: Tirar demais, text: "A voz também tem uma parte grave. Sem ela, fica fina." }
+  - { title: O mesmo ajuste em tudo, text: "Cada som vai até um grave diferente. Ajuste o filtro de ouvido para cada um." }
+origin: "O nome diz o que passa: high é o agudo, e pass é passar. A parte grave não passa."

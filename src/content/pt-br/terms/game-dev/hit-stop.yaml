@@ -16,5 +16,3 @@ adjust:
 watch:
   - { title: Congelar tudo, text: "Se os menus e a música também param, parece que o jogo travou." }
   - { title: Ataques rápidos, text: "Uma pausa longa em cada golpe pequeno deixa o combo lento." }
-related:
-  Hit flash: O alvo fica de uma cor forte por um instante quando é atingido.

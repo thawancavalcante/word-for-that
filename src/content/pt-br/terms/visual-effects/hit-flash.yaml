@@ -1,0 +1,19 @@
+from: "1ee1c566"
+aliases: [white flash]
+definition: O alvo fica todo de uma cor forte por um instante quando é atingido.
+says:
+  - Não sei se o meu tiro acertou o inimigo.
+  - O monstro fica igual antes e depois do golpe.
+  - No meio do grupo, não sei qual inimigo eu acertei.
+search: [inimigo fica branco quando apanha, piscar quando leva dano, mostrar quem levou dano, personagem pisca vermelho, boneco todo branco por um instante, não dá para ver que acertou]
+prompt: >-
+  Adicione um **hit flash**: quando algo for atingido, ele fica todo de uma cor
+  forte na hora, e as cores normais voltam em **{value}**. Mude só o que foi
+  atingido, não a tela toda. Nunca pisque mais de três vezes por segundo.
+control: Hit flash
+adjust:
+  - Quase não dá para perceber? Peça um hit flash mais longo, como 300 ms.
+  - O alvo fica colorido por tempo demais? Peça um hit flash mais curto, como 150 ms.
+watch:
+  - { title: Partes pretas que continuam pretas, text: "Isso acontece quando a cor forte só se mistura com as cores do alvo. Peça para trocar todas as cores dele." }
+  - { title: Piscar a cada golpe rápido, text: "Luz piscando rápido pode fazer mal a algumas pessoas. Nada grande deve piscar mais de três vezes por segundo. Só partes pequenas podem piscar mais. Peça esse limite." }

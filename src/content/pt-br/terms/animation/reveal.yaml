@@ -1,0 +1,18 @@
+from: "4815c6a3"
+aliases: [mask reveal]
+definition: Uma borda passa e vai mostrando a imagem aos poucos.
+says:
+  - Quero tirar uma capa de cima da foto.
+  - O título devia sair de trás de uma linha.
+  - A imagem não devia só ir clareando.
+search: [descobrir a imagem aos poucos, cortina abrindo no título, tirar o pano de cima da foto, imagem aparece da esquerda para a direita, título saindo de trás de uma linha, foto aparece por partes]
+prompt: >-
+  Mostre a imagem com um **reveal**: uma borda reta passa por ela uma vez, da
+  esquerda para a direita, e a descobre em cerca de 1 s. A imagem não se move, não
+  cresce nem clareia. Reserve o lugar inteiro dela desde o começo.
+adjust:
+  - Parece lento? Peça uma borda que atravesse a imagem em menos tempo.
+  - Parece ao contrário? Peça que a borda comece do lado em que as pessoas começam a ler.
+watch:
+  - { title: Fazer a caixa crescer, text: "Se a caixa da imagem cresce do nada, ela empurra tudo o que está embaixo. Reserve o lugar inteiro e mova só a borda." }
+  - { title: Deslizar sem querer, text: "Quando a imagem desliza, ela entra pelo lado. No reveal, ela já está no lugar, e só a borda se move." }

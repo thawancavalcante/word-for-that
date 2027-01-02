@@ -1,0 +1,17 @@
+from: "7c724a00"
+definition: Um lugar fica fechado até você ter o que abre a passagem.
+says:
+  - O jogador corre direto para a última área.
+  - Estão pulando metade do mapa.
+  - Essa área só devia abrir mais tarde no jogo.
+search: [porta trancada e chave, precisa de uma chave para entrar, bloquear uma área do mapa, voltar depois com um poder novo, impedir o jogador de ir longe cedo demais, área liberada só depois, lugar que só dá para visitar com um item]
+prompt: >-
+  Use **gating** no mapa: a última área fica fechada até o jogador achar o que a
+  abre, como uma chave ou um poder novo. Mostre antes a passagem fechada, deixe em
+  outra área o que a abre e garanta que sempre dê para chegar até lá.
+adjust:
+  - Os jogadores se perdem? Peça a chave mais perto da porta.
+  - Quer que os bons jogadores entrem antes? Peça um monstro muito forte no lugar da porta.
+watch:
+  - { title: Nenhum lugar para usar, text: "Se o jogador ganha uma chave ou ferramenta nova longe de qualquer lugar que precise dela, ele esquece que tem." }
+  - { title: Abrir cedo demais, text: "Se a área abre antes de o jogador aprender o bastante, ele só perde lá dentro." }

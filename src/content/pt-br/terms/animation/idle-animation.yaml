@@ -1,0 +1,18 @@
+from: "d42dd445"
+definition: Os movimentos pequenos de um personagem parado, como respirar.
+says:
+  - O personagem vira uma estátua quando solto as teclas.
+  - Ele parece morto enquanto me espera.
+  - Ela devia respirar e piscar quando está só ali, parada.
+search: [personagem respirando parado, animação de parado, boneco congelado quando não aperto nada, piscar os olhos de vez em quando, personagem esperando o jogador, idle do personagem]
+prompt: >-
+  Dê ao personagem uma **idle animation** para quando o jogador não faz nada: o
+  peito e a cabeça sobem e descem **{value}**, devagar, sem parar. De vez em quando,
+  ele pisca. Pare assim que o jogador apertar uma tecla.
+control: Respiração
+adjust:
+  - Parece sem fôlego? Peça um movimento menor, como 4 px.
+  - Ainda parece uma foto? Peça um movimento maior, como 12 px.
+watch:
+  - { title: Um tranco entre duas respirações, text: "A última imagem de uma respiração tem que combinar com a primeira da seguinte. Se não, o personagem dá um tranco toda vez." }
+  - { title: Não é secondary action, text: "A secondary action acompanha um movimento principal, como a caminhada. A idle animation é para quando não há movimento principal." }

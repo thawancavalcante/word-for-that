@@ -7,7 +7,7 @@ import { frame, mountain, playhead, soundBars, talk, talker } from './lib/video'
 export const SECONDS = 6; // the whole figure, left to right
 export const CUT = 2.8; // two parts of the talk are joined here
 const EXTRA = { from: 1.9, to: 4.4 }; // the extra shot
-export const REST = 3.8; // the still: after the cut, clear of its name
+export const REST = 3.95; // the still: after the cut, clear of its name
 
 export const meta: DemoMeta = {
   alt: 'A small screen above three tracks: B-roll, main shot and sound. The screen shows a mountain while the coyote goes on talking. The B-roll lies over a cut in the main shot.',

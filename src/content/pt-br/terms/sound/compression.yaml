@@ -1,0 +1,20 @@
+from: "7f0ffaa1"
+aliases: [compressor, dynamic range compression, compressão]
+definition: Baixa as partes altas de um som, para ficarem mais perto das baixas.
+says:
+  - Aumento para ouvir o sussurro, e o grito machuca.
+  - A risada dela é muito mais alta que a fala.
+  - Umas palavras saltam e outras se perdem.
+search: [sussurro baixo demais e grito alto demais, deixar a voz mais uniforme, partes altas e baixas na mesma gravação, volume da voz oscilando, diminuir só as partes altas]
+prompt: >-
+  Use **compression** na voz: baixe só as partes altas, a mais alta em
+  **{value}**, e deixe as baixas como estão. O grito ainda deve ficar um pouco
+  mais alto que o sussurro. Se depois a voz ficar baixa demais, aumente tudo por
+  igual.
+control: Compression
+adjust:
+  - O grito ainda machuca? Peça mais compression, como 8 dB.
+  - A voz ficou sem vida? Peça menos compression, como 4 dB.
+watch:
+  - { title: Usar sem motivo, text: "Se nada está alto demais, não mexa no som. Aplicar duas vezes deixa a voz sem vida." }
+  - { title: Mexer também nas partes baixas, text: "Se quase tudo é baixado, dá para ouvir o volume subindo e descendo. Só as partes altas devem mudar." }

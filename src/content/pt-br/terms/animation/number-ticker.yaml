@@ -1,0 +1,19 @@
+from: "eb808900"
+aliases: [count up, animated number, contador animado]
+definition: Um número que vai subindo até chegar ao valor certo.
+says:
+  - O total fica parado. Quero ver ele subir.
+  - Os 10.000 clientes deviam subir do zero.
+  - Quero ver meus pontos subindo um a um.
+search: [número subindo na tela, contador que gira, dígitos rodando, números que contam quando a página abre, odômetro, contar de zero até o total]
+prompt: >-
+  Mostre este número com um **number ticker**: quando a pessoa chega a ele, o número
+  sobe do 0 em **{value}**, rápido no começo e devagar no fim, e para exatamente no
+  valor real. Use dígitos da mesma largura, para nada em volta se mexer.
+control: Number ticker
+adjust:
+  - Demora demais? Peça uma subida mais curta, como 1.000 ms.
+  - Acaba antes de as pessoas verem? Peça uma subida mais longa, como 3.000 ms.
+watch:
+  - { title: Um número que treme, text: "Em muitas fontes, o 1 é mais estreito que o 8, e a largura do número muda enquanto ele sobe. Peça dígitos todos da mesma largura." }
+  - { title: Muita espera pelo valor real, text: "Até a subida acabar, as pessoas leem um número errado. Use um tempo curto, e mostre o valor real na hora para quem pede menos movimento." }

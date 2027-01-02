@@ -16,5 +16,3 @@ adjust:
 watch:
   - { title: Confundir as duas palavras, text: "O tileset é o conjunto de peças. O tilemap é a fase: ele diz qual peça vai em cada quadrado." }
   - { title: Apagar uma camada inteira, text: "Uma fase pode ter camadas, como o céu atrás e o chão na frente. Em algumas ferramentas, apagar uma camada também apaga todas as peças dela." }
-related:
-  Sprite sheet: Uma imagem só com todos os quadros de uma animação.

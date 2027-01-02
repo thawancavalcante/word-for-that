@@ -1,0 +1,19 @@
+from: "8eb8e871"
+aliases: [tempo limite]
+definition: Parar de esperar depois de um tempo definido.
+says:
+  - Fica carregando para sempre e nunca diz o que houve.
+  - O outro serviço não responde, e meu app trava.
+  - Uma hora ele devia desistir e avisar.
+search: [desistir quando não vem resposta, parar de carregar depois de alguns segundos, carregando infinito, requisição que nunca termina, tempo máximo de espera, servidor não responde e a tela trava]
+prompt: >-
+  Dê a cada requisição para outro serviço um **timeout** de **{value}**. Se não
+  vier resposta até lá, pare de esperar, avise em uma mensagem curta e ofereça um
+  botão para tentar de novo. A página nunca pode carregar para sempre.
+control: Timeout
+adjust:
+  - Desiste de respostas que já iam chegar? Peça um timeout mais longo, como 8 s.
+  - A mensagem demora demais? Peça um timeout mais curto, como 3 s.
+watch:
+  - { title: Achar que nada aconteceu, text: "Ficar sem resposta não prova que o servidor não fez nada. Um pagamento pode ter passado, então confira antes de enviar outra vez." }
+  - { title: Chutar o número, text: "Se o timeout for menor que o tempo de uma resposta normal, uma requisição, o pedido ao servidor, falha mesmo quando daria certo. Antes, pergunte quanto tempo as respostas costumam levar." }

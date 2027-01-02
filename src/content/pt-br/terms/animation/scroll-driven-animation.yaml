@@ -1,0 +1,18 @@
+from: "66b96077"
+definition: "Movimento preso à rolagem: anda, para e volta junto com a página."
+says:
+  - O desenho só devia andar quando eu rolo.
+  - Se eu subo a página, a cena tem que voltar.
+  - A barra tem que encher conforme a pessoa lê.
+search: [animação no scroll, mexe quando eu rolo, história que anda com a rolagem, barra de progresso da leitura, animação que volta quando subo a página, site que se mexe quando desço, animação acaba antes de a pessoa chegar nela]
+prompt: >-
+  Use **scroll-driven animation** aqui: com **{value}** da página rolada, **{value}**
+  do movimento está feito. Se a pessoa para, ele para. Se ela rola para cima, ele
+  volta. Ele nunca anda sozinho.
+control: Página rolada
+adjust:
+  - Rápido demais para acompanhar? Peça para espalhar o movimento por uma parte maior da página.
+  - Acaba antes de as pessoas verem? Peça que comece quando o desenho aparecer na tela.
+watch:
+  - { title: Rolagem que só dá a partida, text: "Se o movimento começa em um ponto da página e depois segue sozinho, ele não está preso à rolagem. Diga que ele tem que parar e voltar junto com a página." }
+  - { title: Sem jeito de desligar, text: "Movimentos grandes durante a rolagem podem deixar algumas pessoas tontas. Mostre uma imagem parada para quem pede menos movimento." }

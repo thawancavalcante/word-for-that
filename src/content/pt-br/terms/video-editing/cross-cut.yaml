@@ -1,0 +1,16 @@
+from: "fb91e746"
+aliases: [cross-cutting, intercutting, montagem paralela]
+definition: Alternar entre duas cenas, em geral do mesmo momento.
+says:
+  - Quero acompanhar duas coisas ao mesmo tempo.
+  - Quando volta para ela, ninguém lembra por quê.
+  - Quero ver um pouco do ladrão, um pouco da polícia.
+search: [enquanto isso em outro lugar, alternar entre duas histórias, mostrar o herói e o vilão ao mesmo tempo, edição paralela, ir e voltar entre dois lugares, montagem alternada, polícia chegando durante o assalto]
+prompt: >-
+  Faça um **cross-cut** entre as duas cenas: alguns segundos de uma, depois da outra, e assim por diante. A cada volta, a história avança. Comece cada trecho com uma imagem que mostre qual das duas é.
+adjust:
+  - Falta tensão? Peça trechos cada vez mais curtos perto do fim.
+  - Ficou difícil saber onde estamos? Peça trechos mais longos e menos trocas.
+watch:
+  - { title: Nenhuma ligação entre elas, text: "Se as duas cenas não têm nada a ver uma com a outra, as trocas só confundem." }
+  - { title: Nada mudou, text: "Se uma cena está igual toda vez que você volta para ela, o vídeo parece parado." }

@@ -1,0 +1,18 @@
+from: "86ac93e2"
+definition: Mudança que deixa o personagem mais forte por um tempo; o debuff enfraquece.
+says:
+  - A poção devia dar mais força por dez segundos.
+  - Pego o item e não sinto diferença nenhuma.
+  - Ele devia ficar mais rápido, mas só por um instante.
+search: [debuff, poção de força, poder temporário, item que deixa mais forte por um tempo, efeito que acaba depois de uns segundos, veneno que enfraquece]
+prompt: >-
+  Adicione um **buff**: ao pegar o item, o jogador bate **{value}** mais forte por
+  10 s e depois volta ao normal. Mostre um ícone com o tempo que falta. Pegar outro
+  recomeça os 10 s, sem somar mais força.
+control: Buff
+adjust:
+  - O jogador nem percebe? Peça um buff mais forte, como 75%.
+  - Ficou fácil demais lutar com ele? Peça um buff mais fraco, como 25%.
+watch:
+  - { title: Dois ao mesmo tempo, text: "Se cada buff novo soma com o anterior, o jogador pode ficar forte demais. Decida o que o segundo faz." }
+  - { title: Nunca acaba, text: "Se a força fica para sempre, é uma melhoria, e ninguém precisa escolher um bom momento para usar." }

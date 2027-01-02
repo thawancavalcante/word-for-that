@@ -1,0 +1,19 @@
+from: "9f168ffa"
+aliases: [web hook, HTTP callback]
+definition: Outro serviço envia uma mensagem ao seu app quando algo acontece.
+says:
+  - O app confere a cada minuto se já pagaram.
+  - Só vejo o pagamento se atualizo a página.
+  - A empresa de pagamento devia avisar meu app.
+search: [ser avisado quando algo acontece em outro serviço, parar de perguntar toda hora se mudou, receber aviso de pagamento, notificação automática entre sistemas, url de retorno do pagamento, confirmar pix automaticamente]
+prompt: >-
+  Use um **webhook** para este evento: dê ao outro serviço um endereço no meu app,
+  para ele enviar uma mensagem quando o evento acontecer. Confira se a mensagem
+  vem mesmo desse serviço. Responda na hora e faça o trabalho lento depois.
+adjust:
+  - Um evento conta duas vezes? Peça para pular os que já chegaram.
+  - A mesma mensagem não para de chegar? Peça para responder na hora e fazer o trabalho lento depois.
+watch:
+  - { title: Acreditar em toda mensagem, text: "Quem descobre o endereço pode enviar uma mensagem falsa. Peça para conferir a assinatura, a parte que prova quem enviou." }
+  - { title: Confiar na ordem de chegada, text: "Uma mensagem pode chegar duas vezes, e uma mais nova pode vir primeiro. Olhe o que cada uma diz, não quando ela chegou." }
+origin: Jeff Lindsay criou o nome em 2007, com “web” e “hook”, gancho em inglês, uma palavra da programação.

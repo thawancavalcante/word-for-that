@@ -1,0 +1,17 @@
+from: "57a84f02"
+definition: Uma vista de longe que mostra onde a cena acontece.
+says:
+  - A cena começa e ninguém sabe onde estamos.
+  - Mostre o prédio por fora antes de entrar.
+  - Espera, que sala é essa? Onde eles estão?
+search: [mostrar o lugar primeiro, primeira imagem do filme, imagem aberta da cidade, mostrar a fachada antes, plano geral, apresentar o lugar da história]
+prompt: >-
+  Comece a cena com um **establishing shot**: o lugar de longe, por fora, com tempo
+  para reconhecer. Depois, corte para as pessoas lá dentro. Mostre algo nos dois
+  planos (trechos sem corte), como a mesma janela.
+adjust:
+  - Ficou difícil reconhecer o lugar? Peça uma imagem de mais longe, com mais do que há em volta.
+  - Os dois planos parecem dois lugares? Peça algo que apareça nos dois, como a mesma janela.
+watch:
+  - { title: Perto demais para mostrar o lugar, text: "Se o prédio ocupa a imagem toda, ninguém vê onde ele fica. Afaste a câmera." }
+  - { title: Dois planos que não combinam, text: "Se o primeiro mostra uma casa pequena e o segundo, um escritório enorme, parece outro lugar." }

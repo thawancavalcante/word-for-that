@@ -1,0 +1,8 @@
+"Small pictures of a screen with a heart, one after the other in time.": "Imagens pequenas de uma tela com um coração, em ordem de tempo."
+"After a click the heart is full at once, before the server below has answered.": "Depois de um clique, o coração enche na hora, antes de o servidor, que está embaixo, responder."
+"Optimistic update": "Optimistic update"
+"The heart fills at the click, # ms before the server answers.": "O coração enche no clique, # ms antes de o servidor responder."
+"Without it, the heart stays empty for # ms, until the server answers.": "Sem isso, o coração fica vazio por # ms, até o servidor responder."
+"screen": "tela"
+"click": "clique"
+"server answers": "servidor responde"

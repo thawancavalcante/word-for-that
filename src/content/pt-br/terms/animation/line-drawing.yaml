@@ -1,0 +1,18 @@
+from: "4f73636a"
+aliases: [animated line drawing]
+definition: Uma linha que parece se desenhar sozinha na tela.
+says:
+  - Quero ver alguém rabiscando o meu logo.
+  - A assinatura tem que se escrever sozinha.
+  - A rota no mapa deveria crescer aos poucos.
+search: [desenho que se faz sozinho, efeito de desenhar na tela, escrita à mão aparecendo, logo sendo desenhado, caminho que vai se formando no mapa, animar o contorno]
+prompt: >-
+  Mostre o contorno desta imagem como um **line drawing**: o lugar começa vazio, e
+  uma linha cresce pelo contorno em cerca de 2 s, como se alguém desenhasse. O que
+  já foi desenhado fica. Faça isso uma vez só, quando a pessoa chegar à imagem.
+adjust:
+  - Parece lento? Peça uma linha que termine em menos tempo.
+  - Começa em um ponto estranho? Peça que a linha comece em outro lugar, como no alto à esquerda.
+watch:
+  - { title: Imagem sem linhas, text: "Uma foto ou uma forma preenchida não tem linha para seguir. Peça primeiro um contorno dela, e a linha segue por ele." }
+  - { title: O contorno inteiro pisca antes, text: "Se o contorno aparece por um instante antes de a linha começar, a surpresa acaba. Peça o lugar vazio até lá." }

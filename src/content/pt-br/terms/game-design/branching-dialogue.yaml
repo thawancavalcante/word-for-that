@@ -1,0 +1,18 @@
+from: "8618d7e2"
+aliases: [dialogue tree, árvore de diálogo]
+definition: Cada resposta sua muda o rumo da conversa.
+says:
+  - Respondo qualquer coisa e ele diz o mesmo.
+  - Quero que o jogador escolha o que o herói fala.
+  - Conversar é só ficar apertando um botão.
+search: [conversa com escolhas, opções de resposta, escolher o que o personagem fala, minha resposta muda a história, conversa que muda conforme a resposta, diálogo com várias opções]
+prompt: >-
+  Escreva esta conversa como **branching dialogue**: 2 ou 3 respostas por passo, e
+  uma fala diferente depois de cada uma. Junte os caminhos após alguns passos.
+  Antes, me mostre o mapa deles.
+adjust:
+  - As escolhas parecem falsas? Peça que cada resposta receba uma fala que só combine com ela.
+  - É coisa demais para escrever? Peça caminhos que se juntem mais cedo.
+watch:
+  - { title: Botão que esconde a fala, text: "Se o botão diz “Não” e o herói solta um insulto, o jogador se sente enganado. Mostre o que o herói vai dizer de verdade." }
+  - { title: Caminhos que nunca se juntam, text: "Cada escolha nova cria mais caminhos, e alguém tem que escrever todos. Alguns passos depois, faça com que cheguem ao mesmo lugar." }

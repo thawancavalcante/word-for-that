@@ -1,0 +1,19 @@
+from: "bda34b15"
+aliases: [optimistic UI, atualização otimista]
+definition: A tela muda na hora, antes de o servidor responder.
+says:
+  - Clico em curtir, e o coração demora.
+  - Qualquer clique fica esperando o servidor.
+  - Parece lento, mas quase nunca dá erro.
+search: [mostrar a mudança na hora, não esperar o servidor, botão de curtir instantâneo, like demora para aparecer, tela muda antes do servidor, atualizar a interface antes da resposta]
+prompt: >-
+  Faça um **optimistic update** neste botão: mostre o resultado no clique, mesmo que
+  o servidor só responda em **{value}**. Se ele recusar, volte ao estado
+  anterior e diga por quê em uma frase curta.
+control: Tempo do servidor
+adjust:
+  - A mudança volta atrás e ninguém sabe por quê? Peça uma mensagem curta quando o servidor recusar.
+  - Ninguém percebe que ainda está salvando? Peça um sinal pequeno até o servidor responder.
+watch:
+  - { title: Sem caminho de volta, text: "O servidor ainda pode recusar. Guarde o estado anterior, para a tela poder voltar a ele." }
+  - { title: Uma resposta atrasada que desfaz a mudança, text: "Uma resposta mais antiga pode chegar depois do clique e trazer de volta o estado anterior. Ignore respostas a requisições, os pedidos ao servidor, feitas antes do clique." }

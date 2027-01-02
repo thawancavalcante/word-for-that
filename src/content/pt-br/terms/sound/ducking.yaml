@@ -1,0 +1,18 @@
+from: "12adb664"
+definition: A música baixa enquanto alguém fala e depois volta.
+says:
+  - Não dá para ouvir a voz.
+  - A música briga com o diálogo.
+  - Abaixa a música quando ele fala.
+search: [música por cima da voz, não consigo ouvir o diálogo, baixar a trilha durante a narração, música alta demais na narração, música cobrindo a fala]
+prompt: >-
+  Adicione **ducking** à música: quando uma fala começar, baixe a música em
+  **{value}** ao longo de 0,1 s. Quando a fala terminar, volte ao volume normal
+  em 0,5 s.
+control: Ducking
+adjust:
+  - A música quase some? Peça menos ducking, como 6 dB.
+  - Ainda não dá para ouvir a voz? Peça mais, como 18 dB.
+watch:
+  - { title: Voltar rápido demais, text: "A música salta em cada pausa curta. Dê tempo para ela voltar." }
+  - { title: Baixar tudo, text: "Baixe a música, não os sons que o jogador precisa ouvir." }

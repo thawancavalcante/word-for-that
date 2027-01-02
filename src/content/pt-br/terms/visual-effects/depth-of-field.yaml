@@ -1,0 +1,19 @@
+from: "c74da912"
+aliases: [DOF, profundidade de campo]
+definition: A faixa de distância que fica nítida, enquanto o resto fica desfocado.
+says:
+  - O fundo está nítido, e não sei onde olhar.
+  - Quero o rosto nítido e tudo atrás dele suave.
+  - Quero que pareça retrato de câmera boa.
+search: [fundo desfocado, desfocar o que está longe, foco em uma coisa só, fundo embaçado, modo retrato, nítido só em uma distância, borrar o fundo]
+prompt: >-
+  Adicione **depth of field**: deixe nítido o que está a cerca de **{value}** da
+  câmera e desfoque o resto, mais ainda quanto mais longe desse ponto. Se a figura
+  principal se mover, o foco vai junto. Nunca desfoque menus nem textos.
+control: Distância do foco
+adjust:
+  - A coisa errada está nítida? Peça a distância da coisa certa, como 60 metros.
+  - A figura principal também ficou desfocada? Peça o foco na distância dela, como 20 metros.
+watch:
+  - { title: Desfoque onde as pessoas olham, text: "Em um jogo, o jogador olha para a imagem inteira. Guarde o desfoque forte para fotos e para cenas de conversa entre personagens." }
+  - { title: Números da câmera ao contrário, text: "Em uma câmera, um número f baixo, como f/1,4, desfoca mais. Um alto, como f/16, deixa mais partes da imagem nítidas." }

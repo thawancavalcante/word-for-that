@@ -1,0 +1,19 @@
+from: "8c3749e1"
+aliases: [scrolling ticker]
+definition: Texto que passa deslizando, sem fim.
+says:
+  - As notícias têm que correr embaixo, como na TV.
+  - Os nomes dos clientes deveriam passar em uma fila sem fim.
+  - Minha frase não cabe na barra, então faça ela correr.
+search: [letreiro passando, barra de notícias, texto correndo na tela, faixa de logos passando, texto rolando de lado, frase que desliza sem parar, letras passando como em painel de ônibus]
+prompt: >-
+  Transforme este texto em um **marquee**: ele desliza para a esquerda a **{value}**
+  pixels por segundo, e o começo vem logo atrás do fim. Adicione um botão de pausa.
+  Para quem pede menos movimento, mostre o texto inteiro e parado.
+control: Pixels por segundo
+adjust:
+  - Rápido demais para ler? Peça menos pixels por segundo, como 60.
+  - Tão lento que ninguém nota? Peça mais pixels por segundo, como 120.
+watch:
+  - { title: Sem botão de pausa, text: "Um texto que nunca para é difícil de ler e tira a atenção do resto. Se ele desliza por mais de 5 segundos, as pessoas precisam de um botão de pausa." }
+  - { title: Sem uma versão parada, text: "Celulares e computadores têm um ajuste para reduzir o movimento. Com ele ligado, o texto tem que ficar parado, em duas linhas se for longo." }

@@ -3,11 +3,12 @@ import { speak, type Words } from '../../src/demos/lib/language';
 import type { DemoModule } from '../../src/demos/lib/types';
 import type { Control } from '../../src/lib/schema';
 
-const WIDTHS = [700, 340]; // CSS pixels: the big and the small world
+/** The big and the small world in CSS pixels, and how wide a letter is, in parts of its size. Wide letters make a figure take its shorter names. */
+const WORLDS = [[700, 0.5], [340, 0.5], [340, 1]] as const;
 const STEP = 50; // ms between two frames of the replay. The coyote time figure never moves more than this in one frame
 
 /** A canvas that draws nothing and gives each text to `draw`. */
-function fakeCanvas(draw: (text: string) => void, measure: (text: string) => void) {
+function fakeCanvas(draw: (text: string) => void, measure: (text: string) => void, letter: number) {
   const canvas = { style: {}, width: 0, height: 0, getContext: () => context } as unknown as HTMLCanvasElement;
   const nothing = () => {};
   const known: Record<string | symbol, unknown> = {
@@ -15,7 +16,7 @@ function fakeCanvas(draw: (text: string) => void, measure: (text: string) => voi
     font: '',
     fillText: draw,
     strokeText: draw,
-    measureText: (text: string) => (measure(text), { width: text.length * 0.5 * parseFloat(/([\d.]+)px/.exec(known.font as string)?.[1] ?? '15') }),
+    measureText: (text: string) => (measure(text), { width: text.length * letter * parseFloat(/([\d.]+)px/.exec(known.font as string)?.[1] ?? '15') }),
     getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }),
   };
   const dots = (width: number, height: number) => ({ width, height, data: new Uint8ClampedArray(width * height * 4) });
@@ -42,11 +43,11 @@ export function textsOf({ create }: DemoModule, control?: Pick<Control, 'min' | 
   vi.stubGlobal('cancelAnimationFrame', () => { next = undefined; });
   vi.stubGlobal('document', {
     fonts: { ready: { then: (ready: () => void) => ready() } },
-    createElement: () => fakeCanvas((text) => drawn.add(text), (text) => measured.add(text)),
+    createElement: () => fakeCanvas((text) => drawn.add(text), (text) => measured.add(text), 0.5),
   });
   try {
-    for (const clientWidth of WIDTHS) {
-      const canvas = fakeCanvas((text) => drawn.add(text), (text) => measured.add(text));
+    for (const [clientWidth, letter] of WORLDS) {
+      const canvas = fakeCanvas((text) => drawn.add(text), (text) => measured.add(text), letter);
       if (words) speak(canvas, words);
       const listeners: Record<string, (event: object) => void> = {};
       const stage = { clientWidth, dataset: {}, blur() {}, addEventListener: (name: string, run: (event: object) => void) => { listeners[name] = run; } };

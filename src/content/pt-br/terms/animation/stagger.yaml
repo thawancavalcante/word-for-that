@@ -1,0 +1,19 @@
+from: "0026d419"
+aliases: [staggered animation]
+definition: Os itens começam um depois do outro, com um pequeno intervalo.
+says:
+  - A lista inteira aparece de uma vez só.
+  - As fotos deviam entrar como uma onda.
+  - Cada item do menu devia entrar na sua vez.
+search: [entrar item por item, em cascata, itens aparecem um depois do outro, cartões entram em sequência, lista entra com atraso, efeito dominó na lista, itens entrando um por um]
+prompt: >-
+  Quando a lista aparecer, traga os itens com **stagger**: cada um começa
+  **{value}** depois do anterior, de cima para baixo. Não espere um terminar para
+  começar o próximo. Em uma lista longa, faça isso só com os primeiros.
+control: Stagger
+adjust:
+  - Demora demais? Peça um intervalo menor, como 40 ms.
+  - Ainda parece um bloco? Peça um intervalo maior, como 160 ms.
+watch:
+  - { title: Listas longas, text: "Os intervalos se somam. Com 30 itens e 100 ms entre eles, o último começa depois de quase 3 segundos." }
+  - { title: Sem ordem clara, text: "Itens que chegam de todos os lados são difíceis de acompanhar. Siga uma direção só, como de cima para baixo." }

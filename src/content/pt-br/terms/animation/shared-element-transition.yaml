@@ -1,0 +1,17 @@
+from: "a40f2beb"
+aliases: [hero transition]
+definition: A mesma imagem viaja entre telas.
+says:
+  - Eu toco, e a foto grande surge do nada.
+  - A foto devia voar da lista até a página.
+  - Não sei mais qual item eu abri.
+search: [foto cresce e vira a página, imagem voa de uma tela para outra, ligar duas telas, mesma imagem na lista e no detalhe, transição entre telas com a foto, foto abre a partir da lista]
+prompt: >-
+  Ao abrir um item, use uma **shared element transition**: a imagem dele se move e
+  cresce até o lugar dela na tela seguinte. O resto só surge aos poucos.
+adjust:
+  - A imagem dá um salto no caminho? Peça uma imagem do mesmo formato nas duas telas.
+  - Difícil de acompanhar? Peça um movimento mais lento.
+watch:
+  - { title: Coisas demais viajando, text: "Se cinco imagens voam ao mesmo tempo e os caminhos se cruzam, ninguém acompanha. Deixe só uma viajar." }
+  - { title: Não é morph, text: "No morph, uma forma vira outra. Aqui, a imagem continua a mesma. Só mudam o lugar e o tamanho." }

@@ -15,5 +15,3 @@ adjust:
 watch:
   - { title: Multiplicar duas vezes, text: "Algumas ferramentas já usam delta time quando movem o personagem. Se você multiplicar de novo, ele quase não sai do lugar." }
   - { title: Um quadro muito longo, text: "Quadro é cada imagem do jogo. Se o jogo trava por um instante, o passo seguinte fica enorme, e o personagem pode ir parar atrás de uma parede. Peça um limite para o delta time." }
-related:
-  Frame rate: Quantas imagens aparecem por segundo.

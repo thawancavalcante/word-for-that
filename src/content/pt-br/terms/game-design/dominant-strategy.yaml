@@ -1,0 +1,18 @@
+from: "c209122a"
+aliases: [dominant move, estratégia dominante]
+definition: Uma escolha tão boa que ninguém usa as outras.
+says:
+  - Todo mundo joga com a mesma arma.
+  - Só um personagem vale a pena.
+  - Sem o cajado de fogo, você perde.
+search: [arma forte demais, arma apelona, ninguém usa as outras armas, todo mundo escolhe a mesma coisa, equilibrar as armas, uma opção melhor que todas]
+prompt: >-
+  Ache a **dominant strategy** do meu jogo: a escolha que vence todas as outras.
+  Não basta deixá-la mais fraca: dê a cada escolha algo que ela faz melhor e algo
+  que a vence. Liste o que você mudou.
+adjust:
+  - Uma escolha ainda ganha sempre? Peça algo que vença essa escolha.
+  - Agora todas parecem iguais? Peça um ponto forte diferente para cada uma, e não números iguais.
+watch:
+  - { title: Achar que popular é imbatível, text: "As pessoas também escolhem uma arma porque gostam dela. Antes de mudar, peça a jogadores muito bons que tentem vencê-la." }
+  - { title: Mais escolhas que não servem, text: "Dez armas fracas ao lado de uma forte não criam estratégia. Só fica mais difícil escolher." }

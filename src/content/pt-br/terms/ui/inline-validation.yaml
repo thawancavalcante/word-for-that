@@ -1,0 +1,18 @@
+from: "14279b8e"
+aliases: [live validation, validação em tempo real]
+definition: O formulário mostra o que está errado junto do próprio campo.
+says:
+  - Só descubro o erro depois que clico em Enviar.
+  - Diz que há um erro, mas não em qual campo.
+  - Avise do e-mail errado antes do fim.
+search: [mensagem de erro embaixo do campo, conferir o campo quando saio dele, texto vermelho ao lado do campo, senha curta demais, avisar o erro enquanto preencho, formulário não diz o que está errado]
+prompt: >-
+  Coloque **inline validation** no formulário: só quando a pessoa sair de um campo,
+  mostre embaixo dele o que está errado e como corrigir. Tire a mensagem assim que
+  ficar certo.
+adjust:
+  - Os erros aparecem cedo demais? Peça que a mensagem espere a pessoa sair do campo.
+  - A mensagem não ajuda? Peça um texto que diga como corrigir, por exemplo “Coloque o @”.
+watch:
+  - { title: Um erro logo na primeira letra, text: "Ninguém tem um e-mail completo depois de uma letra. Espere a pessoa sair do campo." }
+  - { title: Uma mensagem longe do campo, text: "Com uma só mensagem no alto do formulário, a pessoa tem que procurar o erro. Coloque cada mensagem embaixo do seu campo." }

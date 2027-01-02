@@ -1,0 +1,19 @@
+from: "102d1990"
+aliases: [comprimir e esticar]
+definition: A forma se achata quando cai no chão e se estica quando vai rápido.
+says:
+  - O quique parece duro.
+  - Parece um bloco maciço.
+  - Quero mais cara de desenho animado.
+search: [bola que achata no chão, esticar e achatar, bola quicando sem vida, quicar como borracha, amassar quando cai, personagem parece de pedra]
+prompt: >-
+  Adicione **squash and stretch** ao quique: ao cair no chão, a bola se achata
+  **{value}** e alarga, para o volume continuar igual. Enquanto vai rápido, ela se
+  estica na direção do movimento.
+control: Squash and stretch
+adjust:
+  - Parece gelatina? Peça para achatar menos, como 10%.
+  - Ainda parece duro? Peça para achatar mais, como 45%.
+watch:
+  - { title: Mudar o volume, text: "Se a bola se achata sem alargar, parece que está encolhendo." }
+  - { title: Coisas duras, text: "Uma pedra ou uma caixa de metal deve mudar muito pouco de forma." }

@@ -1,0 +1,19 @@
+from: "6537b09e"
+aliases: [corte em L]
+definition: O som de um plano (trecho sem corte) segue na imagem do próximo.
+says:
+  - A voz dele some de repente quando a imagem muda.
+  - Quero ver o rosto dela enquanto ele ainda fala.
+  - Deixe ele terminar a frase por cima da outra imagem.
+search: [áudio continua depois que a imagem muda, mostrar quem está ouvindo, voz continua na próxima imagem, cortar som e imagem em momentos diferentes, reação de quem escuta a conversa, som do plano anterior continua]
+prompt: >-
+  Faça um **L-cut** entre os dois planos: mostre o segundo, mas mantenha o som do
+  primeiro por mais **{value}**. Só depois comece o som do segundo.
+control: L-cut
+adjust:
+  - A voz ainda para cedo demais? Peça que o primeiro som continue por mais tempo, como 1,4 s.
+  - O som do próximo plano entra tarde demais? Peça menos, como 0,4 s.
+watch:
+  - { title: Duas vozes juntas, text: "Se alguém no próximo plano começar a falar, termine antes o som do primeiro." }
+  - { title: Corte no meio da palavra, text: "Termine o som do primeiro no fim da frase, mesmo que o tempo mude um pouco." }
+origin: Na linha do tempo do programa de edição, o som sobra para a direita, embaixo da próxima imagem, como o pé da letra L.

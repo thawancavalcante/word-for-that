@@ -1,0 +1,19 @@
+from: "74be97ba"
+aliases: [edge light, luz de recorte]
+definition: Uma borda clara que separa a figura do fundo.
+says:
+  - Meu personagem some no fundo escuro.
+  - O cabelo dela se mistura com a noite.
+  - Quero uma linha fina de luz nos ombros dele.
+search: [luz por trás da pessoa, linha clara no cabelo e nos ombros, destacar pessoa no escuro, contraluz, brilho na silhueta, separar a pessoa do fundo]
+prompt: >-
+  Adicione um **rim light** à figura principal: uma luz atrás dela, um pouco acima e
+  para um lado. Só a borda desse lado fica clara, com intensidade de **{value}**. Deixe
+  a frente tão escura quanto antes, e não ponha borda clara no fundo.
+control: Rim light
+adjust:
+  - A figura ainda some no escuro? Peça mais rim light, como 70%.
+  - A borda parece um tubo de neon? Peça menos rim light, como 30%.
+watch:
+  - { title: Luz bem atrás da figura, text: "Ela também mostra o que você não queria, como fios de cabelo soltos. Peça a luz mais para um lado." }
+  - { title: Borda clara em todos os lados, text: "Parece uma linha desenhada, e não luz. Peça só no lado de onde a luz vem." }

@@ -18,5 +18,3 @@ adjust:
 watch:
   - { title: Escorregar como no gelo, text: "Se o personagem também demora para parar, ele passa do ponto onde o jogador queria ficar." }
   - { title: Sem controle no ar, text: "Se o personagem ganha velocidade muito mais devagar no ar, o jogador não consegue corrigir o pulo." }
-related:
-  Ease in: Um movimento que começa devagar e vai ficando mais rápido.

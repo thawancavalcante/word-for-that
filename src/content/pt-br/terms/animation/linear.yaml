@@ -1,0 +1,18 @@
+from: "0c20f085"
+aliases: [linear easing]
+definition: A mesma velocidade do começo ao fim.
+says:
+  - O círculo de carregar acelera e freia.
+  - As nuvens correm e se arrastam sem motivo.
+  - A esteira tem que andar sempre igual.
+search: [velocidade constante, ritmo sempre igual, sem acelerar nem frear, velocidade não muda, girar sem parar no mesmo ritmo, movimento uniforme]
+prompt: >-
+  Deixe o movimento **linear**: a mesma velocidade do começo ao fim, sem acelerar
+  nem frear. Use no que não para, como um círculo de carregamento, ou no que
+  acompanha a rolagem da página. Não use em menus e painéis.
+adjust:
+  - Parece um robô? Peça ease out, que freia antes de parar.
+  - Rápido demais para acompanhar? Peça um tempo maior. O movimento fica mais lento, e a velocidade continua sempre igual.
+watch:
+  - { title: O que começa e para, text: "As coisas de verdade aceleram e freiam. Um painel com uma velocidade só parece artificial." }
+  - { title: Quase o mesmo nome em CSS, text: "Em CSS, o código que dá o visual das páginas, “linear” mantém uma velocidade só. Já “linear()”, com parênteses, pode criar qualquer mudança de velocidade, até um quique." }

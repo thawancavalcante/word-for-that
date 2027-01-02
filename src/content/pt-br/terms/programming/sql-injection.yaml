@@ -1,0 +1,20 @@
+from: "86c7c1ac"
+aliases: [injeção de SQL]
+definition: O texto de um estranho roda como comando no seu banco de dados.
+says:
+  - Alguém digitou algo e viu todos os usuários.
+  - Um nome com apóstrofo quebra o formulário.
+  - Um campo de texto abre meu banco de dados?
+search: [impedir que hackeiem meu formulário, deixar a busca no banco segura, aspas no texto quebram a busca, hacker digita código no campo de login, aspa no campo mostra a tabela inteira, proteger o site de invasão]
+prompt: >-
+  Proteja este app contra **SQL injection**. Nunca junte o texto de uma pessoa ao
+  comando do banco de dados: envie o comando e os valores separados, como
+  parâmetros. Se alguém puder escolher uma tabela ou coluna, aceite só nomes de
+  uma lista fixa.
+adjust:
+  - Um nome como D’Ávila dá erro? Peça para enviar o nome como parâmetro, separado do comando.
+  - As pessoas escolhem por qual coluna ordenar? Peça uma lista fixa com os nomes que elas podem escolher.
+watch:
+  - { title: Só conferir o que as pessoas digitam, text: "Conferir o texto ajuda, mas não basta. O comando e os valores ainda precisam ir separados." }
+  - { title: Confiar na ferramenta do banco de dados, text: "Muitos apps usam uma ferramenta que escreve os comandos por eles. Ela nem sempre protege você, então peça para conferir todo comando que leva texto digitado." }
+origin: Um artigo da revista Phrack descreveu o truque em dezembro de 1998, mas ainda não usava esse nome.

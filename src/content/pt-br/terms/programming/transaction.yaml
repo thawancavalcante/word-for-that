@@ -1,0 +1,18 @@
+from: "68fb03c4"
+aliases: [transaction block, transação]
+definition: Ou todas as mudanças são salvas, ou nenhuma é.
+says:
+  - O dinheiro saiu de uma conta e não chegou.
+  - O pedido foi salvo, mas não o que tem nele.
+  - Parou no meio, e só metade foi salva.
+search: [tudo ou nada, salvar tudo de uma vez ou não salvar, erro no meio de salvar, ficou salvo pela metade, commit no banco de dados, desfazer se der erro no meio]
+prompt: >-
+  Junte estas mudanças em uma **transaction**: se uma falhar, nenhuma é salva, e
+  eu vejo uma mensagem de erro. Não espere por uma pessoa nem por outro serviço
+  no meio. Crie um teste que falhe na metade e confira se nada mudou.
+adjust:
+  - Ainda salva pela metade depois de um erro? Peça para achar a mudança que ficou fora da transaction e incluir nela.
+  - Outras pessoas esperam enquanto ela roda? Peça uma transaction mais curta, só com as mudanças que dependem uma da outra.
+watch:
+  - { title: Confundir com um pagamento, text: "No banco, uma transação é um pagamento. No banco de dados, é qualquer grupo de mudanças que vão juntas, como um pedido e as coisas que estão nele." }
+  - { title: Deixar aberta por muito tempo, text: "Até terminar, ela pode fazer outras pessoas esperarem pelas mesmas linhas. Reúna antes tudo de que ela precisa e só então comece." }

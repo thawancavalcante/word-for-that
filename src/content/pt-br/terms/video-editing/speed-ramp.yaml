@@ -1,0 +1,19 @@
+from: "510b5826"
+aliases: [speed ramping, rampa de velocidade]
+definition: Um plano (trecho sem corte) vai de rápido a lento, ou o contrário.
+says:
+  - Quero lento só no ar, e depois normal de novo.
+  - A melhor parte da manobra acaba rápido demais.
+  - A parte lenta começa tão de repente que parece erro.
+search: [câmera lenta só no meio, mudar a velocidade dentro do clipe, acelerar e depois desacelerar, curva de velocidade no capcut, vídeo rápido e lento, deixar lento na hora do pulo]
+prompt: >-
+  Coloque um **speed ramp** neste plano: no melhor momento, diminua a velocidade aos
+  poucos até **{value}** do normal, e depois volte ao normal. Mantenha um plano só,
+  sem cortes nem mudança brusca.
+control: Menor velocidade
+adjust:
+  - Quase não dá para notar a parte lenta? Peça mais lenta, como 20% da velocidade normal.
+  - A parte lenta parece parada? Peça mais rápida, como 50% da velocidade normal.
+watch:
+  - { title: Mudança brusca de velocidade, text: "A velocidade deve mudar aos poucos. De uma vez só, parece um erro." }
+  - { title: Câmera lenta em vídeo comum, text: "Grave o plano com mais imagens por segundo. Senão, a parte lenta fica picotada." }

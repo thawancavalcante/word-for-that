@@ -1,0 +1,19 @@
+from: "e3180609"
+aliases: [reverberation, reverberação]
+definition: O som que ainda fica na sala por um instante depois que o original para.
+says:
+  - A caverna não parece grande.
+  - A voz parece gravada dentro de um armário.
+  - Os passos parecem não estar em lugar nenhum.
+search: [som de igreja, som de sala grande e vazia, voz de banheiro, som de caverna, som que fica no ar]
+prompt: >-
+  Adicione **reverb** aos passos na caverna: o som de cada passo some aos
+  poucos, ao longo de **{value}**, mas o passo em si continua nítido. Ao ar
+  livre, use quase nada.
+control: Reverb
+adjust:
+  - Difícil entender as palavras? Peça menos reverb, como 0,5 s.
+  - A caverna ainda parece pequena? Peça mais, como 3,5 s.
+watch:
+  - { title: Palavras que se misturam, text: "Com um reverb longo, cada palavra cobre a próxima. Use menos nas vozes." }
+  - { title: A mesma sala em todo lugar, text: "Mude o reverb quando o personagem sair da caverna para o campo." }

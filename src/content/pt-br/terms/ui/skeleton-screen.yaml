@@ -1,0 +1,18 @@
+from: "48034e42"
+aliases: [skeleton loader]
+definition: Blocos lisos que guardam o lugar do conteúdo enquanto a página carrega.
+says:
+  - A página fica em branco enquanto carrega.
+  - Tudo pula quando as imagens chegam.
+  - Parece que demora para abrir.
+search: [mostrar algo enquanto carrega, caixas cinza antes do conteúdo, brilho passando antes de carregar, layout falso antes do de verdade, blocos cinza carregando, página pula quando carrega]
+prompt: >-
+  Mostre uma **skeleton screen** enquanto a página carrega: blocos lisos no lugar e
+  no tamanho de cada imagem e linha de texto. Quando o conteúdo chegar, nada pode
+  sair do lugar.
+adjust:
+  - Ainda pula quando carrega? Peça blocos do mesmo tamanho do conteúdo.
+  - Pisca em uma página rápida? Peça que os blocos só apareçam se a espera passar de 1 s.
+watch:
+  - { title: Blocos que mentem, text: "Se eles não batem com a página real, ela pula no final do mesmo jeito." }
+  - { title: Usar em toda espera, text: "Use uma skeleton screen quando a página carrega e você já sabe a forma dela. Para uma parte pequena, basta um spinner, o círculo que gira. Para o envio de um arquivo ou algo demorado, mostre uma progress bar, que diz quanto falta." }

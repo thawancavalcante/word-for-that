@@ -1,0 +1,18 @@
+from: "10614c66"
+definition: Um som vai baixando enquanto o próximo vai subindo, sem silêncio entre eles.
+says:
+  - A música muda muito de repente.
+  - Fica um silêncio entre as músicas.
+  - Dá para ouvir onde a música recomeça.
+search: [misturar duas músicas, passar de uma música para outra, emendar uma música na outra, juntar o fim de uma faixa com o começo da outra, transição suave entre músicas, uma música abaixa e a outra sobe]
+prompt: >-
+  Faça um **crossfade** entre as duas músicas: em **{value}**, baixe a primeira
+  enquanto a segunda sobe. No meio da troca, o volume das duas juntas continua
+  igual.
+control: Crossfade
+adjust:
+  - A troca ainda parece brusca? Peça um crossfade mais longo, como 3 s.
+  - As duas músicas brigam? Peça um crossfade mais curto, como 0,5 s.
+watch:
+  - { title: Mais baixo no meio, text: "Se a música ficar mais baixa durante a troca, peça um equal power crossfade: as duas ficam um pouco mais altas no meio." }
+  - { title: Músicas que não combinam, text: "Dois ritmos diferentes ao mesmo tempo viram bagunça. Troque bem na batida, e rápido." }

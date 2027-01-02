@@ -1,0 +1,18 @@
+from: "110f4497"
+aliases: [antecipação]
+definition: Um movimento pequeno para o lado contrário, antes do principal.
+says:
+  - O pulo sai do nada.
+  - O soco não tem força nenhuma.
+  - Não dá para perceber que ele vai se mexer.
+search: [pegar impulso antes do pulo, agachar antes de pular, puxar o braço antes do soco, preparar o golpe antes de bater, boneco pula sem avisar, movimento de preparação, recuar antes de sair correndo]
+prompt: >-
+  Adicione **anticipation** ao pulo: antes de sair do chão, o personagem fica
+  agachado por **{value}**. Depois, sobe rápido.
+control: Anticipation
+adjust:
+  - O pulo demora para sair? Peça que ele fique agachado por menos tempo, como 100 ms.
+  - Ainda sai do nada? Peça que ele fique agachado por mais tempo, como 400 ms.
+watch:
+  - { title: Controle lento, text: "Em um jogo, o jogador espera enquanto o personagem se agacha. No personagem dele, use um tempo bem curto. Um inimigo pode demorar mais." }
+  - { title: Muita espera para pouca coisa, text: "Uma preparação longa promete algo grande. Guarde para os movimentos que merecem." }

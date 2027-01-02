@@ -1,0 +1,19 @@
+from: "231f967c"
+aliases: [tabbed interface, tab bar, abas]
+definition: Uma fileira de títulos que trocam o que aparece em uma área da página.
+says:
+  - Fotos, detalhes e avaliações disputam espaço.
+  - Quero trocar de parte sem sair da página.
+  - Mude só esta parte e deixe o resto.
+search: [títulos em cima igual pasta de papel, trocar entre partes da página, botões que mudam o que está embaixo, seções do perfil, guias no topo, dividir a tela em seções]
+prompt: >-
+  Divida esta parte da página em **tabs**: uma fileira de títulos curtos em cima de
+  uma área. Um clique em um título muda só essa área, e o resto da página fica
+  igual. Marque o título escolhido de dois jeitos, como uma cor e uma linha, para
+  ficar claro qual está aberto.
+adjust:
+  - Não dá para ver qual está aberto? Peça dois sinais, como uma cor e uma linha embaixo do título.
+  - Os títulos não cabem? Peça uma ou duas palavras em cada um.
+watch:
+  - { title: Títulos demais em duas fileiras, text: "Com uma fileira em cima da outra, ninguém sabe mais qual título está aberto. Use uma fileira só, com menos títulos." }
+  - { title: Separar o que as pessoas comparam, text: "Só uma parte aparece por vez. Se for preciso comparar duas, coloque uma ao lado da outra." }

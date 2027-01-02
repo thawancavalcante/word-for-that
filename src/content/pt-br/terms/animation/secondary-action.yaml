@@ -1,0 +1,17 @@
+from: "b6a8a349"
+aliases: [ação secundária]
+definition: Um movimento pequeno a mais, que reforça o principal.
+says:
+  - Ele anda, mas não dá para ver que está feliz.
+  - Nada mostra que ela está nervosa.
+  - O andar dele não tem personalidade.
+search: [mostrar o humor enquanto anda, assobiar andando, bater os dedos enquanto espera, gesto extra do personagem, ajeitar os óculos na conversa, personagem sem emoção]
+prompt: >-
+  Adicione uma **secondary action**: enquanto anda, o personagem faz algo
+  pequeno que mostra o que sente, como abanar o rabo de alegria. O foco é a caminhada.
+adjust:
+  - As pessoas só olham para o movimento extra? Peça que ele seja menor.
+  - Não fica claro o que o personagem sente? Peça outro movimento, que combine mais com isso.
+watch:
+  - { title: Não é follow-through, text: "No follow-through, o rabo balança só porque o corpo parou. Aqui, o coiote abana o rabo de propósito, para mostrar o que sente." }
+  - { title: Um sorrisinho em um pulo enorme, text: "Ninguém vê uma mudança no rosto durante um movimento grande. Mostre antes ou depois." }

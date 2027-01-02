@@ -1,0 +1,18 @@
+from: "813354fa"
+aliases: [focus indicator, focus outline, indicador de foco]
+definition: O contorno que mostra em qual botão ou campo o teclado vai agir.
+says:
+  - Aperto Tab e me perco na página.
+  - Não dá para saber qual botão o Enter vai apertar.
+  - Sem mouse, todos se perdem no formulário.
+search: [linha azul em volta do botão, andar pela página com a tecla tab, ver onde estou sem mouse, foco do teclado, borda que aparece no botão com tab, navegar só pelo teclado]
+prompt: >-
+  Quando alguém usar a tecla Tab, desenhe um **focus ring** em volta do botão, link ou
+  campo em que a pessoa está: um contorno de pelo menos 2 px, em uma cor que se
+  destaque. Ele aparece quando ela chega ao botão com Tab, mas não com um clique.
+adjust:
+  - Difícil de ver? Peça um contorno mais grosso, em uma cor que se destaque mais da página.
+  - O contorno também aparece depois de um clique do mouse? Peça que ele só apareça para quem usa a tecla Tab.
+watch:
+  - { title: Tirar o contorno, text: "Há quem tire porque acha feio. Aí quem usa o teclado não vê em que botão está. Mude a cor ou a forma, mas deixe o contorno." }
+  - { title: Usar o contorno para mostrar uma escolha, text: "O contorno só diz em qual botão o teclado vai agir, não qual opção está escolhida. Marque a opção escolhida de outro jeito, por exemplo com uma cor de fundo." }
