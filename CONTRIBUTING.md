@@ -1,11 +1,15 @@
 # How to help
 
+*[Em português: como corrigir ou criar uma tradução](CONTRIBUTING.pt-BR.md)*
+
 Thank you for helping. You do not need to write code for the first three ways. They go from the easiest to the hardest:
 
 1. [Suggest a word](#1-suggest-a-word): a form with three questions.
 2. [Fix a text](#2-fix-a-text): a few clicks on GitHub.
 3. [Add a word, with text only](#3-add-a-word-with-text-only): one file.
 4. [Add a figure](#4-add-a-figure): this one needs code.
+
+Do you speak Portuguese? You can also help with [the translation](#the-site-in-portuguese).
 
 You need a free GitHub account. GitHub uses three words that may be new to you:
 
@@ -129,6 +133,18 @@ Or work on your computer, as explained [below](#check-it-at-home).
 A figure is a small program that draws on the page, so it takes longer. [Open an issue](https://github.com/thawancavalcante/word-for-that/issues/new/choose) first and say what it will show. Then nobody does the same work twice, and you hear early if the idea fits.
 
 Then read [the guide of the figures](src/demos/lib/README.md). It has the rules, the steps and the parts that are ready to use.
+
+## The site in Portuguese
+
+The site is also in Brazilian Portuguese, at [wordforthat.dev/pt-br](https://wordforthat.dev/pt-br). To fix or add a translation, follow [the guide in Portuguese](CONTRIBUTING.pt-BR.md).
+
+**You only write English?** Then you do not have to touch the Portuguese files:
+
+- A new word shows in Portuguese as a link to your English page, until somebody translates it.
+- When you change an English text, its translation is only marked as old, and we update it.
+- Sometimes a check stops with an error about a file in `src/content/pt-br`: for example, you added a second line to `watch`, and the translation has one. Say so in the pull request, and we do the Portuguese part.
+
+Another language? [Open an issue](https://github.com/thawancavalcante/word-for-that/issues/new/choose) first. A new language is work for a long time, so we decide about it together.
 
 ## Check it at home
 

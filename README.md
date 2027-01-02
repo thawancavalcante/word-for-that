@@ -2,7 +2,7 @@
 
 **A visual dictionary for vibe coding. Learn what things are called before you ask an AI to build them.**
 
-**[Open the dictionary: wordforthat.dev](https://wordforthat.dev)**
+**[Open the dictionary: wordforthat.dev](https://wordforthat.dev)** · [Em português](https://wordforthat.dev/pt-br)
 
 [![You say "I press jump at the edge and he just falls." The word is coyote time: a short window after walking off a ledge when the jump still counts. In the animation a small coyote runs off a ledge: with coyote time the late jump works, and without it the coyote falls.](docs/images/coyote-time.gif)](https://wordforthat.dev/game-dev/coyote-time)
 
@@ -38,7 +38,7 @@ It is free, and there is nothing to sign up for.
 
 ## Add a word
 
-Is there a word missing, or a mistake in a text? You do not need to know how to code. [CONTRIBUTING.md](CONTRIBUTING.md) goes step by step, from telling us about a mistake to writing a page.
+Is there a word missing, or a mistake in a text? You do not need to know how to code. [CONTRIBUTING.md](CONTRIBUTING.md) goes step by step, from telling us about a mistake to writing a page. For the translation, there is [a guide in Portuguese](CONTRIBUTING.pt-BR.md).
 
 ## Run it on your computer
 
